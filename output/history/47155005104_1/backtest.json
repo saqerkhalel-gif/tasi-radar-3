@@ -1,0 +1,1483 @@
+{
+  "strategy_version": "phase2.0",
+  "execution": "Prior-session signals, next-session open; open reward/risk rechecked; fixed stop/target, stop first on ambiguous bars, 20-session maximum hold; max 10 equal-equity slots; cash uninvested earns zero.",
+  "cost_model": {
+    "commission_bps_per_side": 15.5,
+    "slippage_bps_per_side": 5,
+    "taxes_included": false,
+    "applied_to": "entry and exit notional; configured assumptions, not broker quote"
+  },
+  "data_hashes": {
+    "1010": "918a19766ed18e8fb2599f5a96b3ea44ec2d4ecf4a7f806b83ffde8dc6c04cde",
+    "1020": "f333550bf3683f63d33ffd25eb929c0306dcffba74b646403ab047cf60f9927b",
+    "1030": "f17734087d7c1a4d4894f3cd9e2690dabfe92a61e74c0b297fdc56ee175a8592",
+    "1050": "b24f81c471c970286597dce2ecd3316822cf1428189ba9043cff5321ff8fefd0",
+    "1060": "e158b7b7a0fb7101de5a6fc4f74dd78ad5ca578c2cb58f3d2fe855156d3f75b5",
+    "1080": "f37505103642c3f5ad5b86414f78c97e56737adc487ad133f73153e05fd5cdc9",
+    "1111": "9197748f4dc41135c12990157099e38632ec5caad8eb8dbab6d2d702466de30a",
+    "1120": "9b4db5857f5b4baea36413c2505a5e7df37573043cb54e0f6cb4c2c6cc76044a",
+    "1140": "3c53a189ff49823e15b09dc2e9ad9fe53adeba16a74204c5ad8c198c7c9cc8e9",
+    "1150": "b6f603cd4b3e73ba64f210452ae57e765d32f8be0e9e1698b3688cedd836886e",
+    "1180": "d1ff9085ada4f62a97ef7c1041af091572c48be7307696eebe868019cf758ff9",
+    "1182": "e3edfa1b65b117af3ec40525fabb6eba22b3d607514b4e23dbddb7cceff3d853",
+    "1183": "e916c4e56bf9e863224e3fc9b337f59a310cb071f72593b50f6b5c65a32e5824",
+    "1201": "702be78d347886cd31b95c6ae7da064e03172cd006c880de481f72392070b1bb",
+    "1202": "f14776ed234cb948df9ece8aabdb387ba9f7a7b253f90248ebdfcbb536b81f08",
+    "1210": "92bfaf0aa404e2746e8a87ddc8ecfba5641ea775e5bded6f7c8a503b521d40dd",
+    "1211": "87bda4c07509631ea00d8ecc9b9896bc41f44e46c5cdd0b38e6b7de4bba552cc",
+    "1212": "0ec53b14a9d7795dc87a1de828d99d3a1c27d15503f093467035f612e55b1dca",
+    "1213": "36414611234c8bdad2aea857b5f96772293b8655d1e2bb9be0d99e7f6b9e644b",
+    "1214": "5e1036f48fdb30a9e22e5a179f8692cabcc301a5f6cbb250f97a2e14efb40062",
+    "1301": "2bb18fce81a3735854a70bfd459bf49f991d67c545c4952b2fa3face0acc982c",
+    "1302": "729603814b5cb85970aeec1095653d5aa8bb5fc5ea431a11240823de33e27f89",
+    "1303": "9d275f8f6707b6424140ea9a95e8427c213c517f3250877acb5ae19ac67968d3",
+    "1304": "ab695c1a9cf414543631b271637bef2971c50b6423018c530645b232dd540a7c",
+    "1320": "8ffc29c22635109c053a9d1caaf0065baa78826fb2cf0c29fe72c3978fb75d2e",
+    "1321": "e17350674370e216e0601c2b419270cbd723ac5ffa92dc4b520605c8d28b5335",
+    "1322": "af7cd467a4da5a65332cd7405ad0fec20784de38075909135f45569fee8eae43",
+    "1323": "6ccd94a703db71f57804454b313597b9cb1a9e78fbd315d8e009d97db3b6897e",
+    "1324": "ff40579e0ccbd215371d16ced63847c145148fb461b6967771546f27278eeb02",
+    "1325": "917c3ad550e80573495849253c2e384926712944346c521002c791060d7bc951",
+    "1810": "c758c6d4daa8362cba63169ac16be362247c230660bcb4a0ec7642e3f9a728ad",
+    "1820": "b750e15c8e37a434bc3a440c6c0cb2b44b401ab84021d92aab1eb44b670e3b46",
+    "1830": "7014a051dfd1ee04285715c0fbe2100d4a2d7d3bf66ef161b6ac1abb95bc41f3",
+    "1831": "cd5fac03ee8a720f1f34f6253fffdcd6b9aa6f6415e3650e2f4fb2b146ae75e5",
+    "1832": "c3251211420f7f465f93aa72d488ad27e0d606d4aeae50fe56d8de73ea2f7fd8",
+    "1833": "9c1222fa65d4a7194ab518040e03285a5d3f76427b6624c2989f6b9a3afc27e6",
+    "1834": "0a7123f6d44a3551b497725ff3d3fea28e8771decfb1a5b44cf1291961cd0de8",
+    "1835": "ac3cd60f0af145f35670a44a9e4f6a7c52b932df16f31e50aa88f7d92f8a4a01",
+    "2001": "cd671a4dabb34091f664a81b943d03e1385209de92ad8fefd5471307bd34702a",
+    "2010": "6cfc94d1a2e9854b8c685a059070594d59810d830c927753664d79e544a60a14",
+    "2020": "ca6cac01dff4f4d3417462f0a119a6adf875983f53b18bc1a281b8df4279de2e",
+    "2030": "185c3cbd7612ef9be6d2213e4d3971872c4c83916ec8094ff6e841f24ae62038",
+    "2040": "99447363ecb8d3304a61d67047d7fc187f8ecdc60f889ae13ff945734e1336d6",
+    "2050": "2a3b5e2b1180d560f1d7a06de48877bc4294cab8cacc54dd45f3bc02b8963927",
+    "2060": "ea80d2845219130db3449ccb5a22f1b99fd528aa7ccca26422c067845cd77f3f",
+    "2070": "39eb9e2f953c472fcbcb676d58c4e6537d91cc9fe63fa698d1db236d62042184",
+    "2080": "1db44affbb9c6950fbd6777e3a3897c855977e94e5e53949d8bf4339923c4a32",
+    "2081": "21f0a5d17cdb3220c083e023ae3e8fc439fa0a8f5e4685c60709465c0c24de19",
+    "2082": "5236e49a71220dc90379ca5d4c1e68d80e89805b17ea515dfcb6bbe11193b5cd",
+    "2083": "87d60034a830d1d49cbc95dc7e59cfe7f935dddb8750860ff2edc7c7f4e6bfcd",
+    "2084": "2bc8bde93bd03a782c3c7f3c9cf9c254e6069258603ef7c7b1147bdad13fb24c",
+    "2090": "828f24da4cafaaa88d23657fa0de21e3b29e01dc4bb265053478e6e2093fd828",
+    "2100": "d3b5ac93506161ab781a1558d8fccd452af65fcc6c96d7a79d1024e1bb2762f7",
+    "2110": "0524b8c211e3d5bf9dc30b38149fd03ddac4ccc94e28bc45bf14378c8d6fa1cc",
+    "2120": "c99db30e6b94a66cfcf0abc3f7fa86ffb2d87fe2e96b1b326e304c4a1eb4ff2a",
+    "2130": "c5b4ab5cf98af1e502db4167b1bfed6ffed2c789ee6b6048ac57431dd5c571e3",
+    "2140": "7b36f856148896b8a228a6da7966d453327892dcd9257629424e30837f332b0c",
+    "2150": "3c06da6468db1d6e8c0a0624deb82708269a6c9e29771183682df572ae0bb69d",
+    "2160": "9088aeed4e679d748c49815c4a72e2cc03057ad805bbc7c5193c83a362bc5e21",
+    "2170": "b1a0205d312e2caded88a728981dc1e6967675ba4d0bfb5363a298d8d866214d",
+    "2180": "62f72c04670c39dcaee0416d0ab5735c33b8254021726de8d5cf2c29db989151",
+    "2190": "1377e0cf9d3712b86d02d6cb30ec929e53c5eccf8d1178b878f8228d12647b0e",
+    "2200": "cb49f2ea3079405eed55e6ff14641ae664d9f3881e105e82c4d190758d6e0777",
+    "2210": "c4e0ada5f9f9beb5f496cd204e58b40c6ebe9450c6cea13f41e9f6822e16a7a6",
+    "2220": "7dd6ac339e426aee36a84748b1184a8ccebedec2a39e9e158c5dbf25e3fd638e",
+    "2222": "121731084465a916bdc31aa04127270c8663e9a7da32cb1e4c7997b9f337cff6",
+    "2223": "d65177b7eeb2c775744d0adcd959fc3ed396b000a30648df6d99395e5e8473ab",
+    "2230": "310e0f009314f31cbb0fe6fd22f8c19b5b04cbed33a63072a5cc217f7cccc2d0",
+    "2240": "3e6b8f0a71181c3557060417108a3b2aff1c1994774fb8bec1ae57cd3f3a5f98",
+    "2250": "234d1786c3f38519c3d290f17a49ef70c1d982c9370009a3166b05459e78b7bd",
+    "2270": "ccb477cf533e95d4a817958eee3df55a9bb94644802be1fc9a62733f81e68e24",
+    "2280": "9c496844e738c237ca33a015a299c1ff5dcfbe17fd638db5c47f2a48b9f65ab4",
+    "2281": "5e764c5ace50cf135799aeb3012b01b90c743a747e24758ea9d6450e752b90b1",
+    "2282": "97aa09653c2ec940e4d1a47fb25255ab0f404ff79461c9dc06dae051bdfbd919",
+    "2283": "e2f12df21eba8eb59259de8064bb4685e21a568a864f28f6df8c6f2dc7a2adbf",
+    "2284": "c8e2fa6aec335a6105e32556e16bddd040fbdabb32c301be7929cd3c6dacfdf0",
+    "2285": "c25279fd0ebc1f36de4c24071895b8827634cb016472964b25c7f0fbe62e0ac3",
+    "2286": "e76678d605d1bb1997edaeb019b118cf1cdae64b4064a5ae3d4b0bbf4dbbec1a",
+    "2287": "475fcd7278e3fe86968ae894ee7baa50df7b98821273352cc7b53df9fc43a075",
+    "2288": "5ec3bccee2eafabe99cbceb91ba1ff0e7724bae0db0fa8516fa399ab61af995f",
+    "2290": "4f132659ee087942d07ff206bca140c93e0e1ccb1ed349239a98f0f2c4821b02",
+    "2300": "7a4746f9559cf5a5821aa747ce0b72d231b5bc190d77ec27adcc0269dbdbe847",
+    "2310": "4e5c1ed9b178f31946fc1f6041d7e88ec910ad2c14e4d15c9c1d26f658d0469e",
+    "2320": "7062ed6161805dd1b661b46db1e2f5c783873562e6161f369374042d47120a27",
+    "2330": "2f8da9c19a076f2ebf5ee6f93c56bbb1f85e6e2850e1a811f8c25924546622da",
+    "2340": "2c25f896639c1a27b1329f355c5b5c0751cade1bac545934f05a6d9fd06aa4cb",
+    "2350": "06f89ecdbe7b122dbad70be6f5338bf8dd042ae49ba08234afb6a0c87edb68b1",
+    "2360": "1ca62381ac1db21488ddc9995c6c124fd94f79c11cd40be83a556f3504e0f65b",
+    "2370": "fb4dd8efb3e216b7da0723b903bb6c8015d6c4a859b84c4b15f17f231f492626",
+    "2380": "d7eee4767de2b46333a7cc9324cca6e004448281c3114e3ce8ca265903e02c0e",
+    "2381": "c1e21f4327e3ca9447ca125635174f2496c770943f8b94cfbeee575c05606129",
+    "2382": "4c05263fac16907b313d9e7273a0f6acf280f08773ff2deccf7823d2c05ee52e",
+    "3002": "c442464f09c6c0d2a24829a4d871c7a103b85b5a3f225bd43cddc83183cf0c08",
+    "3003": "d3250f1205d7f0a0735e87f8150e2b5ad071a5e6c9dc7860ea4e9645cb726317",
+    "3004": "e085536f8b496eac3a6bf489f634f9c73988da6fb7886bf8c42c419612473c86",
+    "3005": "9a5c57e0d2b003040ead98844068723bd5a1b53a52360fc7b5325e6361584add",
+    "3007": "788bcfa94c77e3e9025939afeb36e3b045a4a719952845a9bbbb507a910f1f47",
+    "3008": "46a9460ddcc6aa40a3d7e9543646aa7a5f786113b57ce97b29a134809d4e3776",
+    "3010": "1c529c03493642ed50edf4e450968e830b89d2bb6f2e2a8a765dfa80b49667bb",
+    "3020": "1e0c4230b92c8e72b57e3f2ca67b2fdcc4487b7f89b30b93d14883ca3c743396",
+    "3030": "aa299f9cd2c95c014c8f6fc6f7ecf4dfed87e4556110aa6e7f95f62a700ee3a9",
+    "3040": "52755067c55fbdf6ebf1a93f9e3a68cc3ce9bf9e192bf79f237fe3c18fb52b7b",
+    "3050": "96f3d3b7a6d4056b286568698e937fd0c5ba9e75dc6b075dc90dd740210b2c61",
+    "3060": "8fea5dc91562e07b877275aaf83aee1e3f785ce9247c36f94be28c86281e2001",
+    "3080": "3c6acf8be6a5ba9bc1e174f252d7552d1b50a446d99bf36a695c233c43a7f270",
+    "3090": "3f0e739234c0386f9192920efadd074fe113834a8273ee3ed6b1ebbf2e2e4322",
+    "3091": "a028afba5c08c66d9ad42a64237f95d1f32bc219c6e554d9b9c0ce8f63ac2bb0",
+    "3092": "894592f0310812fd3e087cd61ba8ce263ed8fe1e3ff54fe85fe76f4f53bdf9f3",
+    "4001": "435068e6df987760b7cdbd7a2c2bc529b322b30b28dd25f5e7368a8c13febf6d",
+    "4002": "f826b641c9b887c0e2dcbc130d6994f44ebec91e866049683a49fe8cf5c4c201",
+    "4003": "1ce2a4765e64da15dbd0195fe982d9a4d1b8992cf37eb141fed66b02a409c9b2",
+    "4004": "594deeb54e7d09f2abaa80a62cedee9a6b781c87bb06abedf42182fbd578fc2f",
+    "4005": "191acfa89e0f1288bc658b046eabdd3ffb27596655413c61e883e3bb85e608f1",
+    "4006": "fcb647b306104d436dc8d05ff639b7712888402c67f2bb26c5b335415ccefbab",
+    "4007": "e2632bbb197784c53af3535b7a59fcb17350ae29eca0ba2e05d06a0d38af7352",
+    "4008": "b1d38733af150bf944d3cee3f616767590b9b31872c899a7e52f98755c791f5a",
+    "4009": "d8d0f3bb5c15485b9b47669e3daf2c21a1fc75f54f41694a467d8a10ba902007",
+    "4011": "b9b1426fb25e98dc889c7af6a144e5f3b1f5cf96d384c06acd016e3663eb23fd",
+    "4012": "f95cfb62c2a8e9ffcdf62bf6315be9c21e17532695ea75d5a8035631163503b6",
+    "4013": "6caf4f0b140d6d54bdbd83355bea3c53f499a03131b37cc3c472fb55edfa69ba",
+    "4014": "73a6380edbed7e306c659cc5747ab864837951e014b9558cc7fdcef35dffbaf9",
+    "4015": "16f158390e2f096741a3c8a6f0f9ea5f3d8e5868702dc2a29bf48f6fa2896638",
+    "4016": "19b6afd406f3890313b3c50cbdb605053b2f57492850c6ca80e374ffbdf8e32e",
+    "4017": "76e2907f17d8ce84b3e15790d45b2a47e2126c030c1a0b7e29aed92aa73d343b",
+    "4018": "9c059a3421582b8991521881a79fb03abba3a13ec13cabf9873b383b801a97e2",
+    "4019": "2998f6bf5b2f36b93f7aad7029904cd8c5190f59d3a58f0d7e1275f4948beefc",
+    "4020": "64e36b40ec8d858303d515e21bddf4b10158d11934221652e6fa45a0816b2f25",
+    "4021": "0c232566f2791ed4bb4b42c0da3c74e1ae9f736a732a671814869b3363f26d73",
+    "4030": "bca7817eeb2e59a9d32d71ccb701916b0914b2d4bb47c5880406b976c9bf3e89",
+    "4031": "9b90494cf21698c496e5d270dc520df0a76ddf99fb4c0baa56716e30e78d8de1",
+    "4040": "8b8646b0b21203cde2b8310756fe7248a5866994e499885bb0170138a94f3fd7",
+    "4050": "72a6d020c60e7eaa21259ea6b1e4cf0813a312c20ede3241a8f3e5eb128c8a80",
+    "4051": "5f0290620b00fd7cca19f70b73981c8c765118fb1b37498cb09565af2cc89a85",
+    "4061": "8162b0dad0a1bfd88d0f28d0b377186ed93c80a733dba6dbb07fb8571d664008",
+    "4070": "e3e35f08a80c2604f33ff4a6bd27263a08cdaf6f1de1e7ac779198a606bb059e",
+    "4071": "185bbcb7d84461e33d5386193116290f64c385ba31688817cd28f4f404b9e836",
+    "4072": "505de57328b3461b28908b7bd2992177f5950079a793c2bfb4e9f24f9b6e1df9",
+    "4080": "0d30643be9fea323bfc8cb4d5a8b35ee3afbc58f2345f014c049ce2173605428",
+    "4081": "f1aaf7ca181572c8c4ca0533d188483f53389149c30cca34aa62143a756a08e0",
+    "4082": "a77d58114faf6ccf6f497e314bea757762773da72677ecc2f739cb71ec473828",
+    "4083": "52daf2c16a2f3416f2f652451e81a76d5f0235165245af2181851127ebd37523",
+    "4084": "3ad1d780ea8bd83b412478b961ffaed53203d653e9884dfc1f3563166fa99576",
+    "4090": "c96f91914c3b2d32c4d63d0d002bfec3694f6b4d72a8f49216b8425f7f9cebb3",
+    "4100": "3e9fa2ff134a9cdf13e5e58f35cf9006fd968ae2bdc07c5f559d4e2daff694bf",
+    "4110": "d20fb9271edefcb77d681933ef7d2eada994b238e9814b61b833f11dcbc69817",
+    "4130": "c71d76930e43ab34ca526aa95892351ca803af58850528dcf2d602a66e71f678",
+    "4140": "bf71244ca5e54fbe8192b78025baec350cf6b7f0aa67b2b215578c8247971269",
+    "4141": "579b2c98f34d101d74f53422cec23aca41d1f1a5c70dee8aa967c64bf2616d04",
+    "4142": "95ec7fd0881480ee9d53d4d8205373d726303b23a8a82f98bf07f6d29f415bf1",
+    "4143": "14f6a59acf6cfcfd3da72da8a452f9d90f35bf9f179215f4ba857eb2f5b1c0e8",
+    "4144": "4d15b29b185df3fcada5572783b2135e37c5de25206df1d21d0771bf200ec591",
+    "4145": "3c1a500a8a3c6c4b612705229470a81b1bf56cc4e950f99d387dfbb3413b4f7a",
+    "4146": "b926e90eeff15bcd21d50baeb6672eaeae43955ac0c17cacf6643ec8d7092d6a",
+    "4147": "6038f8eb24a84d1c17fac970dc377060950bc9e221b19f2f879352b668f3a6db",
+    "4148": "bb789b2da9915cc3e2cb8db518269bc472dcf813a7f71cc29b6b0a27a5680a8e",
+    "4150": "fa823397a9d0763e1f6cca2dbbe799960d2371a5464a7f96c4582707a5a45094",
+    "4160": "7c618706719523b8952827583a59adef70ac41e6f7125427fa6c24cc1ded704b",
+    "4161": "8b2a41fb3e9d8b12ea96087c5d0b245cf62c7b465c82ae9b040a611fcd052bcc",
+    "4162": "f3a472e465955931faad1472c418295dcceaaeefd59f50607762d1017d986855",
+    "4163": "3ce5aaaf7d846c48d9e9908d873515a23dd8254950b99ff7be4146ebf0ceec3b",
+    "4164": "a0104427b3aba438960094e87082e548bbc3b100d9607e9312db53872888b1e9",
+    "4165": "d03967330830e4101ddd94d8eba9a714e371ffff0101cde43d3c1eea13591ee6",
+    "4170": "eaa2e3592a6cdc785124fa61b01810bda263fe4b2b0ab4fa32f528e631034028",
+    "4180": "b6d19c4d3a920cee5595b58fdd9dbb8ce79c2484aecf729a9ccf01befb61c622",
+    "4190": "e5a08ab084c9b552bbeab3ba32c1fcd61dc71ce87e8c8b96b81d1dd0becd9fb6",
+    "4191": "92364b6ea14dbdd7435bd56d1cc4ed31b4ef51a92d44e27076092952db835f47",
+    "4192": "ca0b21fd5646ed5dfea6d2bcc653a5ac3f2fac029605cdc8a9f340a317b2c72b",
+    "4193": "08addc899ea4af7b91270304ead2556b7dcf87add4a68ff0f39dea0fa81ed184",
+    "4194": "713c8c08659390f1a57561a9595bd3c3a76022e2eb50d690148e45ac187f3ad3",
+    "4200": "0a9552c363f5de79119f1221fad3d403bd61866ebe2acbe93375183cbbebaa8b",
+    "4210": "1a67639e2bdef26ab83cead8761961c34e57cedd39e98bad9fae6a1fa8970c6a",
+    "4220": "52bb1c42ede41a535b97fd176f02968ef75a02dbe3194ea0223ee07278f1946c",
+    "4230": "9250abb0085e7b08ec2eb25d502352fa6a044be69d1ad9442ad83f825b2275b5",
+    "4240": "4e69bec37e9766a80fdc66b9a32be7c491d54b266e91336fdf505f0d8c4add8d",
+    "4250": "0d07b5599b3e3e6e9e13bab2f592b39cfc51dfc3b16209cfc21c2b17a71cbdf7",
+    "4260": "9ac5b2ca0da52c4f651a295e52d5d0204cdfb8ea6047b9be27703ea4ec3047cc",
+    "4261": "b1212d986fc4242cb50cc14566b903abae415db0478c2fbb7873d3017d71b5db",
+    "4262": "af6e85ffcf9f0ddb7d97ede4c2a0e9931640b880d713e6cd3085dcda1b83e027",
+    "4263": "1728fcac935b86d04e15ec04835a1a46142fc35fe71f3ab39182b555799ac284",
+    "4264": "0dea729f46a242a45bac7ac0c36a32debfa1d9ffb41513951b7415d7fd88ab6f",
+    "4265": "de4da865fa714fc3a5b722c94afbed1e29ea7df40c8a437b3677ce7206f61f5f",
+    "4270": "2ee46f54ac243e8c91f39e3a5858a69703943266f39d97d9a38636e0bf0f6d5c",
+    "4280": "ad113970e6a2673a5cb9fda5b46d647352907ac844af0e5716172f2f26883972",
+    "4290": "80f7adeca74752ee40dca5759508255cc27deeb6ed43b0e4fe2e72baf1982c24",
+    "4291": "5e710e7e86e91c44f4ed5fc789cce283cbbd80e1e1c939dca1bb05a7f9091fb0",
+    "4292": "9652512724b4be47b92ad4c54a083a97f0eecc75703f25dbef1a84a0c5dd4877",
+    "4300": "ca440fbb462a99fb07ac33a58e803c2bb23595bdeea3942b801221ccf2ed5f7f",
+    "4310": "ce00dde85b8eea49a4a7e6d5691bd69657601de0408ce644af930b38d65f4a2f",
+    "4320": "00c9212de578c0c216999e3d07d8ebcc31595c103bec36f3bf66f8262cbc347c",
+    "4321": "a01fa3140525f576731356b17a881bc57496bcce1e24058c234b880253cd4b83",
+    "4322": "c83b3b8d2552e4ee1ef5551f4f87ca594f1d6b3b30a657d7641afab8c47b9893",
+    "4323": "184869a11ff19dffb843c60996bd3e4d6cb9d6bbd7c5f2a4219a9cdbe9498803",
+    "4324": "46be1a7ad21463f1078a5c79e041b2811c51aa40fd567b3cf0adb7672743c1f9",
+    "4325": "bab904c75796453c1c0b15ecfc7c40b8bb46d64d0d57256aa7eab2903ae9e921",
+    "4326": "f064e96851e6ad11e38084309ebb2c57a69c467f99772174a0b64b087109d1af",
+    "4327": "4996686842274e21b4cc92bade1d0ba112c244711a725e5ead45b6adbb23d133",
+    "4328": "8ae60aae044335344271515a400565c90da8da62a22cd6abd91d2d83c44cd95c",
+    "5110": "3f6b076012aea4030f7c08fdaf326b84f048ce4fe44b57b4ef2473990408656c",
+    "6001": "7caf7efbc51319a070ddee859852dd84c175fd5c8c4ec133e35a12a2835bf137",
+    "6002": "6e086d21a58a4496c3365bb587f45b0fea6516eb09cc1da1af61b1602940b2e8",
+    "6004": "76afad909aac4205310f1a72d52536b4b65575bbf020eba590dcff9bd9a5f0e0",
+    "6010": "1ac7c32d881fe0cab49c65d75ea1681cd94c8d83f96a77ad8f76d0f101c0b2f2",
+    "6012": "80c1b701e6ecd93b5e87a8afd08c2012ce1ed984af40cf75e8b6069b88894401",
+    "6013": "2cff27a32ad9dd1c1e8b68ad7a9cb36f40087f3fc400ecadd41dbf591532ce50",
+    "6014": "281a231310520ba3ae54fcc7063182a22334bcd1bec24113369cdc9db874b490",
+    "6015": "e2325b7c6e5000202a8206afd1300021cd177d797094dd8fd20740588031b90c",
+    "6016": "9ecb74a930450234e1736355bb7f69ce2e367505d7c377a3b222c0f8cb6d52ee",
+    "6017": "c7fe286b70c41f60293f2279b53036a237c6940d47ec74804713d308ec2cf50e",
+    "6018": "526b42db8f5196a4760681f70f083b150b85f467772109bbe41144b97083d359",
+    "6019": "cb7b888fecec5ea8ccad9c4c7cdd48b8c8dc5aa26c36726a0acb8cad0a6c7252",
+    "6020": "14d8463404379dd55e03c804655a58aafcf664b4df86a2e89913b6f7e7f74605",
+    "6022": "905736e065922827220c5c95e7e81c0401d48630043b20474e64cf4bba66ad4f",
+    "6040": "25f497b6a979c71334cb507e0a4082335ec8a17d62f0132489330a393f17b273",
+    "6050": "f23e1dd4430b346d1ce8c164384b5a97ff59ef8023f7165ad74e577f16a7d89e",
+    "6060": "87d77f7291d088d6d47aabd6ff5e6af80356a439adc89f9ffaffa1043aa6704a",
+    "6070": "5160a81333c2bd5193787d2990efacd4c18e9741a0775bc122035750f2a43ad8",
+    "6090": "cbc8b7666f571a5982da5be63c912d0ebf9d122ea55e0d57c8124c26c8b802d4",
+    "7010": "bba06490d71e292f509a19ed4a578428b62fb60d798017b3ca99926d3c3521f5",
+    "7020": "aec5b07a28075382967fc6154aed45dc8833cd8c96990e71b155b7c8984c0b0b",
+    "7030": "ce397bafb23d9e0576b1ffa247af26ab7781112faaf08e8deb94e98d0f1f34a0",
+    "7040": "55517b6d000ee5678beae2baa1ad22ddfa491f1fd3ba2241365ca53ea531bed6",
+    "7200": "86396f5f31ddb78b182f3a9a11136fd05fc74bc6be6dec14b5b2fbb68caa629d",
+    "7201": "52dfc26eb3bdf2bd79720a75ac4083d3796aec5aab84e21adb314a83fd4c0d6a",
+    "7202": "ff0f80e94607c16aa9686c5796218435df355db8837b77c8af5cfae51cf65305",
+    "7203": "e724708dc5036a395fb26d54e780bc4bb23fafb86a7afe01e8a642071fa7c512",
+    "7204": "ecbad74a46d75af66c7f46b171cd1b7eed3cc1a109403eac11cefc5d39d0d8c2",
+    "7205": "7bcce2572d3cdee48e9444167ee42805a5f469a591b8aae952bfb03dc96f9a88",
+    "7211": "6607b494ae690180c5c2068c6807313833470ab2cba27b3f47940dc0c4384168",
+    "8010": "5ba9ca123bb37c8709aa08a743ac6ff26c0413b99c74c74e4b662dbe44bfed86",
+    "8012": "f4b4624ec8bf7db0565bd978f57cfb01e5c92069046077f46e4ec11463d18b51",
+    "8020": "a8d8ace3e3dff011521dcdf12f30948aa2b75f6dcd2382b6fca90adb541975f6",
+    "8030": "0f35fb0a55457caf4e8f5e8edaeeb1b7cb5a4c52120023a18b50ec27953643a2",
+    "8040": "cf8a1eed16141faa32b621fcdeb9ac087b8575178a76c328fdfe3371353e0916",
+    "8050": "90d0a55ec44a13e7d0fd6c6a6dcb98361b2e4f0360a7b554d80ade897bfbdae2",
+    "8060": "fd2412eda188b9850375ab8a0dd24f82936c8cebb5e3062c40a2c9b34886192f",
+    "8070": "2252de0b8b1db7545243837c5b328619fa3eb03dc677769e0bc1789d3a3d445c",
+    "8100": "227674c1e30bf8fa60c4bb66db6cb68c51893bc93da1c52af4b172d9d40f82f8",
+    "8120": "6ce656e678d6141ec77ea22eda09fc84e1e4e9313b7edfa52d75889930e0c6cb",
+    "8150": "7430e7f61c2c1b5c27ce336f2aea1b0d37a94e917d7fa6fd8dcecafa15f7e6b5",
+    "8160": "14e43695e4fbdc3393d592ecc6d7004506927331801c1e8aa195c1022bb8177a",
+    "8170": "50c49d82938c62f790693c82d091a01818d2f0df205f301bdef9c8249a657e41",
+    "8180": "a8b2de49789f49d68f4324fe9f54f3e25e993da349ccffa4c07c3d748b28eb2f",
+    "8190": "19dc6e2269184c43357bbff6d12d1b22098aec761dbe76685b0f194243684b20",
+    "8200": "055f98336534c3dd504889368c5e4fde288c6f01683bec8387e3b83f737ec43b",
+    "8210": "15d91dbac6a50889d762b4765b62cb2bc5c9e363125cb14379ecc5543fc56d6c",
+    "8230": "52d2d5c222a2a3be6370d5643e3ff3338bef1cc15e7bad6fae20855e18054819",
+    "8240": "4e9a6e3728fe9d94da36479dce71038ef239856797dc633e547bbb022d16b016",
+    "8250": "8fe3f645b1d6e972c7913bb3738920ef0de5e397f39a805f060f7f9fb86cf125",
+    "8260": "1e181c36296f4cac347002d37f9103e851c19ef5ba8e56941e5a32a63c024077",
+    "8280": "b328fe75464913e1a27493357f80752cf67bea6f891fd0a447bb558c814ed7fb",
+    "8300": "b117713846e42d4b4ee6a1bdaa7270a57273542de2465915a079f7d23fbd531c",
+    "8310": "29a6b10542aa060ea0035c114c0835aff7e30c5f0fb91d3dd59b4340bb137a4a",
+    "8311": "8ffbe0ca1e5b76c1a755a6c373eb57e76554490dcd49e25fb9cf0f64fd4aa08c",
+    "8313": "186ccc37728423f9e105325cdcd8c4f266f2b728cb5654753beb6e6a67e73bc0"
+  },
+  "full_period": {
+    "start_date": "2026-04-16",
+    "end_date": "2026-12-03",
+    "trades_count": 24,
+    "win_rate_pct": 16.666667,
+    "average_win_pct": 8.756892,
+    "average_loss_pct": -3.806576,
+    "expectancy_pct": -1.712665,
+    "portfolio_return_pct": -4.059303,
+    "maximum_drawdown_pct": -4.956665,
+    "tasi_buy_hold_net_return_pct": null,
+    "excess_return_pct_points": null,
+    "comparison_valid": false,
+    "unliquidated_positions": 0,
+    "stale_mark_position_days": 0,
+    "skipped_orders": {
+      "next_open_invalidates_reward_or_risk": 4
+    },
+    "trades": [
+      {
+        "symbol": "2083",
+        "signal_date": "2026-04-16",
+        "entry_date": "2026-04-19",
+        "entry_price": 34.619999,
+        "stop": 33.886445,
+        "target": 38.330434,
+        "signal_score": 79,
+        "exit_date": "2026-04-20",
+        "exit_price": 33.886445,
+        "exit_reason": "stop",
+        "net_return_pct": -2.519365
+      },
+      {
+        "symbol": "8311",
+        "signal_date": "2026-05-17",
+        "entry_date": "2026-05-18",
+        "entry_price": 12.15,
+        "stop": 11.554066,
+        "target": 13.81584,
+        "signal_score": 85,
+        "exit_date": "2026-05-20",
+        "exit_price": 11.554066,
+        "exit_reason": "stop",
+        "net_return_pct": -5.293896
+      },
+      {
+        "symbol": "2380",
+        "signal_date": "2026-05-12",
+        "entry_date": "2026-05-13",
+        "entry_price": 15.3,
+        "stop": 14.691956,
+        "target": 17.79528,
+        "signal_score": 80,
+        "exit_date": "2026-05-31",
+        "exit_price": 14.691956,
+        "exit_reason": "stop",
+        "net_return_pct": -4.367046
+      },
+      {
+        "symbol": "7200",
+        "signal_date": "2026-05-10",
+        "entry_date": "2026-05-11",
+        "entry_price": 185.894809,
+        "stop": 176.628494,
+        "target": 214.643758,
+        "signal_score": 90,
+        "exit_date": "2026-06-14",
+        "exit_price": 193.537033,
+        "exit_reason": "time_exit",
+        "net_return_pct": 3.685066
+      },
+      {
+        "symbol": "2370",
+        "signal_date": "2026-05-11",
+        "entry_date": "2026-05-12",
+        "entry_price": 31.879844,
+        "stop": 30.81549,
+        "target": 35.770363,
+        "signal_score": 79,
+        "exit_date": "2026-06-15",
+        "exit_price": 31.919056,
+        "exit_reason": "time_exit",
+        "net_return_pct": -0.286665
+      },
+      {
+        "symbol": "8210",
+        "signal_date": "2026-06-10",
+        "entry_date": "2026-06-11",
+        "entry_price": 186.924931,
+        "stop": 179.644897,
+        "target": 206.396398,
+        "signal_score": 92,
+        "exit_date": "2026-06-21",
+        "exit_price": 179.644897,
+        "exit_reason": "stop",
+        "net_return_pct": -4.287856
+      },
+      {
+        "symbol": "8230",
+        "signal_date": "2026-06-10",
+        "entry_date": "2026-06-11",
+        "entry_price": 58.25,
+        "stop": 56.445422,
+        "target": 66.504,
+        "signal_score": 100,
+        "exit_date": "2026-06-24",
+        "exit_price": 56.0,
+        "exit_reason": "gap_stop",
+        "net_return_pct": -4.256018
+      },
+      {
+        "symbol": "4100",
+        "signal_date": "2026-06-24",
+        "entry_date": "2026-06-25",
+        "entry_price": 90.0,
+        "stop": 87.246257,
+        "target": 100.814232,
+        "signal_score": 87,
+        "exit_date": "2026-06-25",
+        "exit_price": 87.246257,
+        "exit_reason": "stop",
+        "net_return_pct": -3.456356
+      },
+      {
+        "symbol": "4170",
+        "signal_date": "2026-06-01",
+        "entry_date": "2026-06-02",
+        "entry_price": 16.809999,
+        "stop": 16.051231,
+        "target": 18.89016,
+        "signal_score": 80,
+        "exit_date": "2026-06-29",
+        "exit_price": 17.09,
+        "exit_reason": "time_exit",
+        "net_return_pct": 1.249703
+      },
+      {
+        "symbol": "1820",
+        "signal_date": "2026-06-28",
+        "entry_date": "2026-06-29",
+        "entry_price": 2.17,
+        "stop": 2.109905,
+        "target": 2.41592,
+        "signal_score": 80,
+        "exit_date": "2026-06-29",
+        "exit_price": 2.109905,
+        "exit_reason": "stop",
+        "net_return_pct": -3.167188
+      },
+      {
+        "symbol": "2381",
+        "signal_date": "2026-06-14",
+        "entry_date": "2026-06-15",
+        "entry_price": 93.400002,
+        "stop": 90.362559,
+        "target": 107.0,
+        "signal_score": 92,
+        "exit_date": "2026-06-30",
+        "exit_price": 90.362559,
+        "exit_reason": "stop",
+        "net_return_pct": -3.647935
+      },
+      {
+        "symbol": "2100",
+        "signal_date": "2026-06-30",
+        "entry_date": "2026-07-01",
+        "entry_price": 23.379999,
+        "stop": 22.45608,
+        "target": 25.84416,
+        "signal_score": 80,
+        "exit_date": "2026-07-01",
+        "exit_price": 22.45608,
+        "exit_reason": "stop",
+        "net_return_pct": -4.344742
+      },
+      {
+        "symbol": "6001",
+        "signal_date": "2026-07-05",
+        "entry_date": "2026-07-06",
+        "entry_price": 34.040001,
+        "stop": 32.956192,
+        "target": 37.888322,
+        "signal_score": 80,
+        "exit_date": "2026-07-07",
+        "exit_price": 32.956192,
+        "exit_reason": "stop",
+        "net_return_pct": -3.580061
+      },
+      {
+        "symbol": "2223",
+        "signal_date": "2026-07-09",
+        "entry_date": "2026-07-12",
+        "entry_price": 129.328131,
+        "stop": 124.269958,
+        "target": 145.365652,
+        "signal_score": 87,
+        "exit_date": "2026-07-29",
+        "exit_price": 123.999999,
+        "exit_reason": "gap_stop",
+        "net_return_pct": -4.51216
+      },
+      {
+        "symbol": "4144",
+        "signal_date": "2026-07-28",
+        "entry_date": "2026-07-29",
+        "entry_price": 79.5,
+        "stop": 76.819178,
+        "target": 88.616,
+        "signal_score": 82,
+        "exit_date": "2026-07-29",
+        "exit_price": 76.819178,
+        "exit_reason": "stop",
+        "net_return_pct": -3.767467
+      },
+      {
+        "symbol": "7200",
+        "signal_date": "2026-07-30",
+        "entry_date": "2026-08-02",
+        "entry_price": 238.695669,
+        "stop": 231.580624,
+        "target": 268.12912,
+        "signal_score": 74,
+        "exit_date": "2026-08-04",
+        "exit_price": 268.12912,
+        "exit_reason": "gap_target_capped",
+        "net_return_pct": 11.871339
+      },
+      {
+        "symbol": "1833",
+        "signal_date": "2026-07-08",
+        "entry_date": "2026-07-09",
+        "entry_price": 106.443291,
+        "stop": 100.718198,
+        "target": 119.172595,
+        "signal_score": 79,
+        "exit_date": "2026-08-05",
+        "exit_price": 106.344826,
+        "exit_reason": "time_exit",
+        "net_return_pct": -0.501288
+      },
+      {
+        "symbol": "4270",
+        "signal_date": "2026-07-30",
+        "entry_date": "2026-08-02",
+        "entry_price": 82.703217,
+        "stop": 79.326325,
+        "target": 94.327411,
+        "signal_score": 88,
+        "exit_date": "2026-08-09",
+        "exit_price": 79.326325,
+        "exit_reason": "stop",
+        "net_return_pct": -4.475599
+      },
+      {
+        "symbol": "2380",
+        "signal_date": "2026-08-03",
+        "entry_date": "2026-08-04",
+        "entry_price": 17.0,
+        "stop": 15.942097,
+        "target": 19.205839,
+        "signal_score": 85,
+        "exit_date": "2026-08-09",
+        "exit_price": 15.942097,
+        "exit_reason": "stop",
+        "net_return_pct": -6.606658
+      },
+      {
+        "symbol": "4280",
+        "signal_date": "2026-07-22",
+        "entry_date": "2026-07-23",
+        "entry_price": 11.908425,
+        "stop": 11.537398,
+        "target": 15.765806,
+        "signal_score": 75,
+        "exit_date": "2026-08-19",
+        "exit_price": 14.136154,
+        "exit_reason": "time_exit",
+        "net_return_pct": 18.221461
+      },
+      {
+        "symbol": "4240",
+        "signal_date": "2026-08-20",
+        "entry_date": "2026-08-23",
+        "entry_price": 17.9,
+        "stop": 17.112575,
+        "target": 20.135281,
+        "signal_score": 80,
+        "exit_date": "2026-08-27",
+        "exit_price": 17.112575,
+        "exit_reason": "stop",
+        "net_return_pct": -4.790182
+      },
+      {
+        "symbol": "6060",
+        "signal_date": "2026-08-11",
+        "entry_date": "2026-08-12",
+        "entry_price": 14.94,
+        "stop": 13.816448,
+        "target": 17.209999,
+        "signal_score": 61,
+        "exit_date": "2026-09-08",
+        "exit_price": 14.56,
+        "exit_reason": "time_exit",
+        "net_return_pct": -2.942256
+      },
+      {
+        "symbol": "2290",
+        "signal_date": "2026-08-24",
+        "entry_date": "2026-08-25",
+        "entry_price": 33.462289,
+        "stop": 31.890242,
+        "target": 37.305407,
+        "signal_score": 80,
+        "exit_date": "2026-09-15",
+        "exit_price": 31.890242,
+        "exit_reason": "stop",
+        "net_return_pct": -5.087905
+      },
+      {
+        "symbol": "2180",
+        "signal_date": "2026-10-12",
+        "entry_date": "2026-10-13",
+        "entry_price": 38.779999,
+        "stop": 37.287953,
+        "target": 43.06816,
+        "signal_score": 88,
+        "exit_date": "2026-10-22",
+        "exit_price": 37.287953,
+        "exit_reason": "stop",
+        "net_return_pct": -4.240881
+      }
+    ],
+    "equity_curve": [
+      {
+        "date": "2026-04-16",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-04-19",
+        "equity": 99812.352028
+      },
+      {
+        "date": "2026-04-20",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-21",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-22",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-23",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-26",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-27",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-28",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-29",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-04-30",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-03",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-04",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-05",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-06",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-07",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-10",
+        "equity": 99748.063504
+      },
+      {
+        "date": "2026-05-11",
+        "equity": 99764.859597
+      },
+      {
+        "date": "2026-05-12",
+        "equity": 100396.037709
+      },
+      {
+        "date": "2026-05-13",
+        "equity": 100635.403782
+      },
+      {
+        "date": "2026-05-14",
+        "equity": 100602.643733
+      },
+      {
+        "date": "2026-05-17",
+        "equity": 100140.716425
+      },
+      {
+        "date": "2026-05-18",
+        "equity": 100128.906329
+      },
+      {
+        "date": "2026-05-19",
+        "equity": 100086.789793
+      },
+      {
+        "date": "2026-05-20",
+        "equity": 99646.868293
+      },
+      {
+        "date": "2026-05-21",
+        "equity": 99536.631351
+      },
+      {
+        "date": "2026-05-31",
+        "equity": 98973.778926
+      },
+      {
+        "date": "2026-06-01",
+        "equity": 98871.183118
+      },
+      {
+        "date": "2026-06-02",
+        "equity": 98872.388875
+      },
+      {
+        "date": "2026-06-03",
+        "equity": 98881.141716
+      },
+      {
+        "date": "2026-06-04",
+        "equity": 98702.487686
+      },
+      {
+        "date": "2026-06-07",
+        "equity": 99009.884413
+      },
+      {
+        "date": "2026-06-08",
+        "equity": 99265.168614
+      },
+      {
+        "date": "2026-06-09",
+        "equity": 99384.064563
+      },
+      {
+        "date": "2026-06-10",
+        "equity": 98975.117726
+      },
+      {
+        "date": "2026-06-11",
+        "equity": 99160.768745
+      },
+      {
+        "date": "2026-06-14",
+        "equity": 100069.422573
+      },
+      {
+        "date": "2026-06-15",
+        "equity": 99295.7839
+      },
+      {
+        "date": "2026-06-16",
+        "equity": 99651.749329
+      },
+      {
+        "date": "2026-06-17",
+        "equity": 99357.898483
+      },
+      {
+        "date": "2026-06-18",
+        "equity": 99635.095284
+      },
+      {
+        "date": "2026-06-21",
+        "equity": 99058.923965
+      },
+      {
+        "date": "2026-06-22",
+        "equity": 99248.075252
+      },
+      {
+        "date": "2026-06-23",
+        "equity": 98814.235753
+      },
+      {
+        "date": "2026-06-24",
+        "equity": 98479.279517
+      },
+      {
+        "date": "2026-06-25",
+        "equity": 97826.430759
+      },
+      {
+        "date": "2026-06-28",
+        "equity": 97991.304914
+      },
+      {
+        "date": "2026-06-29",
+        "equity": 97559.552164
+      },
+      {
+        "date": "2026-06-30",
+        "equity": 97380.706387
+      },
+      {
+        "date": "2026-07-01",
+        "equity": 96957.612305
+      },
+      {
+        "date": "2026-07-02",
+        "equity": 96957.612305
+      },
+      {
+        "date": "2026-07-05",
+        "equity": 96957.612305
+      },
+      {
+        "date": "2026-07-06",
+        "equity": 96699.005249
+      },
+      {
+        "date": "2026-07-07",
+        "equity": 96610.498117
+      },
+      {
+        "date": "2026-07-08",
+        "equity": 96610.498117
+      },
+      {
+        "date": "2026-07-09",
+        "equity": 96439.113172
+      },
+      {
+        "date": "2026-07-12",
+        "equity": 96423.173234
+      },
+      {
+        "date": "2026-07-13",
+        "equity": 96831.871673
+      },
+      {
+        "date": "2026-07-14",
+        "equity": 96912.511851
+      },
+      {
+        "date": "2026-07-15",
+        "equity": 96766.249683
+      },
+      {
+        "date": "2026-07-16",
+        "equity": 96659.452395
+      },
+      {
+        "date": "2026-07-19",
+        "equity": 96614.258356
+      },
+      {
+        "date": "2026-07-20",
+        "equity": 96514.67042
+      },
+      {
+        "date": "2026-07-21",
+        "equity": 96649.42258
+      },
+      {
+        "date": "2026-07-22",
+        "equity": 96708.577141
+      },
+      {
+        "date": "2026-07-23",
+        "equity": 96662.567042
+      },
+      {
+        "date": "2026-07-26",
+        "equity": 96521.360379
+      },
+      {
+        "date": "2026-07-27",
+        "equity": 96622.559629
+      },
+      {
+        "date": "2026-07-28",
+        "equity": 96265.503572
+      },
+      {
+        "date": "2026-07-29",
+        "equity": 95809.257016
+      },
+      {
+        "date": "2026-07-30",
+        "equity": 95647.244412
+      },
+      {
+        "date": "2026-08-02",
+        "equity": 96270.270687
+      },
+      {
+        "date": "2026-08-03",
+        "equity": 96556.283378
+      },
+      {
+        "date": "2026-08-04",
+        "equity": 97538.471572
+      },
+      {
+        "date": "2026-08-05",
+        "equity": 97314.421389
+      },
+      {
+        "date": "2026-08-06",
+        "equity": 96993.624441
+      },
+      {
+        "date": "2026-08-09",
+        "equity": 96474.290291
+      },
+      {
+        "date": "2026-08-10",
+        "equity": 96893.529454
+      },
+      {
+        "date": "2026-08-11",
+        "equity": 96772.59511
+      },
+      {
+        "date": "2026-08-12",
+        "equity": 96694.691572
+      },
+      {
+        "date": "2026-08-13",
+        "equity": 96489.221369
+      },
+      {
+        "date": "2026-08-16",
+        "equity": 96489.221369
+      },
+      {
+        "date": "2026-08-17",
+        "equity": 97229.496894
+      },
+      {
+        "date": "2026-08-18",
+        "equity": 97248.603247
+      },
+      {
+        "date": "2026-08-19",
+        "equity": 97181.538046
+      },
+      {
+        "date": "2026-08-20",
+        "equity": 97168.610037
+      },
+      {
+        "date": "2026-08-23",
+        "equity": 97525.849479
+      },
+      {
+        "date": "2026-08-24",
+        "equity": 97517.789406
+      },
+      {
+        "date": "2026-08-25",
+        "equity": 96927.020562
+      },
+      {
+        "date": "2026-08-26",
+        "equity": 96682.603901
+      },
+      {
+        "date": "2026-08-27",
+        "equity": 96731.091124
+      },
+      {
+        "date": "2026-08-30",
+        "equity": 97037.365056
+      },
+      {
+        "date": "2026-08-31",
+        "equity": 96807.112263
+      },
+      {
+        "date": "2026-09-01",
+        "equity": 96714.156824
+      },
+      {
+        "date": "2026-09-02",
+        "equity": 96616.464768
+      },
+      {
+        "date": "2026-09-03",
+        "equity": 96610.820001
+      },
+      {
+        "date": "2026-09-06",
+        "equity": 96610.820001
+      },
+      {
+        "date": "2026-09-07",
+        "equity": 96442.12681
+      },
+      {
+        "date": "2026-09-08",
+        "equity": 96708.517096
+      },
+      {
+        "date": "2026-09-09",
+        "equity": 97127.311518
+      },
+      {
+        "date": "2026-09-10",
+        "equity": 97115.678062
+      },
+      {
+        "date": "2026-09-13",
+        "equity": 96632.900743
+      },
+      {
+        "date": "2026-09-14",
+        "equity": 96528.201861
+      },
+      {
+        "date": "2026-09-15",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-16",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-17",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-20",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-21",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-22",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-24",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-27",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-28",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-29",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-09-30",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-01",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-04",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-05",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-06",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-07",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-08",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-11",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-12",
+        "equity": 96349.303293
+      },
+      {
+        "date": "2026-10-13",
+        "equity": 96175.86786
+      },
+      {
+        "date": "2026-10-14",
+        "equity": 96136.19706
+      },
+      {
+        "date": "2026-10-15",
+        "equity": 96220.497629
+      },
+      {
+        "date": "2026-10-18",
+        "equity": 96364.303926
+      },
+      {
+        "date": "2026-10-19",
+        "equity": 96255.209461
+      },
+      {
+        "date": "2026-10-20",
+        "equity": 96195.703733
+      },
+      {
+        "date": "2026-10-21",
+        "equity": 96096.526259
+      },
+      {
+        "date": "2026-10-22",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-10-25",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-10-26",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-10-27",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-10-28",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-10-29",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-01",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-02",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-03",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-04",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-05",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-08",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-09",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-10",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-11",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-12",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-15",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-16",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-17",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-18",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-19",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-22",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-23",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-24",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-25",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-26",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-29",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-11-30",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-12-01",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-12-02",
+        "equity": 95940.697358
+      },
+      {
+        "date": "2026-12-03",
+        "equity": 95940.697358
+      }
+    ]
+  },
+  "chronological_last_30pct": {
+    "start_date": "2026-09-29",
+    "end_date": "2026-12-03",
+    "trades_count": 1,
+    "win_rate_pct": 0.0,
+    "average_win_pct": null,
+    "average_loss_pct": -4.240881,
+    "expectancy_pct": -4.240881,
+    "portfolio_return_pct": -0.424088,
+    "maximum_drawdown_pct": -0.439589,
+    "tasi_buy_hold_net_return_pct": null,
+    "excess_return_pct_points": null,
+    "comparison_valid": false,
+    "unliquidated_positions": 0,
+    "stale_mark_position_days": 0,
+    "skipped_orders": {},
+    "trades": [
+      {
+        "symbol": "2180",
+        "signal_date": "2026-10-12",
+        "entry_date": "2026-10-13",
+        "entry_price": 38.779999,
+        "stop": 37.287953,
+        "target": 43.06816,
+        "signal_score": 88,
+        "exit_date": "2026-10-22",
+        "exit_price": 37.287953,
+        "exit_reason": "stop",
+        "net_return_pct": -4.240881
+      }
+    ],
+    "equity_curve": [
+      {
+        "date": "2026-09-29",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-09-30",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-01",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-04",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-05",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-06",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-07",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-08",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-11",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-12",
+        "equity": 100000.0
+      },
+      {
+        "date": "2026-10-13",
+        "equity": 99819.99306
+      },
+      {
+        "date": "2026-10-14",
+        "equity": 99778.819124
+      },
+      {
+        "date": "2026-10-15",
+        "equity": 99866.31386
+      },
+      {
+        "date": "2026-10-18",
+        "equity": 100015.56901
+      },
+      {
+        "date": "2026-10-19",
+        "equity": 99902.340932
+      },
+      {
+        "date": "2026-10-20",
+        "equity": 99840.580519
+      },
+      {
+        "date": "2026-10-21",
+        "equity": 99737.645188
+      },
+      {
+        "date": "2026-10-22",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-10-25",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-10-26",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-10-27",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-10-28",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-10-29",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-01",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-02",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-03",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-04",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-05",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-08",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-09",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-10",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-11",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-12",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-15",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-16",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-17",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-18",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-19",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-22",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-23",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-24",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-25",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-26",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-29",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-11-30",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-12-01",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-12-02",
+        "equity": 99575.911894
+      },
+      {
+        "date": "2026-12-03",
+        "equity": 99575.911894
+      }
+    ]
+  },
+  "excluded_tail_sessions": [],
+  "signal_count": 32,
+  "holdout_note": "Chronological 70/30 descriptive split; no optimization, no claim of independent out-of-sample validation.",
+  "limitations": [
+    "Current 254-company snapshot creates survivorship bias; delisted equities absent.",
+    "Only about 520 calendar days available; short history, few trades and one market regime can be inconclusive.",
+    "Vendor retrospectively adjusted prices are not point-in-time corporate-action snapshots.",
+    "Quarantined bars cannot generate signals, execute orders or value exits; missing position marks are carried and counted.",
+    "TASI comparison uses observed close-to-close values over identical evaluation dates; stocks enter at next open.",
+    "No tax, spread beyond assumed slippage, liquidity capacity or dividend cash-flow model; adjusted closes embed vendor adjustments.",
+    "No reconstruction of how old source corrections were known in real time."
+  ],
+  "run_id": "47155005104",
+  "run_url": "https://github.com/saqerkhalel-gif/tasi-radar-3/actions/runs/47155005104",
+  "run_utc": "2026-12-03T16:49:08.490046+00:00",
+  "expected_session": "2026-12-03"
+}
