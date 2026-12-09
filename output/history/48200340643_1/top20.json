@@ -1,0 +1,4900 @@
+{
+  "run_utc": "2026-12-09T00:56:02.397589+00:00",
+  "run_url": "https://github.com/saqerkhalel-gif/tasi-radar-3/actions/runs/48200340643",
+  "expected_session": "2026-12-08",
+  "ranking_note": "Technical candidates including Early Watch/Wait; conditional targets, not guaranteed profits; Entry requires fresh stock and TASI data, 200 bars, synchronized RS, price+volume, upside >=10%, reward/risk >=2.",
+  "count": 20,
+  "results": [
+    {
+      "symbol": "8300",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 15.78,
+      "classification": "Early Watch",
+      "technical_score": 56,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "upside_below_10pct_or_no_target"
+      ],
+      "observations": {
+        "breakout20_with_volume": true,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": true,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 1360258.0,
+        "volume_avg20_prior": 305966.4,
+        "volume_ratio20": 4.445776,
+        "rsi14": 72.351021,
+        "macd": 0.584307,
+        "macd_signal": 0.360732,
+        "macd_histogram": 0.223575,
+        "atr14": 0.504774,
+        "ema20": 14.22192,
+        "ema50": 13.771887,
+        "ema200": 13.724587,
+        "support20": 12.68,
+        "resistance20": 15.6,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:13:32+03:00",
+            "value": 15.78,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 13.229807,
+            "high": 13.482194,
+            "center": 13.356,
+            "touches": 5,
+            "last_pivot_date": "2026-11-23",
+            "side": "support"
+          },
+          {
+            "low": 14.243807,
+            "high": 14.496194,
+            "center": 14.37,
+            "touches": 3,
+            "last_pivot_date": "2026-11-11",
+            "side": "support"
+          },
+          {
+            "low": 14.623806,
+            "high": 14.876194,
+            "center": 14.75,
+            "touches": 2,
+            "last_pivot_date": "2026-12-06",
+            "side": "support"
+          },
+          {
+            "low": 15.283807,
+            "high": 15.536194,
+            "center": 15.41,
+            "touches": 6,
+            "last_pivot_date": "2026-09-13",
+            "side": "support"
+          }
+        ],
+        "nearest_support": {
+          "low": 15.283807,
+          "high": 15.536194,
+          "center": 15.41,
+          "touches": 6,
+          "last_pivot_date": "2026-09-13",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 15.157613,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 12.1,
+            "date": "2026-11-03",
+            "confirmed_date": "2026-11-05"
+          },
+          {
+            "side": "support",
+            "price": 12.68,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          },
+          {
+            "side": "support",
+            "price": 14.68,
+            "date": "2026-12-06",
+            "confirmed_date": "2026-12-08"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": true,
+        "retest_level": 15.18,
+        "up_down_volume_ratio10": 5.889148,
+        "evidence": [
+          "confirmed_higher_lows",
+          "momentum_improving",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "momentum_improving",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed",
+        "close_above_prior_resistance20",
+        "price_and_volume_confirmed"
+      ],
+      "scenario": {
+        "trigger": 15.6,
+        "reclaim_trigger": 14.22192,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 15.157613,
+        "conditional_target": 17.15376,
+        "target_method": "conditional 127.2% swing extension (maximum 30% upside)",
+        "upside_pct": 8.705704,
+        "reward_risk": 2.207244,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 15.84,
+        "high_date": "2026-12-08",
+        "low": 11.01,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 13.99494,
+          "50": 13.425,
+          "61.8": 12.85506
+        },
+        "extension": {
+          "127.2": 17.15376,
+          "161.8": 18.82494
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "الوطنية",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:13:32+03:00",
+          "value": 15.78,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "4250",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 17.75,
+      "classification": "Early Watch",
+      "technical_score": 51,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": true,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": true,
+        "trend_ema": true,
+        "range_contraction": false,
+        "higher_lows": true,
+        "volume": 2754973.0,
+        "volume_avg20_prior": 1508247.75,
+        "volume_ratio20": 1.826605,
+        "rsi14": 70.703288,
+        "macd": 0.334472,
+        "macd_signal": 0.156896,
+        "macd_histogram": 0.177576,
+        "atr14": 0.466156,
+        "ema20": 16.529441,
+        "ema50": 16.409703,
+        "ema200": 16.458137,
+        "support20": 15.5,
+        "resistance20": 17.5,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:18:58+03:00",
+            "value": 17.75,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 15.453461,
+            "high": 15.686539,
+            "center": 15.57,
+            "touches": 2,
+            "last_pivot_date": "2026-11-26",
+            "side": "support"
+          },
+          {
+            "low": 15.738461,
+            "high": 15.971539,
+            "center": 15.855,
+            "touches": 2,
+            "last_pivot_date": "2026-11-16",
+            "side": "support"
+          },
+          {
+            "low": 16.280961,
+            "high": 16.51404,
+            "center": 16.397501,
+            "touches": 4,
+            "last_pivot_date": "2026-11-23",
+            "side": "support"
+          },
+          {
+            "low": 16.813461,
+            "high": 17.046539,
+            "center": 16.93,
+            "touches": 2,
+            "last_pivot_date": "2026-10-05",
+            "side": "support"
+          },
+          {
+            "low": 17.685127,
+            "high": 17.918206,
+            "center": 17.801667,
+            "touches": 6,
+            "last_pivot_date": "2026-10-07",
+            "side": "resistance"
+          },
+          {
+            "low": 18.10346,
+            "high": 18.336538,
+            "center": 18.219999,
+            "touches": 2,
+            "last_pivot_date": "2026-09-06",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 16.813461,
+          "high": 17.046539,
+          "center": 16.93,
+          "touches": 2,
+          "last_pivot_date": "2026-10-05",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 18.10346,
+          "high": 18.336538,
+          "center": 18.219999,
+          "touches": 2,
+          "last_pivot_date": "2026-09-06",
+          "side": "resistance"
+        },
+        "structural_invalidation": 16.696922,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 15.86,
+            "date": "2026-11-16",
+            "confirmed_date": "2026-11-18"
+          },
+          {
+            "side": "support",
+            "price": 15.5,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          },
+          {
+            "side": "support",
+            "price": 15.64,
+            "date": "2026-11-26",
+            "confirmed_date": "2026-11-30"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": true,
+        "retest_level": 17.190001,
+        "up_down_volume_ratio10": 4.325455,
+        "evidence": [
+          "confirmed_higher_lows",
+          "momentum_improving",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "momentum_improving",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "EMA_trend_confirmed",
+        "close_above_prior_resistance20",
+        "price_and_volume_confirmed"
+      ],
+      "scenario": {
+        "trigger": 17.5,
+        "reclaim_trigger": 16.529441,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 16.696922,
+        "conditional_target": 18.10346,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 1.991325,
+        "reward_risk": 0.335645,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 19.1,
+        "high_date": "2026-08-25",
+        "low": 14.17,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 16.05326,
+          "50": 16.635,
+          "61.8": 17.21674
+        },
+        "extension": {
+          "127.2": 12.82904,
+          "161.8": 11.12326
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "جبل عمر",
+      "sector": "إدارة وتطوير العقارات",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:18:58+03:00",
+          "value": 17.75,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "7203",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 655.0,
+      "classification": "Early Watch",
+      "technical_score": 48,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 86836.0,
+        "volume_avg20_prior": 101930.9,
+        "volume_ratio20": 0.85191,
+        "rsi14": 68.567337,
+        "macd": 15.046922,
+        "macd_signal": 10.564296,
+        "macd_histogram": 4.482626,
+        "atr14": 16.470001,
+        "ema20": 617.317257,
+        "ema50": 603.871347,
+        "ema200": 640.728062,
+        "support20": 581.5,
+        "resistance20": 652.5,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:17:50+03:00",
+            "value": 655.0,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 552.6325,
+            "high": 560.8675,
+            "center": 556.75,
+            "touches": 2,
+            "last_pivot_date": "2026-10-11",
+            "side": "support"
+          },
+          {
+            "low": 578.2575,
+            "high": 586.4925,
+            "center": 582.375,
+            "touches": 4,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 588.3825,
+            "high": 596.6175,
+            "center": 592.5,
+            "touches": 2,
+            "last_pivot_date": "2026-10-06",
+            "side": "support"
+          },
+          {
+            "low": 600.049166,
+            "high": 608.284167,
+            "center": 604.166667,
+            "touches": 3,
+            "last_pivot_date": "2026-11-16",
+            "side": "support"
+          },
+          {
+            "low": 617.5825,
+            "high": 625.8175,
+            "center": 621.7,
+            "touches": 5,
+            "last_pivot_date": "2026-11-18",
+            "side": "support"
+          },
+          {
+            "low": 625.8825,
+            "high": 634.1175,
+            "center": 630.0,
+            "touches": 2,
+            "last_pivot_date": "2026-11-02",
+            "side": "support"
+          }
+        ],
+        "nearest_support": {
+          "low": 625.8825,
+          "high": 634.1175,
+          "center": 630.0,
+          "touches": 2,
+          "last_pivot_date": "2026-11-02",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 621.765,
+        "confirmed_higher_lows": false,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 581.5,
+            "date": "2026-11-09",
+            "confirmed_date": "2026-11-11"
+          },
+          {
+            "side": "support",
+            "price": 602.0,
+            "date": "2026-11-16",
+            "confirmed_date": "2026-11-18"
+          },
+          {
+            "side": "support",
+            "price": 583.5,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": true,
+        "retest_level": 647.5,
+        "up_down_volume_ratio10": 2.725914,
+        "evidence": [
+          "momentum_improving",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "momentum_improving",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed",
+        "close_above_prior_resistance20"
+      ],
+      "scenario": {
+        "trigger": 652.5,
+        "reclaim_trigger": 617.317257,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 621.765,
+        "conditional_target": 659.0,
+        "target_method": "previous 90-session high",
+        "upside_pct": 0.610687,
+        "reward_risk": 0.120355,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 659.0,
+        "high_date": "2026-08-30",
+        "low": 506.0,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 564.446,
+          "50": 582.5,
+          "61.8": 600.554
+        },
+        "extension": {
+          "127.2": 464.384,
+          "161.8": 411.446
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "علم",
+      "sector": "التطبيقات وخدمات التقنية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:17:50+03:00",
+          "value": 655.0,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "3080",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 24.68,
+      "classification": "Early Watch",
+      "technical_score": 48,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": false,
+        "higher_lows": true,
+        "volume": 32689.0,
+        "volume_avg20_prior": 52139.7,
+        "volume_ratio20": 0.62695,
+        "rsi14": 65.991637,
+        "macd": 0.314133,
+        "macd_signal": 0.195963,
+        "macd_histogram": 0.11817,
+        "atr14": 0.398272,
+        "ema20": 23.835353,
+        "ema50": 23.672462,
+        "ema200": 24.118772,
+        "support20": 22.77,
+        "resistance20": 24.65,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:12:17+03:00",
+            "value": 24.68,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 22.715433,
+            "high": 22.914568,
+            "center": 22.815001,
+            "touches": 2,
+            "last_pivot_date": "2026-11-09",
+            "side": "support"
+          },
+          {
+            "low": 23.446432,
+            "high": 23.645568,
+            "center": 23.546,
+            "touches": 5,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 23.940432,
+            "high": 24.139568,
+            "center": 24.04,
+            "touches": 2,
+            "last_pivot_date": "2026-11-17",
+            "side": "support"
+          },
+          {
+            "low": 24.567932,
+            "high": 24.767067,
+            "center": 24.6675,
+            "touches": 4,
+            "last_pivot_date": "2026-12-03",
+            "side": "support"
+          },
+          {
+            "low": 24.875432,
+            "high": 25.074568,
+            "center": 24.975,
+            "touches": 2,
+            "last_pivot_date": "2026-09-08",
+            "side": "resistance"
+          },
+          {
+            "low": 25.400433,
+            "high": 25.599569,
+            "center": 25.500001,
+            "touches": 3,
+            "last_pivot_date": "2026-08-30",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 23.940432,
+          "high": 24.139568,
+          "center": 24.04,
+          "touches": 2,
+          "last_pivot_date": "2026-11-17",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 24.875432,
+          "high": 25.074568,
+          "center": 24.975,
+          "touches": 2,
+          "last_pivot_date": "2026-09-08",
+          "side": "resistance"
+        },
+        "structural_invalidation": 23.840864,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 22.860001,
+            "date": "2026-11-01",
+            "confirmed_date": "2026-11-03"
+          },
+          {
+            "side": "support",
+            "price": 22.77,
+            "date": "2026-11-09",
+            "confirmed_date": "2026-11-11"
+          },
+          {
+            "side": "support",
+            "price": 23.1,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": true,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": true,
+        "early_reversal_candidate": true,
+        "retest_level": 24.27,
+        "up_down_volume_ratio10": 3.307669,
+        "evidence": [
+          "confirmed_higher_lows",
+          "volatility_contraction",
+          "momentum_improving",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "volatility_contraction",
+        "momentum_improving",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "EMA_trend_confirmed",
+        "close_above_prior_resistance20"
+      ],
+      "scenario": {
+        "trigger": 24.65,
+        "reclaim_trigger": 23.835353,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 23.840864,
+        "conditional_target": 24.875432,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 0.791866,
+        "reward_risk": 0.232897,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 25.620001,
+        "high_date": "2026-08-30",
+        "low": 21.1,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 22.826641,
+          "50": 23.360001,
+          "61.8": 23.893361
+        },
+        "extension": {
+          "127.2": 19.87056,
+          "161.8": 18.30664
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "أسمنت الشرقية",
+      "sector": "المواد الأساسية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:12:17+03:00",
+          "value": 24.68,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "4005",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 118.6,
+      "classification": "Early Watch",
+      "technical_score": 43,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": false,
+        "higher_lows": true,
+        "volume": 67977.0,
+        "volume_avg20_prior": 58886.25,
+        "volume_ratio20": 1.154378,
+        "rsi14": 63.118626,
+        "macd": 2.400906,
+        "macd_signal": 2.160862,
+        "macd_histogram": 0.240044,
+        "atr14": 3.649503,
+        "ema20": 112.532983,
+        "ema50": 110.517738,
+        "ema200": 118.146949,
+        "support20": 108.099998,
+        "resistance20": 117.099998,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:18:01+03:00",
+            "value": 118.6,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 99.687623,
+            "high": 101.512374,
+            "center": 100.599998,
+            "touches": 2,
+            "last_pivot_date": "2026-11-03",
+            "side": "support"
+          },
+          {
+            "low": 108.687623,
+            "high": 110.512374,
+            "center": 109.599998,
+            "touches": 4,
+            "last_pivot_date": "2026-11-29",
+            "side": "support"
+          },
+          {
+            "low": 110.887623,
+            "high": 112.712375,
+            "center": 111.799999,
+            "touches": 2,
+            "last_pivot_date": "2026-11-01",
+            "side": "support"
+          },
+          {
+            "low": 114.267625,
+            "high": 116.092376,
+            "center": 115.18,
+            "touches": 5,
+            "last_pivot_date": "2026-11-23",
+            "side": "support"
+          },
+          {
+            "low": 118.704292,
+            "high": 120.529043,
+            "center": 119.616667,
+            "touches": 6,
+            "last_pivot_date": "2026-12-02",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 114.267625,
+          "high": 116.092376,
+          "center": 115.18,
+          "touches": 5,
+          "last_pivot_date": "2026-11-23",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 118.704292,
+          "high": 120.529043,
+          "center": 119.616667,
+          "touches": 6,
+          "last_pivot_date": "2026-12-02",
+          "side": "resistance"
+        },
+        "structural_invalidation": 113.355249,
+        "confirmed_higher_lows": false,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 110.0,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          },
+          {
+            "side": "support",
+            "price": 109.199997,
+            "date": "2026-11-26",
+            "confirmed_date": "2026-11-30"
+          },
+          {
+            "side": "support",
+            "price": 109.199997,
+            "date": "2026-11-29",
+            "confirmed_date": "2026-12-01"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": true,
+        "retest_level": 115.5,
+        "up_down_volume_ratio10": 3.152906,
+        "evidence": [
+          "momentum_improving",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "momentum_improving",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "EMA_trend_confirmed",
+        "close_above_prior_resistance20"
+      ],
+      "scenario": {
+        "trigger": 117.099998,
+        "reclaim_trigger": 112.532983,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 113.355249,
+        "conditional_target": 118.704292,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 0.087936,
+        "reward_risk": 0.019885,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 131.0,
+        "high_date": "2026-08-23",
+        "low": 86.0,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 103.19,
+          "50": 108.5,
+          "61.8": 113.81
+        },
+        "extension": {
+          "127.2": 73.76,
+          "161.8": 58.19
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "رعاية",
+      "sector": "الرعاية الصحية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:18:01+03:00",
+          "value": 118.6,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8280",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 14.02,
+      "classification": "Early Watch",
+      "technical_score": 33,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "failed_upside_breakout",
+        "insufficient_entry_indicators",
+        "price_not_confirmed"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": true,
+        "trend_ema": true,
+        "range_contraction": false,
+        "higher_lows": true,
+        "volume": 525413.0,
+        "volume_avg20_prior": 198289.7,
+        "volume_ratio20": 2.649724,
+        "rsi14": 66.833487,
+        "macd": 0.295027,
+        "macd_signal": 0.192127,
+        "macd_histogram": 0.1029,
+        "atr14": 0.520378,
+        "ema20": 13.1118,
+        "ema50": 12.967191,
+        "ema200": 12.749911,
+        "support20": 12.31,
+        "resistance20": 14.23,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:12:58+03:00",
+            "value": 14.02,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 11.749906,
+            "high": 12.010095,
+            "center": 11.88,
+            "touches": 2,
+            "last_pivot_date": "2026-10-15",
+            "side": "support"
+          },
+          {
+            "low": 12.388477,
+            "high": 12.648666,
+            "center": 12.518571,
+            "touches": 7,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 12.906572,
+            "high": 13.166761,
+            "center": 13.036667,
+            "touches": 3,
+            "last_pivot_date": "2026-12-03",
+            "side": "support"
+          },
+          {
+            "low": 13.709905,
+            "high": 13.970094,
+            "center": 13.84,
+            "touches": 3,
+            "last_pivot_date": "2026-11-10",
+            "side": "support"
+          },
+          {
+            "low": 15.579905,
+            "high": 15.840095,
+            "center": 15.71,
+            "touches": 4,
+            "last_pivot_date": "2026-09-10",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 13.709905,
+          "high": 13.970094,
+          "center": 13.84,
+          "touches": 3,
+          "last_pivot_date": "2026-11-10",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 15.579905,
+          "high": 15.840095,
+          "center": 15.71,
+          "touches": 4,
+          "last_pivot_date": "2026-09-10",
+          "side": "resistance"
+        },
+        "structural_invalidation": 13.579811,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 12.5,
+            "date": "2026-11-18",
+            "confirmed_date": "2026-11-22"
+          },
+          {
+            "side": "support",
+            "price": 12.31,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          },
+          {
+            "side": "support",
+            "price": 12.94,
+            "date": "2026-12-03",
+            "confirmed_date": "2026-12-07"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": true,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": true,
+        "retest_level": 13.7,
+        "up_down_volume_ratio10": 5.522059,
+        "evidence": [
+          "confirmed_higher_lows",
+          "momentum_improving",
+          "demand_volume_improving",
+          "false_upside_breakout",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "momentum_improving",
+        "demand_volume_improving",
+        "false_upside_breakout",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 14.23,
+        "reclaim_trigger": 13.1118,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 13.579811,
+        "conditional_target": 15.579905,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 11.126287,
+        "reward_risk": 3.543715,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 15.88,
+        "high_date": "2026-08-09",
+        "low": 9.98,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 12.2338,
+          "50": 12.93,
+          "61.8": 13.6262
+        },
+        "extension": {
+          "127.2": 8.375199,
+          "161.8": 6.333799
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "ليفا",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:12:58+03:00",
+          "value": 14.02,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8250",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 31.64,
+      "classification": "Early Watch",
+      "technical_score": 33,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 83943.0,
+        "volume_avg20_prior": 73627.25,
+        "volume_ratio20": 1.140108,
+        "rsi14": 72.08099,
+        "macd": 0.811542,
+        "macd_signal": 0.444866,
+        "macd_histogram": 0.366676,
+        "atr14": 0.917428,
+        "ema20": 29.345027,
+        "ema50": 29.11642,
+        "ema200": 28.486201,
+        "support20": 26.219999,
+        "resistance20": 31.26,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:19:16+03:00",
+            "value": 31.64,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 25.030643,
+            "high": 25.489357,
+            "center": 25.26,
+            "touches": 3,
+            "last_pivot_date": "2026-11-08",
+            "side": "support"
+          },
+          {
+            "low": 27.030643,
+            "high": 27.489357,
+            "center": 27.26,
+            "touches": 3,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 27.840643,
+            "high": 28.299357,
+            "center": 28.07,
+            "touches": 2,
+            "last_pivot_date": "2026-11-12",
+            "side": "support"
+          },
+          {
+            "low": 28.403977,
+            "high": 28.862691,
+            "center": 28.633334,
+            "touches": 3,
+            "last_pivot_date": "2026-11-22",
+            "side": "support"
+          },
+          {
+            "low": 30.830643,
+            "high": 31.289357,
+            "center": 31.06,
+            "touches": 6,
+            "last_pivot_date": "2026-12-01",
+            "side": "support"
+          },
+          {
+            "low": 32.203977,
+            "high": 32.662691,
+            "center": 32.433334,
+            "touches": 3,
+            "last_pivot_date": "2026-09-02",
+            "side": "resistance"
+          },
+          {
+            "low": 33.13731,
+            "high": 33.596024,
+            "center": 33.366667,
+            "touches": 3,
+            "last_pivot_date": "2026-09-20",
+            "side": "resistance"
+          },
+          {
+            "low": 34.030643,
+            "high": 34.489357,
+            "center": 34.26,
+            "touches": 2,
+            "last_pivot_date": "2026-08-10",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 30.830643,
+          "high": 31.289357,
+          "center": 31.06,
+          "touches": 6,
+          "last_pivot_date": "2026-12-01",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 32.203977,
+          "high": 32.662691,
+          "center": 32.433334,
+          "touches": 3,
+          "last_pivot_date": "2026-09-02",
+          "side": "resistance"
+        },
+        "structural_invalidation": 30.601286,
+        "confirmed_higher_lows": false,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 25.1,
+            "date": "2026-11-08",
+            "confirmed_date": "2026-11-10"
+          },
+          {
+            "side": "support",
+            "price": 27.34,
+            "date": "2026-11-19",
+            "confirmed_date": "2026-11-23"
+          },
+          {
+            "side": "support",
+            "price": 27.32,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 4.170565,
+        "evidence": [
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "demand_volume_improving",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed",
+        "close_above_prior_resistance20"
+      ],
+      "scenario": {
+        "trigger": 31.26,
+        "reclaim_trigger": 29.345027,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 30.601286,
+        "conditional_target": 32.203977,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 1.782482,
+        "reward_risk": 0.542957,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 34.400002,
+        "high_date": "2026-08-05",
+        "low": 25.1,
+        "low_date": "2026-11-08",
+        "retracement": {
+          "38.2": 28.652601,
+          "50": 29.750001,
+          "61.8": 30.847401
+        },
+        "extension": {
+          "127.2": 22.5704,
+          "161.8": 19.3526
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "جي آي جي",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:19:16+03:00",
+          "value": 31.64,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "4310",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 19.66,
+      "classification": "Early Watch",
+      "technical_score": 33,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 262315.0,
+        "volume_avg20_prior": 460523.85,
+        "volume_ratio20": 0.569601,
+        "rsi14": 49.847749,
+        "macd": -0.049594,
+        "macd_signal": -0.080008,
+        "macd_histogram": 0.030414,
+        "atr14": 0.805708,
+        "ema20": 19.645185,
+        "ema50": 19.566192,
+        "ema200": 16.659203,
+        "support20": 18.700001,
+        "resistance20": 21.59,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:11:25+03:00",
+            "value": 19.66,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 16.858573,
+            "high": 17.261427,
+            "center": 17.06,
+            "touches": 2,
+            "last_pivot_date": "2026-10-26",
+            "side": "support"
+          },
+          {
+            "low": 17.548573,
+            "high": 17.951427,
+            "center": 17.75,
+            "touches": 2,
+            "last_pivot_date": "2026-09-15",
+            "side": "support"
+          },
+          {
+            "low": 18.426573,
+            "high": 18.829427,
+            "center": 18.628,
+            "touches": 5,
+            "last_pivot_date": "2026-11-30",
+            "side": "support"
+          },
+          {
+            "low": 19.551072,
+            "high": 19.953926,
+            "center": 19.752499,
+            "touches": 4,
+            "last_pivot_date": "2026-11-23",
+            "side": "resistance"
+          },
+          {
+            "low": 20.594573,
+            "high": 20.997427,
+            "center": 20.796,
+            "touches": 5,
+            "last_pivot_date": "2026-11-30",
+            "side": "resistance"
+          },
+          {
+            "low": 22.895239,
+            "high": 23.298093,
+            "center": 23.096666,
+            "touches": 3,
+            "last_pivot_date": "2026-10-13",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 18.426573,
+          "high": 18.829427,
+          "center": 18.628,
+          "touches": 5,
+          "last_pivot_date": "2026-11-30",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 20.594573,
+          "high": 20.997427,
+          "center": 20.796,
+          "touches": 5,
+          "last_pivot_date": "2026-11-30",
+          "side": "resistance"
+        },
+        "structural_invalidation": 18.225146,
+        "confirmed_higher_lows": false,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 18.719999,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          },
+          {
+            "side": "support",
+            "price": 18.700001,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          },
+          {
+            "side": "support",
+            "price": 18.700001,
+            "date": "2026-11-30",
+            "confirmed_date": "2026-12-02"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 1.503573,
+        "evidence": [
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "demand_volume_improving",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed",
+        "EMA20_reclaim"
+      ],
+      "scenario": {
+        "trigger": 21.59,
+        "reclaim_trigger": 19.645185,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 18.225146,
+        "conditional_target": 20.594573,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 4.753677,
+        "reward_risk": 0.651336,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 23.219999,
+        "high_date": "2026-09-30",
+        "low": 15.05,
+        "low_date": "2026-08-03",
+        "retracement": {
+          "38.2": 20.09906,
+          "50": 19.135,
+          "61.8": 18.17094
+        },
+        "extension": {
+          "127.2": 25.442239,
+          "161.8": 28.269059
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "مدينة المعرفة",
+      "sector": "إدارة وتطوير العقارات",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:11:25+03:00",
+          "value": 19.66,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "2150",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 38.36,
+      "classification": "Early Watch",
+      "technical_score": 31,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "failed_upside_breakout",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": true,
+        "trend_ema": true,
+        "range_contraction": false,
+        "higher_lows": true,
+        "volume": 178101.0,
+        "volume_avg20_prior": 117175.05,
+        "volume_ratio20": 1.519957,
+        "rsi14": 72.009531,
+        "macd": 0.638773,
+        "macd_signal": 0.415834,
+        "macd_histogram": 0.22294,
+        "atr14": 0.65305,
+        "ema20": 36.659928,
+        "ema50": 36.024938,
+        "ema200": 36.071349,
+        "support20": 34.5,
+        "resistance20": 38.380001,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:12:58+03:00",
+            "value": 38.36,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 33.281094,
+            "high": 33.60762,
+            "center": 33.444357,
+            "touches": 2,
+            "last_pivot_date": "2026-10-15",
+            "side": "support"
+          },
+          {
+            "low": 34.738686,
+            "high": 35.065212,
+            "center": 34.901949,
+            "touches": 9,
+            "last_pivot_date": "2026-11-22",
+            "side": "support"
+          },
+          {
+            "low": 35.270871,
+            "high": 35.597396,
+            "center": 35.434134,
+            "touches": 3,
+            "last_pivot_date": "2026-11-29",
+            "side": "support"
+          },
+          {
+            "low": 35.673777,
+            "high": 36.000302,
+            "center": 35.83704,
+            "touches": 2,
+            "last_pivot_date": "2026-11-16",
+            "side": "support"
+          },
+          {
+            "low": 36.118637,
+            "high": 36.445162,
+            "center": 36.281899,
+            "touches": 3,
+            "last_pivot_date": "2026-11-24",
+            "side": "support"
+          },
+          {
+            "low": 38.861682,
+            "high": 39.188207,
+            "center": 39.024945,
+            "touches": 2,
+            "last_pivot_date": "2026-08-27",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 36.118637,
+          "high": 36.445162,
+          "center": 36.281899,
+          "touches": 3,
+          "last_pivot_date": "2026-11-24",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 38.861682,
+          "high": 39.188207,
+          "center": 39.024945,
+          "touches": 2,
+          "last_pivot_date": "2026-08-27",
+          "side": "resistance"
+        },
+        "structural_invalidation": 35.955374,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 35.880001,
+            "date": "2026-11-16",
+            "confirmed_date": "2026-11-18"
+          },
+          {
+            "side": "support",
+            "price": 34.5,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          },
+          {
+            "side": "support",
+            "price": 35.380001,
+            "date": "2026-11-29",
+            "confirmed_date": "2026-12-01"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": true,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": true,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": true,
+        "early_reversal_candidate": true,
+        "retest_level": 38.080002,
+        "up_down_volume_ratio10": 7.40733,
+        "evidence": [
+          "confirmed_higher_lows",
+          "volatility_contraction",
+          "momentum_improving",
+          "demand_volume_improving",
+          "false_upside_breakout",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "volatility_contraction",
+        "momentum_improving",
+        "demand_volume_improving",
+        "false_upside_breakout",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 38.380001,
+        "reclaim_trigger": 36.659928,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 35.955374,
+        "conditional_target": 38.861682,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 1.307826,
+        "reward_risk": 0.208632,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 39.044527,
+        "high_date": "2026-08-24",
+        "low": 32.308658,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 34.88176,
+          "50": 35.676592,
+          "61.8": 36.471425
+        },
+        "extension": {
+          "127.2": 30.476501,
+          "161.8": 28.14589
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "زجاج",
+      "sector": "المواد الأساسية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:12:58+03:00",
+          "value": 38.36,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8010",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 94.05,
+      "classification": "Early Watch",
+      "technical_score": 30,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 150196.0,
+        "volume_avg20_prior": 365405.65,
+        "volume_ratio20": 0.411039,
+        "rsi14": 60.708382,
+        "macd": 2.372832,
+        "macd_signal": 1.984571,
+        "macd_histogram": 0.388261,
+        "atr14": 2.680519,
+        "ema20": 90.477261,
+        "ema50": 88.589078,
+        "ema200": 89.439215,
+        "support20": 85.849998,
+        "resistance20": 95.949997,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-09-06",
+          "2026-09-07",
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:14:56+03:00",
+            "value": 94.05,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [
+          "2026-09-06",
+          "2026-09-07"
+        ],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 3,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 85.013202,
+            "high": 86.353462,
+            "center": 85.683332,
+            "touches": 3,
+            "last_pivot_date": "2026-11-23",
+            "side": "support"
+          },
+          {
+            "low": 87.924315,
+            "high": 89.264574,
+            "center": 88.594444,
+            "touches": 3,
+            "last_pivot_date": "2026-09-21",
+            "side": "support"
+          },
+          {
+            "low": 90.706954,
+            "high": 92.047213,
+            "center": 91.377084,
+            "touches": 8,
+            "last_pivot_date": "2026-12-06",
+            "side": "support"
+          },
+          {
+            "low": 94.350702,
+            "high": 95.690962,
+            "center": 95.020832,
+            "touches": 4,
+            "last_pivot_date": "2026-12-02",
+            "side": "resistance"
+          },
+          {
+            "low": 96.313204,
+            "high": 97.653463,
+            "center": 96.983334,
+            "touches": 2,
+            "last_pivot_date": "2026-09-10",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 90.706954,
+          "high": 92.047213,
+          "center": 91.377084,
+          "touches": 8,
+          "last_pivot_date": "2026-12-06",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 94.350702,
+          "high": 95.690962,
+          "center": 95.020832,
+          "touches": 4,
+          "last_pivot_date": "2026-12-02",
+          "side": "resistance"
+        },
+        "structural_invalidation": 90.036824,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 74.650002,
+            "date": "2026-11-02",
+            "confirmed_date": "2026-11-04"
+          },
+          {
+            "side": "support",
+            "price": 85.849998,
+            "date": "2026-11-23",
+            "confirmed_date": "2026-11-25"
+          },
+          {
+            "side": "support",
+            "price": 92.050003,
+            "date": "2026-12-06",
+            "confirmed_date": "2026-12-08"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": true,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": true,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 5.003143,
+        "evidence": [
+          "confirmed_higher_lows",
+          "volatility_contraction",
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "volatility_contraction",
+        "demand_volume_improving",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 95.949997,
+        "reclaim_trigger": 90.477261,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 90.036824,
+        "conditional_target": 94.350702,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 0.319726,
+        "reward_risk": 0.074929,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 137.5,
+        "high_date": "2026-09-06",
+        "low": 71.0,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 96.403,
+          "50": 104.25,
+          "61.8": 112.097
+        },
+        "extension": {
+          "127.2": 52.912,
+          "161.8": 29.903
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "التعاونية",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:14:56+03:00",
+          "value": 94.05,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8230",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 50.85,
+      "classification": "Early Watch",
+      "technical_score": 28,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 260949.0,
+        "volume_avg20_prior": 237958.45,
+        "volume_ratio20": 1.096616,
+        "rsi14": 60.69081,
+        "macd": 0.810418,
+        "macd_signal": 0.396369,
+        "macd_histogram": 0.414049,
+        "atr14": 1.504649,
+        "ema20": 49.080817,
+        "ema50": 49.023683,
+        "ema200": 50.710563,
+        "support20": 45.459999,
+        "resistance20": 53.599998,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:15:05+03:00",
+            "value": 50.85,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 44.803838,
+            "high": 45.556162,
+            "center": 45.18,
+            "touches": 2,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 47.773837,
+            "high": 48.526162,
+            "center": 48.15,
+            "touches": 2,
+            "last_pivot_date": "2026-10-27",
+            "side": "support"
+          },
+          {
+            "low": 49.637172,
+            "high": 50.389496,
+            "center": 50.013334,
+            "touches": 3,
+            "last_pivot_date": "2026-11-12",
+            "side": "support"
+          },
+          {
+            "low": 51.307171,
+            "high": 52.059495,
+            "center": 51.683333,
+            "touches": 3,
+            "last_pivot_date": "2026-10-06",
+            "side": "resistance"
+          },
+          {
+            "low": 53.423837,
+            "high": 54.176161,
+            "center": 53.799999,
+            "touches": 2,
+            "last_pivot_date": "2026-12-02",
+            "side": "resistance"
+          },
+          {
+            "low": 54.348836,
+            "high": 55.101161,
+            "center": 54.724998,
+            "touches": 2,
+            "last_pivot_date": "2026-09-07",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 49.637172,
+          "high": 50.389496,
+          "center": 50.013334,
+          "touches": 3,
+          "last_pivot_date": "2026-11-12",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 51.307171,
+          "high": 52.059495,
+          "center": 51.683333,
+          "touches": 3,
+          "last_pivot_date": "2026-10-06",
+          "side": "resistance"
+        },
+        "structural_invalidation": 49.261009,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 40.560001,
+            "date": "2026-10-25",
+            "confirmed_date": "2026-10-27"
+          },
+          {
+            "side": "support",
+            "price": 44.900002,
+            "date": "2026-11-02",
+            "confirmed_date": "2026-11-04"
+          },
+          {
+            "side": "support",
+            "price": 45.459999,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 50.5,
+        "up_down_volume_ratio10": 3.181186,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 53.599998,
+        "reclaim_trigger": 49.080817,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 49.261009,
+        "conditional_target": 51.307171,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 0.899058,
+        "reward_risk": 0.287712,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 58.5,
+        "high_date": "2026-08-27",
+        "low": 40.560001,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 47.413081,
+          "50": 49.530001,
+          "61.8": 51.646921
+        },
+        "extension": {
+          "127.2": 35.680322,
+          "161.8": 29.473082
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "تكافل الراجحي",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:15:05+03:00",
+          "value": 50.85,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "6014",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 49.0,
+      "classification": "Early Watch",
+      "technical_score": 28,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 146398.0,
+        "volume_avg20_prior": 122787.9,
+        "volume_ratio20": 1.192284,
+        "rsi14": 66.186772,
+        "macd": 2.057775,
+        "macd_signal": 1.820418,
+        "macd_histogram": 0.237357,
+        "atr14": 1.693101,
+        "ema20": 46.100034,
+        "ema50": 43.338642,
+        "ema200": 41.547945,
+        "support20": 41.440248,
+        "resistance20": 50.900002,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:16:33+03:00",
+            "value": 49.0,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 36.39277,
+            "high": 37.23932,
+            "center": 36.816045,
+            "touches": 3,
+            "last_pivot_date": "2026-11-01",
+            "side": "support"
+          },
+          {
+            "low": 37.751085,
+            "high": 38.597636,
+            "center": 38.174361,
+            "touches": 2,
+            "last_pivot_date": "2026-10-20",
+            "side": "support"
+          },
+          {
+            "low": 38.895626,
+            "high": 39.742177,
+            "center": 39.318901,
+            "touches": 4,
+            "last_pivot_date": "2026-10-28",
+            "side": "support"
+          },
+          {
+            "low": 39.969914,
+            "high": 40.816464,
+            "center": 40.393189,
+            "touches": 4,
+            "last_pivot_date": "2026-09-27",
+            "side": "support"
+          },
+          {
+            "low": 41.343405,
+            "high": 42.189956,
+            "center": 41.76668,
+            "touches": 6,
+            "last_pivot_date": "2026-11-10",
+            "side": "support"
+          },
+          {
+            "low": 42.895787,
+            "high": 43.742338,
+            "center": 43.319063,
+            "touches": 2,
+            "last_pivot_date": "2026-11-26",
+            "side": "support"
+          },
+          {
+            "low": 45.407665,
+            "high": 46.254215,
+            "center": 45.83094,
+            "touches": 2,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          }
+        ],
+        "nearest_support": {
+          "low": 45.407665,
+          "high": 46.254215,
+          "center": 45.83094,
+          "touches": 2,
+          "last_pivot_date": "2026-11-25",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 44.984389,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 37.039691,
+            "date": "2026-11-01",
+            "confirmed_date": "2026-11-03"
+          },
+          {
+            "side": "support",
+            "price": 41.440248,
+            "date": "2026-11-10",
+            "confirmed_date": "2026-11-12"
+          },
+          {
+            "side": "support",
+            "price": 43.560001,
+            "date": "2026-11-26",
+            "confirmed_date": "2026-11-30"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 47.754955,
+        "up_down_volume_ratio10": 3.395402,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 50.900002,
+        "reclaim_trigger": 46.100034,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 44.984389,
+        "conditional_target": 50.900002,
+        "target_method": "previous 90-session high",
+        "upside_pct": 3.877554,
+        "reward_risk": 0.473154,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 50.900002,
+        "high_date": "2026-12-03",
+        "low": 33.823134,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 44.376638,
+          "50": 42.361568,
+          "61.8": 40.346498
+        },
+        "extension": {
+          "127.2": 55.544909,
+          "161.8": 61.453505
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "الآمار",
+      "sector": "الخدمات الاستهلاكية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:16:33+03:00",
+          "value": 49.0,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "4323",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 28.28,
+      "classification": "Early Watch",
+      "technical_score": 28,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 33520.0,
+        "volume_avg20_prior": 136271.75,
+        "volume_ratio20": 0.245979,
+        "rsi14": 64.101037,
+        "macd": 1.087134,
+        "macd_signal": 1.086019,
+        "macd_histogram": 0.001116,
+        "atr14": 0.915869,
+        "ema20": 27.429841,
+        "ema50": 26.104568,
+        "ema200": 27.274281,
+        "support20": 23.780001,
+        "resistance20": 29.68,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:10:17+03:00",
+            "value": 28.28,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 23.201033,
+            "high": 23.658968,
+            "center": 23.43,
+            "touches": 3,
+            "last_pivot_date": "2026-11-08",
+            "side": "support"
+          },
+          {
+            "low": 24.241033,
+            "high": 24.698968,
+            "center": 24.47,
+            "touches": 2,
+            "last_pivot_date": "2026-10-06",
+            "side": "support"
+          },
+          {
+            "low": 24.793278,
+            "high": 25.251212,
+            "center": 25.022245,
+            "touches": 5,
+            "last_pivot_date": "2026-11-02",
+            "side": "support"
+          },
+          {
+            "low": 25.419484,
+            "high": 25.877419,
+            "center": 25.648451,
+            "touches": 3,
+            "last_pivot_date": "2026-11-22",
+            "side": "support"
+          },
+          {
+            "low": 26.143811,
+            "high": 26.601745,
+            "center": 26.372778,
+            "touches": 3,
+            "last_pivot_date": "2026-09-13",
+            "side": "support"
+          }
+        ],
+        "nearest_support": {
+          "low": 26.143811,
+          "high": 26.601745,
+          "center": 26.372778,
+          "touches": 3,
+          "last_pivot_date": "2026-09-13",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 25.914843,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 20.35,
+            "date": "2026-10-26",
+            "confirmed_date": "2026-10-28"
+          },
+          {
+            "side": "support",
+            "price": 23.549999,
+            "date": "2026-11-08",
+            "confirmed_date": "2026-11-10"
+          },
+          {
+            "side": "support",
+            "price": 25.9,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 28.219999,
+        "up_down_volume_ratio10": 4.355292,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 29.68,
+        "reclaim_trigger": 27.429841,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 25.914843,
+        "conditional_target": 29.68,
+        "target_method": "previous 90-session high",
+        "upside_pct": 4.950496,
+        "reward_risk": 0.591927,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 29.68,
+        "high_date": "2026-12-03",
+        "low": 20.35,
+        "low_date": "2026-10-26",
+        "retracement": {
+          "38.2": 26.11594,
+          "50": 25.015,
+          "61.8": 23.91406
+        },
+        "extension": {
+          "127.2": 32.21776,
+          "161.8": 35.44594
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "سمو",
+      "sector": "إدارة وتطوير العقارات",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:10:17+03:00",
+          "value": 28.28,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "3040",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 44.48,
+      "classification": "Early Watch",
+      "technical_score": 28,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 42558.0,
+        "volume_avg20_prior": 69730.75,
+        "volume_ratio20": 0.610319,
+        "rsi14": 60.77613,
+        "macd": 0.346987,
+        "macd_signal": 0.200813,
+        "macd_histogram": 0.146174,
+        "atr14": 0.564157,
+        "ema20": 43.776079,
+        "ema50": 43.567885,
+        "ema200": 43.087154,
+        "support20": 42.740002,
+        "resistance20": 44.740002,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:13:22+03:00",
+            "value": 44.48,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 41.82896,
+            "high": 42.111039,
+            "center": 41.969999,
+            "touches": 2,
+            "last_pivot_date": "2026-11-03",
+            "side": "support"
+          },
+          {
+            "low": 42.697787,
+            "high": 42.979866,
+            "center": 42.838826,
+            "touches": 3,
+            "last_pivot_date": "2026-11-22",
+            "side": "support"
+          },
+          {
+            "low": 43.142962,
+            "high": 43.425041,
+            "center": 43.284001,
+            "touches": 5,
+            "last_pivot_date": "2026-11-16",
+            "side": "support"
+          },
+          {
+            "low": 43.614562,
+            "high": 43.896641,
+            "center": 43.755602,
+            "touches": 3,
+            "last_pivot_date": "2026-12-06",
+            "side": "support"
+          },
+          {
+            "low": 44.411005,
+            "high": 44.693084,
+            "center": 44.552045,
+            "touches": 4,
+            "last_pivot_date": "2026-12-03",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 43.614562,
+          "high": 43.896641,
+          "center": 43.755602,
+          "touches": 3,
+          "last_pivot_date": "2026-12-06",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 43.473523,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 42.799999,
+            "date": "2026-11-17",
+            "confirmed_date": "2026-11-19"
+          },
+          {
+            "side": "support",
+            "price": 42.759998,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          },
+          {
+            "side": "support",
+            "price": 43.919998,
+            "date": "2026-12-06",
+            "confirmed_date": "2026-12-08"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 44.18,
+        "up_down_volume_ratio10": 3.948,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 44.740002,
+        "reclaim_trigger": 43.776079,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 43.473523,
+        "conditional_target": 46.700001,
+        "target_method": "previous 90-session high",
+        "upside_pct": 4.991009,
+        "reward_risk": 2.205714,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 46.700001,
+        "high_date": "2026-10-27",
+        "low": 41.279999,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 44.62956,
+          "50": 43.99,
+          "61.8": 43.35044
+        },
+        "extension": {
+          "127.2": 48.174241,
+          "161.8": 50.049562
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "أسمنت القصيم",
+      "sector": "المواد الأساسية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:13:22+03:00",
+          "value": 44.48,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "2284",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 28.14,
+      "classification": "Early Watch",
+      "technical_score": 28,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 12033.0,
+        "volume_avg20_prior": 68736.95,
+        "volume_ratio20": 0.175059,
+        "rsi14": 66.083814,
+        "macd": 0.44647,
+        "macd_signal": 0.406216,
+        "macd_histogram": 0.040253,
+        "atr14": 0.399096,
+        "ema20": 27.583251,
+        "ema50": 27.130848,
+        "ema200": 27.372546,
+        "support20": 26.52,
+        "resistance20": 28.48,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:10:16+03:00",
+            "value": 28.14,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 25.920226,
+            "high": 26.119775,
+            "center": 26.02,
+            "touches": 2,
+            "last_pivot_date": "2026-11-03",
+            "side": "support"
+          },
+          {
+            "low": 26.868797,
+            "high": 27.068345,
+            "center": 26.968571,
+            "touches": 7,
+            "last_pivot_date": "2026-11-22",
+            "side": "support"
+          },
+          {
+            "low": 27.190226,
+            "high": 27.389774,
+            "center": 27.29,
+            "touches": 2,
+            "last_pivot_date": "2026-11-26",
+            "side": "support"
+          },
+          {
+            "low": 28.120225,
+            "high": 28.319773,
+            "center": 28.219999,
+            "touches": 2,
+            "last_pivot_date": "2026-09-07",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 27.190226,
+          "high": 27.389774,
+          "center": 27.29,
+          "touches": 2,
+          "last_pivot_date": "2026-11-26",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 27.090452,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 25.940001,
+            "date": "2026-11-03",
+            "confirmed_date": "2026-11-05"
+          },
+          {
+            "side": "support",
+            "price": 26.959999,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          },
+          {
+            "side": "support",
+            "price": 27.26,
+            "date": "2026-11-26",
+            "confirmed_date": "2026-11-30"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 27.9,
+        "up_down_volume_ratio10": 3.206497,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 28.48,
+        "reclaim_trigger": 27.583251,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 27.090452,
+        "conditional_target": 29.390705,
+        "target_method": "previous 90-session high",
+        "upside_pct": 4.444581,
+        "reward_risk": 1.191661,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 29.390705,
+        "high_date": "2026-08-03",
+        "low": 24.799999,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 26.553649,
+          "50": 27.095352,
+          "61.8": 27.637055
+        },
+        "extension": {
+          "127.2": 23.551327,
+          "161.8": 21.962943
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "المطاحن الحديثة",
+      "sector": "إنتاج الأغذية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:10:16+03:00",
+          "value": 28.14,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "2222",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 26.78,
+      "classification": "Early Watch",
+      "technical_score": 28,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 4188175.0,
+        "volume_avg20_prior": 8661803.55,
+        "volume_ratio20": 0.483522,
+        "rsi14": 63.259928,
+        "macd": 0.308494,
+        "macd_signal": 0.292574,
+        "macd_histogram": 0.01592,
+        "atr14": 0.25162,
+        "ema20": 26.472535,
+        "ema50": 26.072446,
+        "ema200": 25.526274,
+        "support20": 25.136941,
+        "resistance20": 27.0,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:18:50+03:00",
+            "value": 26.78,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 24.724434,
+            "high": 24.858334,
+            "center": 24.791384,
+            "touches": 2,
+            "last_pivot_date": "2026-10-15",
+            "side": "support"
+          },
+          {
+            "low": 25.055182,
+            "high": 25.189082,
+            "center": 25.122132,
+            "touches": 4,
+            "last_pivot_date": "2026-11-10",
+            "side": "support"
+          },
+          {
+            "low": 25.491244,
+            "high": 25.625144,
+            "center": 25.558194,
+            "touches": 6,
+            "last_pivot_date": "2026-10-18",
+            "side": "support"
+          },
+          {
+            "low": 25.757594,
+            "high": 25.891494,
+            "center": 25.824544,
+            "touches": 9,
+            "last_pivot_date": "2026-11-09",
+            "side": "support"
+          },
+          {
+            "low": 26.114432,
+            "high": 26.248332,
+            "center": 26.181382,
+            "touches": 3,
+            "last_pivot_date": "2026-11-23",
+            "side": "support"
+          },
+          {
+            "low": 26.393146,
+            "high": 26.527046,
+            "center": 26.460096,
+            "touches": 2,
+            "last_pivot_date": "2026-11-19",
+            "side": "support"
+          }
+        ],
+        "nearest_support": {
+          "low": 26.393146,
+          "high": 26.527046,
+          "center": 26.460096,
+          "touches": 2,
+          "last_pivot_date": "2026-11-19",
+          "side": "support"
+        },
+        "nearest_resistance": null,
+        "structural_invalidation": 26.330241,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 24.584047,
+            "date": "2026-10-25",
+            "confirmed_date": "2026-10-27"
+          },
+          {
+            "side": "support",
+            "price": 25.136941,
+            "date": "2026-11-10",
+            "confirmed_date": "2026-11-12"
+          },
+          {
+            "side": "support",
+            "price": 26.120001,
+            "date": "2026-11-23",
+            "confirmed_date": "2026-11-25"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 26.700001,
+        "up_down_volume_ratio10": 2.191294,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 27.0,
+        "reclaim_trigger": 26.472535,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 26.330241,
+        "conditional_target": 27.0,
+        "target_method": "previous 90-session high",
+        "upside_pct": 0.821509,
+        "reward_risk": 0.489151,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 27.0,
+        "high_date": "2026-12-01",
+        "low": 24.584047,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 26.077106,
+          "50": 25.792023,
+          "61.8": 25.506941
+        },
+        "extension": {
+          "127.2": 27.657139,
+          "161.8": 28.493059
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "أرامكو السعودية",
+      "sector": "الطاقة",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:18:50+03:00",
+          "value": 26.78,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "2200",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 5.2,
+      "classification": "Early Watch",
+      "technical_score": 26,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": true,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": true,
+        "volume_confirmed": true,
+        "trend_ema": false,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 7170909.0,
+        "volume_avg20_prior": 4773726.25,
+        "volume_ratio20": 1.502162,
+        "rsi14": 71.289679,
+        "macd": 0.140597,
+        "macd_signal": 0.050415,
+        "macd_histogram": 0.090182,
+        "atr14": 0.16089,
+        "ema20": 4.748391,
+        "ema50": 4.761014,
+        "ema200": 4.912941,
+        "support20": 4.15,
+        "resistance20": 5.16,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:19:31+03:00",
+            "value": 5.2,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 3,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 4.026444,
+            "high": 4.106889,
+            "center": 4.066667,
+            "touches": 3,
+            "last_pivot_date": "2026-11-08",
+            "side": "support"
+          },
+          {
+            "low": 4.214777,
+            "high": 4.295222,
+            "center": 4.255,
+            "touches": 2,
+            "last_pivot_date": "2026-11-22",
+            "side": "support"
+          },
+          {
+            "low": 4.873777,
+            "high": 4.954222,
+            "center": 4.914,
+            "touches": 3,
+            "last_pivot_date": "2026-10-11",
+            "side": "support"
+          },
+          {
+            "low": 5.031111,
+            "high": 5.111556,
+            "center": 5.071333,
+            "touches": 3,
+            "last_pivot_date": "2026-12-02",
+            "side": "support"
+          },
+          {
+            "low": 5.253777,
+            "high": 5.334223,
+            "center": 5.294,
+            "touches": 3,
+            "last_pivot_date": "2026-10-15",
+            "side": "resistance"
+          },
+          {
+            "low": 5.373777,
+            "high": 5.454223,
+            "center": 5.414,
+            "touches": 5,
+            "last_pivot_date": "2026-09-17",
+            "side": "resistance"
+          },
+          {
+            "low": 5.719777,
+            "high": 5.800223,
+            "center": 5.76,
+            "touches": 2,
+            "last_pivot_date": "2026-09-16",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 5.031111,
+          "high": 5.111556,
+          "center": 5.071333,
+          "touches": 3,
+          "last_pivot_date": "2026-12-02",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 5.253777,
+          "high": 5.334223,
+          "center": 5.294,
+          "touches": 3,
+          "last_pivot_date": "2026-10-15",
+          "side": "resistance"
+        },
+        "structural_invalidation": 4.990888,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 4.05,
+            "date": "2026-11-03",
+            "confirmed_date": "2026-11-05"
+          },
+          {
+            "side": "support",
+            "price": 4.1,
+            "date": "2026-11-08",
+            "confirmed_date": "2026-11-10"
+          },
+          {
+            "side": "support",
+            "price": 4.22,
+            "date": "2026-11-22",
+            "confirmed_date": "2026-11-24"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": true,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": 5.09,
+        "up_down_volume_ratio10": 5.34175,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving",
+          "breakout_retest_holds"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "demand_volume_improving",
+        "breakout_retest_holds",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "close_above_prior_resistance20",
+        "price_and_volume_confirmed"
+      ],
+      "scenario": {
+        "trigger": 5.16,
+        "reclaim_trigger": 4.748391,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 4.990888,
+        "conditional_target": 5.253777,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 1.034181,
+        "reward_risk": 0.257171,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 5.77,
+        "high_date": "2026-09-16",
+        "low": 4.05,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 4.70704,
+          "50": 4.91,
+          "61.8": 5.11296
+        },
+        "extension": {
+          "127.2": 3.58216,
+          "161.8": 2.98704
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "أنابيب",
+      "sector": "المواد الأساسية",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:19:31+03:00",
+          "value": 5.2,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8313",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 140.0,
+      "classification": "Early Watch",
+      "technical_score": 25,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 85111.0,
+        "volume_avg20_prior": 465040.45,
+        "volume_ratio20": 0.183018,
+        "rsi14": 54.516844,
+        "macd": 0.83583,
+        "macd_signal": 0.099928,
+        "macd_histogram": 0.735901,
+        "atr14": 4.298648,
+        "ema20": 137.218882,
+        "ema50": 137.017226,
+        "ema200": 134.597486,
+        "support20": 127.0,
+        "resistance20": 150.0,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:18:04+03:00",
+            "value": 140.0,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 132.465339,
+            "high": 134.614663,
+            "center": 133.540001,
+            "touches": 10,
+            "last_pivot_date": "2026-11-08",
+            "side": "support"
+          },
+          {
+            "low": 138.600334,
+            "high": 140.749657,
+            "center": 139.674995,
+            "touches": 4,
+            "last_pivot_date": "2026-10-28",
+            "side": "support"
+          },
+          {
+            "low": 140.950336,
+            "high": 143.09966,
+            "center": 142.024998,
+            "touches": 4,
+            "last_pivot_date": "2026-12-02",
+            "side": "resistance"
+          },
+          {
+            "low": 143.625335,
+            "high": 145.774659,
+            "center": 144.699997,
+            "touches": 2,
+            "last_pivot_date": "2026-09-14",
+            "side": "resistance"
+          },
+          {
+            "low": 147.425338,
+            "high": 149.574662,
+            "center": 148.5,
+            "touches": 4,
+            "last_pivot_date": "2026-11-17",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 132.465339,
+          "high": 134.614663,
+          "center": 133.540001,
+          "touches": 10,
+          "last_pivot_date": "2026-11-08",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 140.950336,
+          "high": 143.09966,
+          "center": 142.024998,
+          "touches": 4,
+          "last_pivot_date": "2026-12-02",
+          "side": "resistance"
+        },
+        "structural_invalidation": 131.390677,
+        "confirmed_higher_lows": false,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 133.300003,
+            "date": "2026-11-01",
+            "confirmed_date": "2026-11-03"
+          },
+          {
+            "side": "support",
+            "price": 135.199997,
+            "date": "2026-11-08",
+            "confirmed_date": "2026-11-10"
+          },
+          {
+            "side": "support",
+            "price": 127.0,
+            "date": "2026-11-23",
+            "confirmed_date": "2026-11-25"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 2.878489,
+        "evidence": [
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "demand_volume_improving",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 150.0,
+        "reclaim_trigger": 137.218882,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 131.390677,
+        "conditional_target": 140.950336,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 0.678811,
+        "reward_risk": 0.110385,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 150.0,
+        "high_date": "2026-11-17",
+        "low": 116.0,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 137.012,
+          "50": 133.0,
+          "61.8": 128.988
+        },
+        "extension": {
+          "127.2": 159.248,
+          "161.8": 171.012
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "رسن",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:18:04+03:00",
+          "value": 140.0,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8200",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 27.3,
+      "classification": "Early Watch",
+      "technical_score": 25,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 881964.0,
+        "volume_avg20_prior": 1093451.75,
+        "volume_ratio20": 0.806587,
+        "rsi14": 54.432987,
+        "macd": 0.430241,
+        "macd_signal": 0.353279,
+        "macd_histogram": 0.076962,
+        "atr14": 1.001896,
+        "ema20": 26.882774,
+        "ema50": 26.498907,
+        "ema200": 26.809855,
+        "support20": 23.620001,
+        "resistance20": 29.959999,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:15:17+03:00",
+            "value": 27.3,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 3,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 23.462026,
+            "high": 23.962974,
+            "center": 23.7125,
+            "touches": 4,
+            "last_pivot_date": "2026-11-09",
+            "side": "support"
+          },
+          {
+            "low": 24.842026,
+            "high": 25.342974,
+            "center": 25.0925,
+            "touches": 4,
+            "last_pivot_date": "2026-11-05",
+            "side": "support"
+          },
+          {
+            "low": 25.599526,
+            "high": 26.100475,
+            "center": 25.85,
+            "touches": 2,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 26.709526,
+            "high": 27.210474,
+            "center": 26.96,
+            "touches": 2,
+            "last_pivot_date": "2026-10-29",
+            "side": "support"
+          },
+          {
+            "low": 27.989526,
+            "high": 28.490475,
+            "center": 28.24,
+            "touches": 3,
+            "last_pivot_date": "2026-12-02",
+            "side": "resistance"
+          },
+          {
+            "low": 28.976192,
+            "high": 29.47714,
+            "center": 29.226666,
+            "touches": 3,
+            "last_pivot_date": "2026-10-07",
+            "side": "resistance"
+          },
+          {
+            "low": 29.699526,
+            "high": 30.200474,
+            "center": 29.95,
+            "touches": 2,
+            "last_pivot_date": "2026-11-18",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 26.709526,
+          "high": 27.210474,
+          "center": 26.96,
+          "touches": 2,
+          "last_pivot_date": "2026-10-29",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 27.989526,
+          "high": 28.490475,
+          "center": 28.24,
+          "touches": 3,
+          "last_pivot_date": "2026-12-02",
+          "side": "resistance"
+        },
+        "structural_invalidation": 26.459052,
+        "confirmed_higher_lows": true,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 23.639999,
+            "date": "2026-11-01",
+            "confirmed_date": "2026-11-03"
+          },
+          {
+            "side": "support",
+            "price": 23.620001,
+            "date": "2026-11-09",
+            "confirmed_date": "2026-11-11"
+          },
+          {
+            "side": "support",
+            "price": 25.780001,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.895957,
+        "evidence": [
+          "confirmed_higher_lows"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "confirmed_higher_lows",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 29.959999,
+        "reclaim_trigger": 26.882774,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 26.459052,
+        "conditional_target": 27.989526,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 2.525737,
+        "reward_risk": 0.819939,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "up",
+        "high": 29.959999,
+        "high_date": "2026-11-18",
+        "low": 22.75,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 27.205779,
+          "50": 26.355,
+          "61.8": 25.50422
+        },
+        "extension": {
+          "127.2": 31.921119,
+          "161.8": 34.415779
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "الإعادة السعودية",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:15:17+03:00",
+          "value": 27.3,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    },
+    {
+      "symbol": "8060",
+      "date": "2026-12-08",
+      "last_bar": "2026-12-08",
+      "close": 10.9,
+      "classification": "Early Watch",
+      "technical_score": 25,
+      "data_fresh": true,
+      "expected_session": "2026-12-08",
+      "confidence": "low",
+      "missing_indicators": [
+        "synchronized_relative_strength"
+      ],
+      "entry_blockers": [
+        "unverified_or_suspicious_OHLCV",
+        "benchmark_quality_not_verified",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "observations": {
+        "breakout20_with_volume": false,
+        "reclaim_ema20_with_volume": false,
+        "price_breakout20": false,
+        "volume_confirmed": false,
+        "trend_ema": true,
+        "range_contraction": true,
+        "higher_lows": true,
+        "volume": 514696.0,
+        "volume_avg20_prior": 380023.6,
+        "volume_ratio20": 1.354379,
+        "rsi14": 57.294132,
+        "macd": 0.064403,
+        "macd_signal": 0.006787,
+        "macd_histogram": 0.057615,
+        "atr14": 0.298344,
+        "ema20": 10.64182,
+        "ema50": 10.63044,
+        "ema200": 10.804834,
+        "support20": 9.96,
+        "resistance20": 11.29,
+        "relative_strength_20d_vs_tasi": null,
+        "relative_strength_60d_vs_tasi": null
+      },
+      "relative_strength": {
+        "20": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        },
+        "60": {
+          "value_pct_points": null,
+          "reason": "missing synchronized stock or TASI sessions; no forward fill"
+        }
+      },
+      "data_quality": {
+        "entry_eligible": false,
+        "normalization": {
+          "source_rows": 359,
+          "valid_rows": 359,
+          "rejected_or_duplicate_rows": 0
+        },
+        "quarantined_dates": [
+          "2026-12-08"
+        ],
+        "unverified_quote_repairs": [
+          {
+            "date": "2026-12-08",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-08T15:18:30+03:00",
+            "value": 10.9,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ],
+        "large_adjusted_price_jumps": [],
+        "missing_session_count": 1,
+        "missing_sessions": [
+          "2026-11-15"
+        ],
+        "zero_volume_rows": 4,
+        "last_bar_zero_volume": false,
+        "status": "quarantined",
+        "independent_exchange_validation": false,
+        "note": "Vendor checks are not official exchange validation. Quote-substituted closes and >22% adjusted-price jumps are quarantined; no automatic price repair."
+      },
+      "price_structure": {
+        "zones": [
+          {
+            "low": 9.952914,
+            "high": 10.102086,
+            "center": 10.0275,
+            "touches": 4,
+            "last_pivot_date": "2026-11-25",
+            "side": "support"
+          },
+          {
+            "low": 10.882557,
+            "high": 11.031729,
+            "center": 10.957143,
+            "touches": 7,
+            "last_pivot_date": "2026-12-02",
+            "side": "resistance"
+          },
+          {
+            "low": 11.172914,
+            "high": 11.322086,
+            "center": 11.2475,
+            "touches": 4,
+            "last_pivot_date": "2026-11-11",
+            "side": "resistance"
+          },
+          {
+            "low": 11.798747,
+            "high": 11.947919,
+            "center": 11.873333,
+            "touches": 3,
+            "last_pivot_date": "2026-09-06",
+            "side": "resistance"
+          }
+        ],
+        "nearest_support": {
+          "low": 9.952914,
+          "high": 10.102086,
+          "center": 10.0275,
+          "touches": 4,
+          "last_pivot_date": "2026-11-25",
+          "side": "support"
+        },
+        "nearest_resistance": {
+          "low": 11.172914,
+          "high": 11.322086,
+          "center": 11.2475,
+          "touches": 4,
+          "last_pivot_date": "2026-11-11",
+          "side": "resistance"
+        },
+        "structural_invalidation": 9.878328,
+        "confirmed_higher_lows": false,
+        "last_confirmed_lows": [
+          {
+            "side": "support",
+            "price": 9.05,
+            "date": "2026-10-25",
+            "confirmed_date": "2026-10-27"
+          },
+          {
+            "side": "support",
+            "price": 10.07,
+            "date": "2026-11-03",
+            "confirmed_date": "2026-11-05"
+          },
+          {
+            "side": "support",
+            "price": 9.96,
+            "date": "2026-11-25",
+            "confirmed_date": "2026-11-29"
+          }
+        ],
+        "pivot_confirmation_sessions": 2,
+        "method": "90 observed bars; five-bar confirmed pivots clustered within max(0.5 ATR,0.5% price); heuristic zones"
+      },
+      "early_patterns": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": true,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 3.266032,
+        "evidence": [
+          "momentum_improving",
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "nomination_reasons": [
+        "momentum_improving",
+        "demand_volume_improving",
+        "observed_higher_lows_last10",
+        "range_contraction_5_vs20",
+        "EMA_trend_confirmed"
+      ],
+      "scenario": {
+        "trigger": 11.29,
+        "reclaim_trigger": 10.64182,
+        "trigger_rule": "daily close above resistance or EMA20 reclaim, with prior-20-volume multiple >= 1.5",
+        "invalidation": 9.878328,
+        "conditional_target": 11.172914,
+        "target_method": "nearest confirmed overhead pivot zone (conservative lower edge)",
+        "upside_pct": 2.503798,
+        "reward_risk": 0.267125,
+        "forecast_window": "next 5–20 trading sessions; conditional, not a guaranteed return"
+      },
+      "fibonacci": {
+        "direction": "down",
+        "high": 11.9,
+        "high_date": "2026-08-17",
+        "low": 9.05,
+        "low_date": "2026-10-25",
+        "retracement": {
+          "38.2": 10.1387,
+          "50": 10.475,
+          "61.8": 10.8113
+        },
+        "extension": {
+          "127.2": 8.2748,
+          "161.8": 7.288701
+        },
+        "method": "chronological 90-session extrema; heuristic pivots, not manually validated"
+      },
+      "bars": 359,
+      "first_bar": "2025-07-06",
+      "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
+      "name": "ولاء",
+      "sector": "التأمين",
+      "price_repairs": [
+        {
+          "date": "2026-12-08",
+          "field": "Close",
+          "source": "Yahoo regularMarketPrice",
+          "quote_timestamp": "2026-12-08T15:18:30+03:00",
+          "value": 10.9,
+          "reason": "daily Close was null; quote date and OHLC range validated"
+        }
+      ]
+    }
+  ]
+}
