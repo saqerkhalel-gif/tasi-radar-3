@@ -1,12 +1,14 @@
 {
-  "expected_session": "2026-12-14",
-  "comparison_run_utc": "2026-12-14T05:16:59.301192+00:00",
+  "expected_session": "2026-12-15",
+  "comparison_run_utc": "2026-12-15T11:39:05.435213+00:00",
   "stocks": [
     {
       "symbol": "7200",
       "status": "analyzed",
-      "changes": [],
-      "previous_date": "2026-12-13",
+      "changes": [
+        "freshness_changed"
+      ],
+      "previous_date": "2026-12-14",
       "previous_classification": "Early Watch",
       "current": {
         "symbol": "7200",
@@ -14,15 +16,16 @@
         "last_bar": "2026-12-14",
         "close": 287.0,
         "classification": "Early Watch",
-        "technical_score": 30,
-        "data_fresh": true,
-        "expected_session": "2026-12-14",
+        "technical_score": 0,
+        "data_fresh": false,
+        "expected_session": "2026-12-15",
         "confidence": "low",
         "missing_indicators": [
           "synchronized_relative_strength"
         ],
         "entry_blockers": [
           "benchmark_quality_not_verified",
+          "stale_price_data",
           "stale_or_missing_TASI",
           "insufficient_entry_indicators",
           "price_not_confirmed",
@@ -67,9 +70,9 @@
         "data_quality": {
           "entry_eligible": true,
           "normalization": {
-            "source_rows": 359,
+            "source_rows": 360,
             "valid_rows": 358,
-            "rejected_or_duplicate_rows": 1
+            "rejected_or_duplicate_rows": 2
           },
           "quarantined_dates": [],
           "unverified_quote_repairs": [],
@@ -259,10 +262,9 @@
       "symbol": "2350",
       "status": "analyzed",
       "changes": [
-        "freshness_changed",
-        "prior_invalidation_crossed"
+        "freshness_changed"
       ],
-      "previous_date": "2026-12-10",
+      "previous_date": "2026-12-14",
       "previous_classification": "Early Watch",
       "current": {
         "symbol": "2350",
@@ -270,15 +272,16 @@
         "last_bar": "2026-12-14",
         "close": 4.99,
         "classification": "Early Watch",
-        "technical_score": -13,
-        "data_fresh": true,
-        "expected_session": "2026-12-14",
+        "technical_score": -43,
+        "data_fresh": false,
+        "expected_session": "2026-12-15",
         "confidence": "low",
         "missing_indicators": [
           "synchronized_relative_strength"
         ],
         "entry_blockers": [
           "benchmark_quality_not_verified",
+          "stale_price_data",
           "stale_or_missing_TASI",
           "insufficient_entry_indicators",
           "price_not_confirmed",
@@ -324,9 +327,9 @@
         "data_quality": {
           "entry_eligible": true,
           "normalization": {
-            "source_rows": 358,
+            "source_rows": 359,
             "valid_rows": 358,
-            "rejected_or_duplicate_rows": 0
+            "rejected_or_duplicate_rows": 1
           },
           "quarantined_dates": [],
           "unverified_quote_repairs": [],
@@ -505,9 +508,9 @@
       "symbol": "1150",
       "status": "analyzed",
       "changes": [
-        "prior_invalidation_crossed"
+        "freshness_changed"
       ],
-      "previous_date": "2026-12-13",
+      "previous_date": "2026-12-14",
       "previous_classification": "Early Watch",
       "current": {
         "symbol": "1150",
@@ -515,15 +518,16 @@
         "last_bar": "2026-12-14",
         "close": 20.93,
         "classification": "Early Watch",
-        "technical_score": -12,
-        "data_fresh": true,
-        "expected_session": "2026-12-14",
+        "technical_score": -42,
+        "data_fresh": false,
+        "expected_session": "2026-12-15",
         "confidence": "low",
         "missing_indicators": [
           "synchronized_relative_strength"
         ],
         "entry_blockers": [
           "benchmark_quality_not_verified",
+          "stale_price_data",
           "stale_or_missing_TASI",
           "insufficient_entry_indicators",
           "price_not_confirmed",
@@ -569,9 +573,9 @@
         "data_quality": {
           "entry_eligible": true,
           "normalization": {
-            "source_rows": 358,
+            "source_rows": 359,
             "valid_rows": 358,
-            "rejected_or_duplicate_rows": 0
+            "rejected_or_duplicate_rows": 1
           },
           "quarantined_dates": [],
           "unverified_quote_repairs": [],
@@ -742,25 +746,26 @@
       "symbol": "1321",
       "status": "analyzed",
       "changes": [
-        "classification_changed"
+        "freshness_changed"
       ],
-      "previous_date": "2026-12-13",
-      "previous_classification": "Early Watch",
+      "previous_date": "2026-12-14",
+      "previous_classification": "Wait",
       "current": {
         "symbol": "1321",
         "date": "2026-12-14",
         "last_bar": "2026-12-14",
         "close": 150.199997,
         "classification": "Wait",
-        "technical_score": -10,
-        "data_fresh": true,
-        "expected_session": "2026-12-14",
+        "technical_score": -40,
+        "data_fresh": false,
+        "expected_session": "2026-12-15",
         "confidence": "low",
         "missing_indicators": [
           "synchronized_relative_strength"
         ],
         "entry_blockers": [
           "benchmark_quality_not_verified",
+          "stale_price_data",
           "stale_or_missing_TASI",
           "insufficient_entry_indicators",
           "price_not_confirmed",
@@ -786,7 +791,7 @@
           "atr14": 5.352948,
           "ema20": 157.456357,
           "ema50": 162.732255,
-          "ema200": 170.245311,
+          "ema200": 170.245312,
           "support20": 146.5,
           "resistance20": 168.100006,
           "relative_strength_20d_vs_tasi": null,
@@ -805,9 +810,9 @@
         "data_quality": {
           "entry_eligible": true,
           "normalization": {
-            "source_rows": 358,
+            "source_rows": 359,
             "valid_rows": 358,
-            "rejected_or_duplicate_rows": 0
+            "rejected_or_duplicate_rows": 1
           },
           "quarantined_dates": [],
           "unverified_quote_repairs": [],
@@ -983,8 +988,10 @@
     {
       "symbol": "7201",
       "status": "analyzed",
-      "changes": [],
-      "previous_date": "2026-12-13",
+      "changes": [
+        "freshness_changed"
+      ],
+      "previous_date": "2026-12-14",
       "previous_classification": "Early Watch",
       "current": {
         "symbol": "7201",
@@ -992,15 +999,16 @@
         "last_bar": "2026-12-14",
         "close": 3.52,
         "classification": "Early Watch",
-        "technical_score": -20,
-        "data_fresh": true,
-        "expected_session": "2026-12-14",
+        "technical_score": -50,
+        "data_fresh": false,
+        "expected_session": "2026-12-15",
         "confidence": "low",
         "missing_indicators": [
           "synchronized_relative_strength"
         ],
         "entry_blockers": [
           "benchmark_quality_not_verified",
+          "stale_price_data",
           "stale_or_missing_TASI",
           "insufficient_entry_indicators",
           "price_not_confirmed",
@@ -1046,9 +1054,9 @@
         "data_quality": {
           "entry_eligible": true,
           "normalization": {
-            "source_rows": 358,
+            "source_rows": 359,
             "valid_rows": 358,
-            "rejected_or_duplicate_rows": 0
+            "rejected_or_duplicate_rows": 1
           },
           "quarantined_dates": [],
           "unverified_quote_repairs": [],
@@ -1211,14 +1219,25 @@
         "source": "Yahoo Finance/yfinance; unofficial adjusted daily prices",
         "name": "بحر العرب",
         "sector": "التطبيقات وخدمات التقنية",
-        "price_repairs": []
+        "price_repairs": [
+          {
+            "date": "2026-12-15",
+            "field": "Close",
+            "source": "Yahoo regularMarketPrice",
+            "quote_timestamp": "2026-12-15T15:17:28+03:00",
+            "value": 3.5,
+            "reason": "daily Close was null; quote date and OHLC range validated"
+          }
+        ]
       }
     },
     {
       "symbol": "3008",
       "status": "analyzed",
-      "changes": [],
-      "previous_date": "2026-12-13",
+      "changes": [
+        "freshness_changed"
+      ],
+      "previous_date": "2026-12-14",
       "previous_classification": "Early Watch",
       "current": {
         "symbol": "3008",
@@ -1226,15 +1245,16 @@
         "last_bar": "2026-12-14",
         "close": 8.7,
         "classification": "Early Watch",
-        "technical_score": 8,
-        "data_fresh": true,
-        "expected_session": "2026-12-14",
+        "technical_score": -22,
+        "data_fresh": false,
+        "expected_session": "2026-12-15",
         "confidence": "low",
         "missing_indicators": [
           "synchronized_relative_strength"
         ],
         "entry_blockers": [
           "benchmark_quality_not_verified",
+          "stale_price_data",
           "stale_or_missing_TASI",
           "insufficient_entry_indicators",
           "price_not_confirmed",
@@ -1277,9 +1297,9 @@
         "data_quality": {
           "entry_eligible": true,
           "normalization": {
-            "source_rows": 359,
+            "source_rows": 360,
             "valid_rows": 359,
-            "rejected_or_duplicate_rows": 0
+            "rejected_or_duplicate_rows": 1
           },
           "quarantined_dates": [],
           "unverified_quote_repairs": [],
@@ -1438,6 +1458,6 @@
     }
   ],
   "note": "First observation is a baseline, not a newly triggered signal.",
-  "run_utc": "2026-12-15T11:39:05.435213+00:00",
-  "run_url": "https://github.com/saqerkhalel-gif/tasi-radar-3/actions/runs/49531328491"
+  "run_utc": "2026-12-16T07:08:26.774873+00:00",
+  "run_url": "https://github.com/saqerkhalel-gif/tasi-radar-3/actions/runs/49740924320"
 }
