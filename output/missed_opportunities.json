@@ -1,16 +1,16 @@
 {
   "window_sessions": 20,
   "minimum_excursion_pct": 10,
-  "detected_count": 1281,
-  "missed_count": 132,
+  "detected_count": 1286,
+  "missed_count": 128,
   "missed_reason_counts": {
-    "no_early_pattern_or_trend_confirmation": 132,
-    "insufficient_entry_indicators": 112,
-    "price_not_confirmed": 132,
-    "volume_not_confirmed": 97,
-    "trend_not_confirmed": 132,
-    "upside_below_10pct_or_no_target": 101,
-    "reward_risk_below_minimum_or_missing": 111,
+    "no_early_pattern_or_trend_confirmation": 128,
+    "insufficient_entry_indicators": 108,
+    "price_not_confirmed": 128,
+    "volume_not_confirmed": 92,
+    "trend_not_confirmed": 128,
+    "upside_below_10pct_or_no_target": 99,
+    "reward_risk_below_minimum_or_missing": 107,
     "unverified_or_suspicious_OHLCV": 2
   },
   "detected": [
@@ -558,11 +558,11 @@
     },
     {
       "symbol": "1080",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 20.406893,
-      "maximum_high_gain_pct": 13.573422,
-      "maximum_close_gain_pct": 11.772862,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 20.576481,
+      "maximum_high_gain_pct": 12.637359,
+      "maximum_close_gain_pct": 10.851639,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -585,7 +585,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.369607,
+        "up_down_volume_ratio10": 1.368868,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -596,18 +596,18 @@
     },
     {
       "symbol": "1080",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 21.122927,
-      "maximum_high_gain_pct": 17.127559,
-      "maximum_close_gain_pct": 15.165023,
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 20.925074,
+      "maximum_high_gain_pct": 18.235036,
+      "maximum_close_gain_pct": 16.253944,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
+        "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target"
+        "trend_not_confirmed"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -621,7 +621,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.567488,
+        "up_down_volume_ratio10": 1.590028,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -897,7 +897,7 @@
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": false,
         "demand_volume_improving": false,
@@ -908,9 +908,7 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.746509,
-        "evidence": [
-          "confirmed_higher_lows"
-        ],
+        "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -1063,8 +1061,8 @@
       "base_date": "2025-08-28",
       "evaluation_end": "2025-09-28",
       "base_close": 20.088175,
-      "maximum_high_gain_pct": 10.952357,
-      "maximum_close_gain_pct": 10.952357,
+      "maximum_high_gain_pct": 10.952366,
+      "maximum_close_gain_pct": 10.952366,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -1173,9 +1171,9 @@
       "symbol": "1180",
       "base_date": "2025-08-28",
       "evaluation_end": "2025-09-28",
-      "base_close": 32.921951,
-      "maximum_high_gain_pct": 11.372754,
-      "maximum_close_gain_pct": 9.132669,
+      "base_close": 32.921947,
+      "maximum_high_gain_pct": 11.372779,
+      "maximum_close_gain_pct": 9.132682,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -1246,8 +1244,8 @@
       "base_date": "2026-03-09",
       "evaluation_end": "2026-04-13",
       "base_close": 36.893005,
-      "maximum_high_gain_pct": 12.660167,
-      "maximum_close_gain_pct": 12.60891,
+      "maximum_high_gain_pct": 12.660177,
+      "maximum_close_gain_pct": 12.60892,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -2617,7 +2615,7 @@
       "missing_detection_reasons": [],
       "patterns_at_base": {
         "confirmed_higher_lows": false,
-        "volatility_contraction": false,
+        "volatility_contraction": true,
         "momentum_improving": false,
         "demand_volume_improving": false,
         "false_upside_breakout": false,
@@ -2627,7 +2625,9 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.404787,
-        "evidence": [],
+        "evidence": [
+          "volatility_contraction"
+        ],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -2712,9 +2712,7 @@
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
+        "trend_not_confirmed"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -3090,11 +3088,11 @@
     },
     {
       "symbol": "1303",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 8.62515,
-      "maximum_high_gain_pct": 10.286678,
-      "maximum_close_gain_pct": 8.038213,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 8.581516,
+      "maximum_high_gain_pct": 10.847452,
+      "maximum_close_gain_pct": 8.587553,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3117,7 +3115,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.551642,
+        "up_down_volume_ratio10": 2.732413,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -3128,11 +3126,11 @@
     },
     {
       "symbol": "1303",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 8.891808,
-      "maximum_high_gain_pct": 24.318423,
-      "maximum_close_gain_pct": 20.828786,
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 8.901505,
+      "maximum_high_gain_pct": 24.182984,
+      "maximum_close_gain_pct": 20.697149,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3155,7 +3153,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.298582,
+        "up_down_volume_ratio10": 1.221164,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -3202,9 +3200,9 @@
       "symbol": "1303",
       "base_date": "2025-11-30",
       "evaluation_end": "2025-12-28",
-      "base_close": 10.743863,
-      "maximum_high_gain_pct": 10.649822,
-      "maximum_close_gain_pct": 10.108304,
+      "base_close": 10.743862,
+      "maximum_high_gain_pct": 10.649832,
+      "maximum_close_gain_pct": 10.108314,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3276,9 +3274,9 @@
       "symbol": "1303",
       "base_date": "2026-01-28",
       "evaluation_end": "2026-02-26",
-      "base_close": 13.032267,
-      "maximum_high_gain_pct": 13.095241,
-      "maximum_close_gain_pct": 12.053576,
+      "base_close": 13.032268,
+      "maximum_high_gain_pct": 13.095233,
+      "maximum_close_gain_pct": 12.053575,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3312,9 +3310,9 @@
       "symbol": "1303",
       "base_date": "2026-03-01",
       "evaluation_end": "2026-04-05",
-      "base_close": 13.138929,
-      "maximum_high_gain_pct": 26.12541,
-      "maximum_close_gain_pct": 24.562787,
+      "base_close": 13.13893,
+      "maximum_high_gain_pct": 26.125401,
+      "maximum_close_gain_pct": 24.562778,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3890,9 +3888,9 @@
       "symbol": "1321",
       "base_date": "2025-08-25",
       "evaluation_end": "2025-09-22",
-      "base_close": 103.352074,
-      "maximum_high_gain_pct": 10.443634,
-      "maximum_close_gain_pct": 8.687621,
+      "base_close": 103.352081,
+      "maximum_high_gain_pct": 10.443626,
+      "maximum_close_gain_pct": 8.687613,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3927,9 +3925,9 @@
       "symbol": "1321",
       "base_date": "2025-09-24",
       "evaluation_end": "2025-10-22",
-      "base_close": 113.28611,
-      "maximum_high_gain_pct": 16.357505,
-      "maximum_close_gain_pct": 13.827996,
+      "base_close": 113.286102,
+      "maximum_high_gain_pct": 16.357513,
+      "maximum_close_gain_pct": 13.827991,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -3943,7 +3941,7 @@
       "missing_detection_reasons": [],
       "patterns_at_base": {
         "confirmed_higher_lows": false,
-        "volatility_contraction": false,
+        "volatility_contraction": true,
         "momentum_improving": true,
         "demand_volume_improving": true,
         "false_upside_breakout": true,
@@ -3954,6 +3952,7 @@
         "retest_level": null,
         "up_down_volume_ratio10": 3.040101,
         "evidence": [
+          "volatility_contraction",
           "momentum_improving",
           "demand_volume_improving",
           "false_upside_breakout"
@@ -4038,9 +4037,9 @@
       "symbol": "1321",
       "base_date": "2026-02-24",
       "evaluation_end": "2026-03-31",
-      "base_close": 140.166138,
-      "maximum_high_gain_pct": 11.264693,
-      "maximum_close_gain_pct": 10.573608,
+      "base_close": 140.166153,
+      "maximum_high_gain_pct": 11.264692,
+      "maximum_close_gain_pct": 10.573607,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -4075,9 +4074,9 @@
       "symbol": "1321",
       "base_date": "2026-04-01",
       "evaluation_end": "2026-04-29",
-      "base_close": 159.248886,
-      "maximum_high_gain_pct": 20.377133,
-      "maximum_close_gain_pct": 18.004874,
+      "base_close": 159.248901,
+      "maximum_high_gain_pct": 20.377112,
+      "maximum_close_gain_pct": 18.004853,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -4169,7 +4168,7 @@
         "breakout_retest_holds": true,
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
-        "retest_level": 202.742051,
+        "retest_level": 202.742067,
         "up_down_volume_ratio10": 0.74618,
         "evidence": [
           "breakout_retest_holds"
@@ -5334,11 +5333,11 @@
     },
     {
       "symbol": "1810",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 29.885057,
-      "maximum_high_gain_pct": 13.186809,
-      "maximum_close_gain_pct": 12.307688,
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 29.622332,
+      "maximum_high_gain_pct": 14.190684,
+      "maximum_close_gain_pct": 13.303766,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -5361,7 +5360,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.040894,
+        "up_down_volume_ratio10": 0.762428,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -5653,6 +5652,39 @@
     },
     {
       "symbol": "1830",
+      "base_date": "2025-12-28",
+      "evaluation_end": "2026-01-25",
+      "base_close": 90.390068,
+      "maximum_high_gain_pct": 10.000008,
+      "maximum_close_gain_pct": 8.510638,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "trend_not_confirmed",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.09695,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "1830",
       "base_date": "2026-07-06",
       "evaluation_end": "2026-08-03",
       "base_close": 75.277367,
@@ -5861,7 +5893,7 @@
         "breakout_retest_holds": true,
         "accumulation_candidate": false,
         "early_reversal_candidate": true,
-        "retest_level": 4.544313,
+        "retest_level": 4.544314,
         "up_down_volume_ratio10": 2.156271,
         "evidence": [
           "momentum_improving",
@@ -5878,16 +5910,15 @@
       "base_date": "2026-01-29",
       "evaluation_end": "2026-03-01",
       "base_close": 4.529089,
-      "maximum_high_gain_pct": 10.924361,
-      "maximum_close_gain_pct": 9.243688,
+      "maximum_high_gain_pct": 10.924372,
+      "maximum_close_gain_pct": 9.243699,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target"
+        "trend_not_confirmed"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -5912,8 +5943,8 @@
       "base_date": "2026-04-07",
       "evaluation_end": "2026-05-05",
       "base_close": 4.315956,
-      "maximum_high_gain_pct": 15.69667,
-      "maximum_close_gain_pct": 10.405664,
+      "maximum_high_gain_pct": 15.696659,
+      "maximum_close_gain_pct": 10.405653,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -6197,9 +6228,9 @@
       "symbol": "1833",
       "base_date": "2025-09-10",
       "evaluation_end": "2025-10-09",
-      "base_close": 84.980347,
-      "maximum_high_gain_pct": 11.538467,
-      "maximum_close_gain_pct": 10.683766,
+      "base_close": 84.980354,
+      "maximum_high_gain_pct": 11.538466,
+      "maximum_close_gain_pct": 10.683765,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -6207,7 +6238,6 @@
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
@@ -6235,7 +6265,7 @@
       "base_date": "2025-10-22",
       "evaluation_end": "2025-11-19",
       "base_close": 98.054253,
-      "maximum_high_gain_pct": 10.14815,
+      "maximum_high_gain_pct": 10.148158,
       "maximum_close_gain_pct": 6.148146,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
@@ -6497,8 +6527,10 @@
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
+        "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
+        "trend_not_confirmed",
         "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
       ],
@@ -6525,11 +6557,11 @@
     },
     {
       "symbol": "1835",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 48.904106,
-      "maximum_high_gain_pct": 15.907921,
-      "maximum_close_gain_pct": 11.643748,
+      "base_date": "2025-08-18",
+      "evaluation_end": "2025-09-15",
+      "base_close": 51.280766,
+      "maximum_high_gain_pct": 10.53605,
+      "maximum_close_gain_pct": 8.225512,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -6552,7 +6584,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.688751,
+        "up_down_volume_ratio10": 1.009719,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -6560,22 +6592,24 @@
     },
     {
       "symbol": "1835",
-      "base_date": "2025-09-14",
-      "evaluation_end": "2025-10-13",
-      "base_close": 51.470348,
-      "maximum_high_gain_pct": 12.246774,
-      "maximum_close_gain_pct": 11.049718,
+      "base_date": "2025-09-16",
+      "evaluation_end": "2025-10-15",
+      "base_close": 52.892178,
+      "maximum_high_gain_pct": 12.724022,
+      "maximum_close_gain_pct": 11.290325,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed"
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": false,
         "demand_volume_improving": true,
@@ -6585,9 +6619,8 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.059037,
+        "up_down_volume_ratio10": 1.881866,
         "evidence": [
-          "confirmed_higher_lows",
           "demand_volume_improving"
         ],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
@@ -6777,11 +6810,49 @@
     },
     {
       "symbol": "2010",
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 53.318176,
+      "maximum_high_gain_pct": 14.056833,
+      "maximum_close_gain_pct": 10.925861,
+      "classification_at_base": "Early Watch",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 1.973376,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "2010",
       "base_date": "2025-12-28",
       "evaluation_end": "2026-01-25",
       "base_close": 48.841209,
       "maximum_high_gain_pct": 10.156244,
-      "maximum_close_gain_pct": 9.472641,
+      "maximum_close_gain_pct": 9.472649,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -6851,8 +6922,8 @@
       "base_date": "2025-12-25",
       "evaluation_end": "2026-01-22",
       "base_close": 105.139061,
-      "maximum_high_gain_pct": 10.540548,
-      "maximum_close_gain_pct": 9.819831,
+      "maximum_high_gain_pct": 10.54054,
+      "maximum_close_gain_pct": 9.819824,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -7501,9 +7572,9 @@
       "symbol": "2050",
       "base_date": "2026-02-17",
       "evaluation_end": "2026-03-25",
-      "base_close": 20.52035,
-      "maximum_high_gain_pct": 16.106186,
-      "maximum_close_gain_pct": 15.486719,
+      "base_close": 20.520348,
+      "maximum_high_gain_pct": 16.106196,
+      "maximum_close_gain_pct": 15.48673,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -7573,11 +7644,11 @@
     },
     {
       "symbol": "2060",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 10.68,
-      "maximum_high_gain_pct": 11.70412,
-      "maximum_close_gain_pct": 10.674151,
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 10.45,
+      "maximum_high_gain_pct": 14.258371,
+      "maximum_close_gain_pct": 13.301439,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -7600,7 +7671,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.642835,
+        "up_down_volume_ratio10": 0.710301,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -10813,41 +10884,6 @@
     },
     {
       "symbol": "2180",
-      "base_date": "2025-08-10",
-      "evaluation_end": "2025-09-07",
-      "base_close": 32.560001,
-      "maximum_high_gain_pct": 11.547906,
-      "maximum_close_gain_pct": 9.950853,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": true,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.621195,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "2180",
       "base_date": "2025-09-15",
       "evaluation_end": "2025-10-14",
       "base_close": 33.32,
@@ -11589,11 +11625,11 @@
     },
     {
       "symbol": "2210",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 25.52,
-      "maximum_high_gain_pct": 13.479618,
-      "maximum_close_gain_pct": 7.366768,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 25.92,
+      "maximum_high_gain_pct": 11.728391,
+      "maximum_close_gain_pct": 5.709875,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -11616,7 +11652,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.963785,
+        "up_down_volume_ratio10": 1.104539,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -11624,12 +11660,12 @@
     },
     {
       "symbol": "2210",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 25.02,
-      "maximum_high_gain_pct": 10.231812,
-      "maximum_close_gain_pct": 8.872899,
-      "classification_at_base": "Wait",
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 24.790001,
+      "maximum_high_gain_pct": 11.254534,
+      "maximum_close_gain_pct": 9.883012,
+      "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
@@ -11650,7 +11686,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.290186,
+        "up_down_volume_ratio10": 0.2852,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -11914,8 +11950,8 @@
       "base_date": "2026-01-04",
       "evaluation_end": "2026-02-01",
       "base_close": 22.338577,
-      "maximum_high_gain_pct": 10.893618,
-      "maximum_close_gain_pct": 9.787234,
+      "maximum_high_gain_pct": 10.89361,
+      "maximum_close_gain_pct": 9.787226,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -11949,8 +11985,8 @@
       "base_date": "2025-09-03",
       "evaluation_end": "2025-10-02",
       "base_close": 77.592125,
-      "maximum_high_gain_pct": 11.840646,
-      "maximum_close_gain_pct": 8.029966,
+      "maximum_high_gain_pct": 11.840656,
+      "maximum_close_gain_pct": 8.029976,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -12888,7 +12924,7 @@
       "evaluation_end": "2025-10-07",
       "base_close": 233.529037,
       "maximum_high_gain_pct": 10.913205,
-      "maximum_close_gain_pct": 10.109491,
+      "maximum_close_gain_pct": 10.109478,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -13674,8 +13710,8 @@
       "base_date": "2025-09-10",
       "evaluation_end": "2025-10-09",
       "base_close": 28.993315,
-      "maximum_high_gain_pct": 10.109472,
-      "maximum_close_gain_pct": 9.787507,
+      "maximum_high_gain_pct": 10.109479,
+      "maximum_close_gain_pct": 9.787514,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -13689,7 +13725,7 @@
       "missing_detection_reasons": [],
       "patterns_at_base": {
         "confirmed_higher_lows": false,
-        "volatility_contraction": false,
+        "volatility_contraction": true,
         "momentum_improving": false,
         "demand_volume_improving": false,
         "false_upside_breakout": false,
@@ -13699,7 +13735,9 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.299752,
-        "evidence": [],
+        "evidence": [
+          "volatility_contraction"
+        ],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -13709,8 +13747,8 @@
       "base_date": "2026-02-10",
       "evaluation_end": "2026-03-11",
       "base_close": 25.035439,
-      "maximum_high_gain_pct": 10.663682,
-      "maximum_close_gain_pct": 9.023113,
+      "maximum_high_gain_pct": 10.66369,
+      "maximum_close_gain_pct": 9.023121,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -14144,9 +14182,9 @@
       "symbol": "2288",
       "base_date": "2025-09-16",
       "evaluation_end": "2025-10-15",
-      "base_close": 10.736029,
-      "maximum_high_gain_pct": 14.629804,
-      "maximum_close_gain_pct": 11.150765,
+      "base_close": 10.736031,
+      "maximum_high_gain_pct": 14.629775,
+      "maximum_close_gain_pct": 11.150736,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -14182,7 +14220,7 @@
       "base_date": "2025-11-11",
       "evaluation_end": "2025-12-09",
       "base_close": 10.391252,
-      "maximum_high_gain_pct": 11.981545,
+      "maximum_high_gain_pct": 11.981554,
       "maximum_close_gain_pct": 9.216588,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
@@ -14216,9 +14254,9 @@
       "symbol": "2288",
       "base_date": "2025-12-21",
       "evaluation_end": "2026-01-18",
-      "base_close": 9.395223,
-      "maximum_high_gain_pct": 10.091755,
-      "maximum_close_gain_pct": 4.485229,
+      "base_close": 9.395224,
+      "maximum_high_gain_pct": 10.091733,
+      "maximum_close_gain_pct": 4.485208,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -14357,8 +14395,8 @@
       "base_date": "2025-08-11",
       "evaluation_end": "2025-09-08",
       "base_close": 28.952988,
-      "maximum_high_gain_pct": 11.080644,
-      "maximum_close_gain_pct": 10.433695,
+      "maximum_high_gain_pct": 11.080638,
+      "maximum_close_gain_pct": 10.433688,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -14395,8 +14433,8 @@
       "base_date": "2025-09-09",
       "evaluation_end": "2025-10-08",
       "base_close": 29.838516,
-      "maximum_high_gain_pct": 17.011924,
-      "maximum_close_gain_pct": 11.801629,
+      "maximum_high_gain_pct": 17.011937,
+      "maximum_close_gain_pct": 11.801642,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -14432,7 +14470,7 @@
       "evaluation_end": "2026-02-17",
       "base_close": 24.5751,
       "maximum_high_gain_pct": 11.966467,
-      "maximum_close_gain_pct": 11.661579,
+      "maximum_close_gain_pct": 11.661587,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -14473,7 +14511,8 @@
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
-        "upside_below_10pct_or_no_target"
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -14859,18 +14898,57 @@
     },
     {
       "symbol": "2310",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 18.026035,
-      "maximum_high_gain_pct": 12.055965,
-      "maximum_close_gain_pct": 11.410115,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 18.084246,
+      "maximum_high_gain_pct": 13.894851,
+      "maximum_close_gain_pct": 10.997861,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed"
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 1.318106,
+        "evidence": [
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "2310",
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 17.570049,
+      "maximum_high_gain_pct": 14.964093,
+      "maximum_close_gain_pct": 14.301481,
+      "classification_at_base": "Early Watch",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -14884,7 +14962,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.108653,
+        "up_down_volume_ratio10": 0.111232,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -14968,9 +15046,9 @@
       "symbol": "2320",
       "base_date": "2025-10-09",
       "evaluation_end": "2025-11-06",
-      "base_close": 60.030087,
-      "maximum_high_gain_pct": 10.096925,
-      "maximum_close_gain_pct": 6.300482,
+      "base_close": 60.030083,
+      "maximum_high_gain_pct": 10.096932,
+      "maximum_close_gain_pct": 6.300488,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -15030,7 +15108,7 @@
         "breakout_retest_holds": true,
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
-        "retest_level": 61.727218,
+        "retest_level": 61.727222,
         "up_down_volume_ratio10": 1.91363,
         "evidence": [
           "confirmed_higher_lows",
@@ -15079,9 +15157,9 @@
       "symbol": "2320",
       "base_date": "2026-02-23",
       "evaluation_end": "2026-03-30",
-      "base_close": 60.328564,
-      "maximum_high_gain_pct": 15.265304,
-      "maximum_close_gain_pct": 10.122442,
+      "base_close": 60.328568,
+      "maximum_high_gain_pct": 15.265297,
+      "maximum_close_gain_pct": 10.122435,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -15113,9 +15191,9 @@
       "symbol": "2320",
       "base_date": "2026-04-06",
       "evaluation_end": "2026-05-04",
-      "base_close": 62.298477,
-      "maximum_high_gain_pct": 11.3834,
-      "maximum_close_gain_pct": 10.671935,
+      "base_close": 62.298481,
+      "maximum_high_gain_pct": 11.383393,
+      "maximum_close_gain_pct": 10.67194,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -15151,8 +15229,8 @@
       "base_date": "2026-05-05",
       "evaluation_end": "2026-06-09",
       "base_close": 65.154854,
-      "maximum_high_gain_pct": 11.413439,
-      "maximum_close_gain_pct": 10.657581,
+      "maximum_high_gain_pct": 11.413451,
+      "maximum_close_gain_pct": 10.657593,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -15787,11 +15865,46 @@
     },
     {
       "symbol": "2350",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 4.96,
-      "maximum_high_gain_pct": 25.604838,
-      "maximum_close_gain_pct": 24.59677,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 4.78,
+      "maximum_high_gain_pct": 14.644347,
+      "maximum_close_gain_pct": 11.924679,
+      "classification_at_base": "Early Watch",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 1.003485,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "2350",
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 4.85,
+      "maximum_high_gain_pct": 28.453611,
+      "maximum_close_gain_pct": 27.422679,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -15812,7 +15925,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.155074,
+        "up_down_volume_ratio10": 0.157716,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -16352,9 +16465,9 @@
       "symbol": "2370",
       "base_date": "2025-09-11",
       "evaluation_end": "2025-10-12",
-      "base_close": 27.070564,
-      "maximum_high_gain_pct": 11.805556,
-      "maximum_close_gain_pct": 9.791667,
+      "base_close": 27.070562,
+      "maximum_high_gain_pct": 11.805564,
+      "maximum_close_gain_pct": 9.791675,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -16362,6 +16475,7 @@
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
@@ -16493,8 +16607,8 @@
       "base_date": "2026-04-01",
       "evaluation_end": "2026-04-29",
       "base_close": 24.459642,
-      "maximum_high_gain_pct": 25.216025,
-      "maximum_close_gain_pct": 23.644934,
+      "maximum_high_gain_pct": 25.216032,
+      "maximum_close_gain_pct": 23.644942,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -16506,7 +16620,7 @@
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": true,
         "demand_volume_improving": true,
@@ -16514,11 +16628,10 @@
         "failed_downside_breakdown": false,
         "breakout_retest_holds": false,
         "accumulation_candidate": false,
-        "early_reversal_candidate": true,
+        "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 14.692005,
         "evidence": [
-          "confirmed_higher_lows",
           "momentum_improving",
           "demand_volume_improving"
         ],
@@ -16531,8 +16644,8 @@
       "base_date": "2026-04-30",
       "evaluation_end": "2026-06-04",
       "base_close": 30.166252,
-      "maximum_high_gain_pct": 10.573259,
-      "maximum_close_gain_pct": 9.681531,
+      "maximum_high_gain_pct": 10.573247,
+      "maximum_close_gain_pct": 9.681519,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -16567,9 +16680,9 @@
       "symbol": "2370",
       "base_date": "2026-06-16",
       "evaluation_end": "2026-07-14",
-      "base_close": 30.915606,
-      "maximum_high_gain_pct": 10.94721,
-      "maximum_close_gain_pct": 7.777283,
+      "base_close": 30.915607,
+      "maximum_high_gain_pct": 10.947204,
+      "maximum_close_gain_pct": 7.777276,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -17356,8 +17469,8 @@
       "base_date": "2025-08-31",
       "evaluation_end": "2025-09-29",
       "base_close": 7.238348,
-      "maximum_high_gain_pct": 10.863697,
-      "maximum_close_gain_pct": 9.514164,
+      "maximum_high_gain_pct": 10.86371,
+      "maximum_close_gain_pct": 9.514177,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -17468,8 +17581,8 @@
       "base_date": "2026-03-03",
       "evaluation_end": "2026-04-07",
       "base_close": 7.75607,
-      "maximum_high_gain_pct": 16.93955,
-      "maximum_close_gain_pct": 15.49119,
+      "maximum_high_gain_pct": 16.939538,
+      "maximum_close_gain_pct": 15.491178,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -18383,9 +18496,9 @@
       "symbol": "3010",
       "base_date": "2026-02-15",
       "evaluation_end": "2026-03-16",
-      "base_close": 20.018625,
-      "maximum_high_gain_pct": 10.435195,
-      "maximum_close_gain_pct": 9.967248,
+      "base_close": 20.018627,
+      "maximum_high_gain_pct": 10.435175,
+      "maximum_close_gain_pct": 9.967228,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -18530,9 +18643,9 @@
       "symbol": "3040",
       "base_date": "2025-09-03",
       "evaluation_end": "2025-10-02",
-      "base_close": 37.460052,
-      "maximum_high_gain_pct": 10.053386,
-      "maximum_close_gain_pct": 8.465602,
+      "base_close": 37.460049,
+      "maximum_high_gain_pct": 10.053387,
+      "maximum_close_gain_pct": 8.465603,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -18959,8 +19072,8 @@
       "base_date": "2025-12-25",
       "evaluation_end": "2026-01-22",
       "base_close": 5.989268,
-      "maximum_high_gain_pct": 13.420617,
-      "maximum_close_gain_pct": 8.346968,
+      "maximum_high_gain_pct": 13.420616,
+      "maximum_close_gain_pct": 8.346967,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -18991,47 +19104,11 @@
     },
     {
       "symbol": "4002",
-      "base_date": "2025-09-21",
-      "evaluation_end": "2025-10-20",
-      "base_close": 68.520142,
-      "maximum_high_gain_pct": 10.995137,
-      "maximum_close_gain_pct": 9.951295,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": true,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [],
-      "patterns_at_base": {
-        "confirmed_higher_lows": true,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.811406,
-        "evidence": [
-          "confirmed_higher_lows"
-        ],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "4002",
       "base_date": "2026-02-17",
       "evaluation_end": "2026-03-25",
       "base_close": 64.865959,
-      "maximum_high_gain_pct": 10.290824,
-      "maximum_close_gain_pct": 9.694263,
+      "maximum_high_gain_pct": 10.290812,
+      "maximum_close_gain_pct": 9.694251,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -19044,7 +19121,7 @@
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": false,
         "demand_volume_improving": false,
@@ -19055,9 +19132,7 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.542904,
-        "evidence": [
-          "confirmed_higher_lows"
-        ],
+        "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -19166,9 +19241,9 @@
       "symbol": "4004",
       "base_date": "2025-08-28",
       "evaluation_end": "2025-09-28",
-      "base_close": 105.509758,
-      "maximum_high_gain_pct": 14.549656,
-      "maximum_close_gain_pct": 14.318709,
+      "base_close": 105.509766,
+      "maximum_high_gain_pct": 14.549648,
+      "maximum_close_gain_pct": 14.318701,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -19201,8 +19276,8 @@
       "symbol": "4004",
       "base_date": "2025-12-14",
       "evaluation_end": "2026-01-11",
-      "base_close": 97.56205,
-      "maximum_high_gain_pct": 10.693405,
+      "base_close": 97.562042,
+      "maximum_high_gain_pct": 10.693406,
       "maximum_close_gain_pct": 9.189646,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
@@ -19236,9 +19311,9 @@
       "symbol": "4004",
       "base_date": "2026-02-18",
       "evaluation_end": "2026-03-26",
-      "base_close": 88.270416,
-      "maximum_high_gain_pct": 17.76757,
-      "maximum_close_gain_pct": 15.542041,
+      "base_close": 88.270424,
+      "maximum_high_gain_pct": 17.767569,
+      "maximum_close_gain_pct": 15.54204,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -19616,9 +19691,9 @@
       "symbol": "4007",
       "base_date": "2026-02-24",
       "evaluation_end": "2026-03-31",
-      "base_close": 24.159414,
-      "maximum_high_gain_pct": 10.372387,
-      "maximum_close_gain_pct": 8.50305,
+      "base_close": 24.159412,
+      "maximum_high_gain_pct": 10.372395,
+      "maximum_close_gain_pct": 8.503058,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -19968,41 +20043,6 @@
     },
     {
       "symbol": "4011",
-      "base_date": "2025-08-10",
-      "evaluation_end": "2025-09-07",
-      "base_close": 12.1,
-      "maximum_high_gain_pct": 12.396694,
-      "maximum_close_gain_pct": 11.570244,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": true,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.658908,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "4011",
       "base_date": "2026-03-12",
       "evaluation_end": "2026-04-16",
       "base_close": 11.2,
@@ -20077,8 +20117,8 @@
       "base_date": "2025-12-29",
       "evaluation_end": "2026-01-26",
       "base_close": 3.11686,
-      "maximum_high_gain_pct": 13.636368,
-      "maximum_close_gain_pct": 12.121218,
+      "maximum_high_gain_pct": 13.63636,
+      "maximum_close_gain_pct": 12.12121,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -20168,7 +20208,7 @@
       "patterns_at_base": {
         "confirmed_higher_lows": false,
         "volatility_contraction": false,
-        "momentum_improving": true,
+        "momentum_improving": false,
         "demand_volume_improving": false,
         "false_upside_breakout": false,
         "failed_downside_breakdown": false,
@@ -20177,9 +20217,7 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.441321,
-        "evidence": [
-          "momentum_improving"
-        ],
+        "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -20223,9 +20261,9 @@
       "symbol": "4014",
       "base_date": "2025-09-08",
       "evaluation_end": "2025-10-07",
-      "base_close": 34.89233,
-      "maximum_high_gain_pct": 11.038304,
-      "maximum_close_gain_pct": 9.595526,
+      "base_close": 34.892334,
+      "maximum_high_gain_pct": 11.038292,
+      "maximum_close_gain_pct": 9.595514,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -20384,7 +20422,7 @@
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": false,
         "demand_volume_improving": false,
@@ -20395,9 +20433,7 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.030748,
-        "evidence": [
-          "confirmed_higher_lows"
-        ],
+        "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -20766,9 +20802,9 @@
       "symbol": "4018",
       "base_date": "2025-09-04",
       "evaluation_end": "2025-10-05",
-      "base_close": 165.08374,
-      "maximum_high_gain_pct": 10.065921,
-      "maximum_close_gain_pct": 8.687848,
+      "base_close": 165.083755,
+      "maximum_high_gain_pct": 10.065901,
+      "maximum_close_gain_pct": 8.687829,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -20803,9 +20839,9 @@
       "symbol": "4018",
       "base_date": "2025-10-06",
       "evaluation_end": "2025-11-03",
-      "base_close": 177.744461,
-      "maximum_high_gain_pct": 17.974403,
-      "maximum_close_gain_pct": 11.296603,
+      "base_close": 177.744446,
+      "maximum_high_gain_pct": 17.974423,
+      "maximum_close_gain_pct": 11.296621,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -20877,9 +20913,9 @@
       "symbol": "4018",
       "base_date": "2026-03-12",
       "evaluation_end": "2026-04-16",
-      "base_close": 128.42749,
-      "maximum_high_gain_pct": 12.947146,
-      "maximum_close_gain_pct": 11.245209,
+      "base_close": 128.427505,
+      "maximum_high_gain_pct": 12.947132,
+      "maximum_close_gain_pct": 11.245196,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -20911,8 +20947,8 @@
       "base_date": "2026-05-19",
       "evaluation_end": "2026-06-23",
       "base_close": 114.101776,
-      "maximum_high_gain_pct": 10.645733,
-      "maximum_close_gain_pct": 7.329848,
+      "maximum_high_gain_pct": 10.645726,
+      "maximum_close_gain_pct": 7.329842,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -20945,7 +20981,7 @@
       "base_date": "2025-09-08",
       "evaluation_end": "2025-10-07",
       "base_close": 17.159273,
-      "maximum_high_gain_pct": 11.202194,
+      "maximum_high_gain_pct": 11.202205,
       "maximum_close_gain_pct": 10.00001,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
@@ -20980,8 +21016,8 @@
       "base_date": "2025-10-19",
       "evaluation_end": "2025-11-16",
       "base_close": 18.021927,
-      "maximum_high_gain_pct": 10.24974,
-      "maximum_close_gain_pct": 8.84495,
+      "maximum_high_gain_pct": 10.249751,
+      "maximum_close_gain_pct": 8.84496,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -21016,9 +21052,9 @@
       "symbol": "4019",
       "base_date": "2025-12-02",
       "evaluation_end": "2025-12-30",
-      "base_close": 17.25304,
-      "maximum_high_gain_pct": 10.217406,
-      "maximum_close_gain_pct": 9.836968,
+      "base_close": 17.253042,
+      "maximum_high_gain_pct": 10.217394,
+      "maximum_close_gain_pct": 9.836955,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -21594,9 +21630,9 @@
       "symbol": "4030",
       "base_date": "2025-08-20",
       "evaluation_end": "2025-09-17",
-      "base_close": 20.473251,
-      "maximum_high_gain_pct": 12.045454,
-      "maximum_close_gain_pct": 10.727277,
+      "base_close": 20.473253,
+      "maximum_high_gain_pct": 12.045444,
+      "maximum_close_gain_pct": 10.727266,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -21631,9 +21667,9 @@
       "symbol": "4030",
       "base_date": "2025-09-18",
       "evaluation_end": "2025-10-19",
-      "base_close": 23.041714,
-      "maximum_high_gain_pct": 31.260101,
-      "maximum_close_gain_pct": 29.483049,
+      "base_close": 23.041716,
+      "maximum_high_gain_pct": 31.260091,
+      "maximum_close_gain_pct": 29.483039,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -21743,7 +21779,7 @@
       "base_date": "2026-03-01",
       "evaluation_end": "2026-04-05",
       "base_close": 27.17359,
-      "maximum_high_gain_pct": 14.10959,
+      "maximum_high_gain_pct": 14.109583,
       "maximum_close_gain_pct": 11.643832,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
@@ -21777,9 +21813,9 @@
       "symbol": "4030",
       "base_date": "2026-04-06",
       "evaluation_end": "2026-05-04",
-      "base_close": 30.579596,
-      "maximum_high_gain_pct": 20.146062,
-      "maximum_close_gain_pct": 12.477163,
+      "base_close": 30.579594,
+      "maximum_high_gain_pct": 20.146069,
+      "maximum_close_gain_pct": 12.47717,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -22676,7 +22712,8 @@
       "not_entry_reasons": [
         "insufficient_entry_indicators",
         "price_not_confirmed",
-        "trend_not_confirmed"
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -24055,11 +24092,11 @@
     },
     {
       "symbol": "4084",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 24.686155,
-      "maximum_high_gain_pct": 20.196681,
-      "maximum_close_gain_pct": 19.89411,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 24.069937,
+      "maximum_high_gain_pct": 12.024815,
+      "maximum_close_gain_pct": 10.473226,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -24067,7 +24104,43 @@
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
-        "upside_below_10pct_or_no_target"
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.75584,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "4084",
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 23.752489,
+      "maximum_high_gain_pct": 24.921374,
+      "maximum_close_gain_pct": 24.606909,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -24081,7 +24154,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.380939,
+        "up_down_volume_ratio10": 1.413662,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -24094,9 +24167,9 @@
       "symbol": "4084",
       "base_date": "2025-12-30",
       "evaluation_end": "2026-01-27",
-      "base_close": 23.874191,
-      "maximum_high_gain_pct": 11.839999,
-      "maximum_close_gain_pct": 10.240001,
+      "base_close": 23.874193,
+      "maximum_high_gain_pct": 11.839991,
+      "maximum_close_gain_pct": 10.239992,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -24130,7 +24203,7 @@
       "base_date": "2026-04-07",
       "evaluation_end": "2026-05-05",
       "base_close": 19.901527,
-      "maximum_high_gain_pct": 11.660264,
+      "maximum_high_gain_pct": 11.660274,
       "maximum_close_gain_pct": 10.268703,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
@@ -25242,9 +25315,9 @@
       "symbol": "4142",
       "base_date": "2025-09-09",
       "evaluation_end": "2025-10-08",
-      "base_close": 113.442665,
-      "maximum_high_gain_pct": 10.828666,
-      "maximum_close_gain_pct": 9.812668,
+      "base_close": 113.442673,
+      "maximum_high_gain_pct": 10.828658,
+      "maximum_close_gain_pct": 9.812661,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -26022,16 +26095,15 @@
       "symbol": "4146",
       "base_date": "2026-01-14",
       "evaluation_end": "2026-02-11",
-      "base_close": 12.062621,
-      "maximum_high_gain_pct": 11.778843,
-      "maximum_close_gain_pct": 11.137824,
+      "base_close": 12.06262,
+      "maximum_high_gain_pct": 11.778852,
+      "maximum_close_gain_pct": 11.137833,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
@@ -26056,9 +26128,9 @@
       "symbol": "4146",
       "base_date": "2026-02-25",
       "evaluation_end": "2026-04-01",
-      "base_close": 12.748877,
-      "maximum_high_gain_pct": 11.372244,
-      "maximum_close_gain_pct": 10.310838,
+      "base_close": 12.748876,
+      "maximum_high_gain_pct": 11.372252,
+      "maximum_close_gain_pct": 10.310847,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -26116,7 +26188,7 @@
         "breakout_retest_holds": true,
         "accumulation_candidate": false,
         "early_reversal_candidate": true,
-        "retest_level": 13.889412,
+        "retest_level": 13.889413,
         "up_down_volume_ratio10": 3.651942,
         "evidence": [
           "momentum_improving",
@@ -26964,11 +27036,11 @@
     },
     {
       "symbol": "4160",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 35.34,
-      "maximum_high_gain_pct": 32.14488,
-      "maximum_close_gain_pct": 28.749292,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 36.099998,
+      "maximum_high_gain_pct": 38.642663,
+      "maximum_close_gain_pct": 38.642663,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -26976,6 +27048,7 @@
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
@@ -26990,7 +27063,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.561521,
+        "up_down_volume_ratio10": 3.13488,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -27444,7 +27517,7 @@
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": false,
         "demand_volume_improving": false,
@@ -27455,9 +27528,7 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.784435,
-        "evidence": [
-          "confirmed_higher_lows"
-        ],
+        "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
@@ -27466,9 +27537,9 @@
       "symbol": "4162",
       "base_date": "2026-03-01",
       "evaluation_end": "2026-04-05",
-      "base_close": 47.661499,
-      "maximum_high_gain_pct": 11.077344,
-      "maximum_close_gain_pct": 9.862291,
+      "base_close": 47.661495,
+      "maximum_high_gain_pct": 11.077361,
+      "maximum_close_gain_pct": 9.8623,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -27500,9 +27571,9 @@
       "symbol": "4162",
       "base_date": "2026-04-09",
       "evaluation_end": "2026-05-07",
-      "base_close": 50.045532,
-      "maximum_high_gain_pct": 14.368378,
-      "maximum_close_gain_pct": 13.789788,
+      "base_close": 50.045536,
+      "maximum_high_gain_pct": 14.36837,
+      "maximum_close_gain_pct": 13.789779,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -27539,13 +27610,12 @@
       "symbol": "4162",
       "base_date": "2026-05-11",
       "evaluation_end": "2026-06-15",
-      "base_close": 58.780586,
-      "maximum_high_gain_pct": 10.262725,
-      "maximum_close_gain_pct": 8.045978,
+      "base_close": 58.780582,
+      "maximum_high_gain_pct": 10.262732,
+      "maximum_close_gain_pct": 8.045979,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
-        "failed_upside_breakout",
         "price_not_confirmed",
         "volume_not_confirmed",
         "upside_below_10pct_or_no_target",
@@ -27557,7 +27627,7 @@
         "volatility_contraction": false,
         "momentum_improving": true,
         "demand_volume_improving": true,
-        "false_upside_breakout": true,
+        "false_upside_breakout": false,
         "failed_downside_breakdown": false,
         "breakout_retest_holds": true,
         "accumulation_candidate": false,
@@ -27568,7 +27638,6 @@
           "confirmed_higher_lows",
           "momentum_improving",
           "demand_volume_improving",
-          "false_upside_breakout",
           "breakout_retest_holds"
         ],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
@@ -27615,7 +27684,7 @@
       "base_date": "2026-02-24",
       "evaluation_end": "2026-03-31",
       "base_close": 45.079224,
-      "maximum_high_gain_pct": 10.403406,
+      "maximum_high_gain_pct": 10.403397,
       "maximum_close_gain_pct": 10.084928,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
@@ -27648,9 +27717,9 @@
       "symbol": "4163",
       "base_date": "2026-04-07",
       "evaluation_end": "2026-05-05",
-      "base_close": 46.476589,
-      "maximum_high_gain_pct": 11.09966,
-      "maximum_close_gain_pct": 9.658147,
+      "base_close": 46.476585,
+      "maximum_high_gain_pct": 11.099677,
+      "maximum_close_gain_pct": 9.658156,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -28407,9 +28476,9 @@
       "symbol": "4190",
       "base_date": "2025-08-26",
       "evaluation_end": "2025-09-24",
-      "base_close": 11.897122,
+      "base_close": 11.897123,
       "maximum_high_gain_pct": 12.955771,
-      "maximum_close_gain_pct": 7.913099,
+      "maximum_close_gain_pct": 7.913098,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -28443,9 +28512,9 @@
       "symbol": "4190",
       "base_date": "2026-01-01",
       "evaluation_end": "2026-01-29",
-      "base_close": 12.130857,
-      "maximum_high_gain_pct": 11.335406,
-      "maximum_close_gain_pct": 10.79193,
+      "base_close": 12.130856,
+      "maximum_high_gain_pct": 11.335407,
+      "maximum_close_gain_pct": 10.791931,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -28625,8 +28694,8 @@
       "base_date": "2025-09-25",
       "evaluation_end": "2025-10-23",
       "base_close": 42.381348,
-      "maximum_high_gain_pct": 17.806991,
-      "maximum_close_gain_pct": 17.580443,
+      "maximum_high_gain_pct": 17.806982,
+      "maximum_close_gain_pct": 17.580434,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -29194,9 +29263,9 @@
       "symbol": "4194",
       "base_date": "2026-05-03",
       "evaluation_end": "2026-06-07",
-      "base_close": 39.736835,
-      "maximum_high_gain_pct": 13.640555,
-      "maximum_close_gain_pct": 11.935491,
+      "base_close": 39.736839,
+      "maximum_high_gain_pct": 13.640544,
+      "maximum_close_gain_pct": 11.93548,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -29369,41 +29438,6 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.429596,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "4210",
-      "base_date": "2025-08-11",
-      "evaluation_end": "2025-09-08",
-      "base_close": 170.300003,
-      "maximum_high_gain_pct": 10.393421,
-      "maximum_close_gain_pct": 6.752789,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": true,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.574523,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -29805,11 +29839,11 @@
     },
     {
       "symbol": "4230",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 38.400002,
-      "maximum_high_gain_pct": 27.552077,
-      "maximum_close_gain_pct": 20.937492,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 42.240002,
+      "maximum_high_gain_pct": 15.956434,
+      "maximum_close_gain_pct": 9.943174,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -29831,7 +29865,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 0.255779,
+        "up_down_volume_ratio10": 0.859992,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -30064,7 +30098,7 @@
       "missing_detection_reasons": [],
       "patterns_at_base": {
         "confirmed_higher_lows": false,
-        "volatility_contraction": false,
+        "volatility_contraction": true,
         "momentum_improving": false,
         "demand_volume_improving": true,
         "false_upside_breakout": false,
@@ -30075,6 +30109,7 @@
         "retest_level": 26.08,
         "up_down_volume_ratio10": 4.571879,
         "evidence": [
+          "volatility_contraction",
           "demand_volume_improving",
           "breakout_retest_holds"
         ],
@@ -30840,9 +30875,9 @@
       "symbol": "4263",
       "base_date": "2025-09-04",
       "evaluation_end": "2025-10-05",
-      "base_close": 158.558762,
-      "maximum_high_gain_pct": 10.513732,
-      "maximum_close_gain_pct": 9.020299,
+      "base_close": 158.558731,
+      "maximum_high_gain_pct": 10.513763,
+      "maximum_close_gain_pct": 9.02033,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -30877,9 +30912,9 @@
       "symbol": "4263",
       "base_date": "2025-12-29",
       "evaluation_end": "2026-01-26",
-      "base_close": 155.002213,
-      "maximum_high_gain_pct": 11.851869,
-      "maximum_close_gain_pct": 11.481504,
+      "base_close": 155.002228,
+      "maximum_high_gain_pct": 11.851848,
+      "maximum_close_gain_pct": 11.481483,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -30946,11 +30981,11 @@
     },
     {
       "symbol": "4264",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 73.0,
-      "maximum_high_gain_pct": 10.82192,
-      "maximum_close_gain_pct": 9.657538,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 73.349998,
+      "maximum_high_gain_pct": 10.29312,
+      "maximum_close_gain_pct": 9.134294,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -30958,7 +30993,8 @@
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
-        "upside_below_10pct_or_no_target"
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
       ],
       "missing_detection_reasons": [],
       "patterns_at_base": {
@@ -30972,7 +31008,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 3.557759,
+        "up_down_volume_ratio10": 3.392426,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -31385,8 +31421,8 @@
       "base_date": "2025-09-08",
       "evaluation_end": "2025-10-07",
       "base_close": 7.268015,
-      "maximum_high_gain_pct": 10.164839,
-      "maximum_close_gain_pct": 9.896791,
+      "maximum_high_gain_pct": 10.164832,
+      "maximum_close_gain_pct": 9.896784,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -31421,9 +31457,9 @@
       "symbol": "4280",
       "base_date": "2025-11-17",
       "evaluation_end": "2025-12-15",
-      "base_close": 7.471062,
-      "maximum_high_gain_pct": 10.951771,
-      "maximum_close_gain_pct": 8.735327,
+      "base_close": 7.471063,
+      "maximum_high_gain_pct": 10.951777,
+      "maximum_close_gain_pct": 8.735321,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -32144,9 +32180,9 @@
       "symbol": "4292",
       "base_date": "2025-09-07",
       "evaluation_end": "2025-10-06",
-      "base_close": 59.676292,
-      "maximum_high_gain_pct": 11.18262,
-      "maximum_close_gain_pct": 11.021721,
+      "base_close": 59.676289,
+      "maximum_high_gain_pct": 11.182627,
+      "maximum_close_gain_pct": 11.021728,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -32796,6 +32832,7 @@
       "not_entry_reasons": [
         "insufficient_entry_indicators",
         "price_not_confirmed",
+        "volume_not_confirmed",
         "trend_not_confirmed",
         "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
@@ -34538,6 +34575,43 @@
     },
     {
       "symbol": "6001",
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 42.119999,
+      "maximum_high_gain_pct": 13.390312,
+      "maximum_close_gain_pct": 11.585948,
+      "classification_at_base": "Early Watch",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.682316,
+        "evidence": [
+          "confirmed_higher_lows"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "6001",
       "base_date": "2025-09-08",
       "evaluation_end": "2025-10-07",
       "base_close": 38.099998,
@@ -34833,6 +34907,7 @@
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
+        "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
         "trend_not_confirmed",
@@ -34960,6 +35035,41 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.210571,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "6010",
+      "base_date": "2025-09-14",
+      "evaluation_end": "2025-10-13",
+      "base_close": 20.5,
+      "maximum_high_gain_pct": 10.731711,
+      "maximum_close_gain_pct": 10.536585,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.977645,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -35321,11 +35431,11 @@
     },
     {
       "symbol": "6013",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 104.900002,
-      "maximum_high_gain_pct": 18.779787,
-      "maximum_close_gain_pct": 18.207815,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 103.5,
+      "maximum_high_gain_pct": 23.768122,
+      "maximum_close_gain_pct": 22.801931,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -35348,7 +35458,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.952737,
+        "up_down_volume_ratio10": 3.057653,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -35541,8 +35651,8 @@
       "base_date": "2025-12-28",
       "evaluation_end": "2026-01-25",
       "base_close": 37.610516,
-      "maximum_high_gain_pct": 12.935841,
-      "maximum_close_gain_pct": 11.824162,
+      "maximum_high_gain_pct": 12.935836,
+      "maximum_close_gain_pct": 11.824152,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -35574,9 +35684,9 @@
       "symbol": "6014",
       "base_date": "2026-02-05",
       "evaluation_end": "2026-03-08",
-      "base_close": 40.25219,
-      "maximum_high_gain_pct": 11.898012,
-      "maximum_close_gain_pct": 11.189789,
+      "base_close": 40.252186,
+      "maximum_high_gain_pct": 11.898022,
+      "maximum_close_gain_pct": 11.1898,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -35611,9 +35721,9 @@
       "symbol": "6014",
       "base_date": "2026-03-09",
       "evaluation_end": "2026-04-13",
-      "base_close": 37.952602,
-      "maximum_high_gain_pct": 11.867815,
-      "maximum_close_gain_pct": 11.667509,
+      "base_close": 37.952599,
+      "maximum_high_gain_pct": 11.867826,
+      "maximum_close_gain_pct": 11.667521,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -38130,6 +38240,44 @@
     },
     {
       "symbol": "7040",
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 99.328613,
+      "maximum_high_gain_pct": 13.900002,
+      "maximum_close_gain_pct": 11.300003,
+      "classification_at_base": "Early Watch",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": true,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": true,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 1.564829,
+        "evidence": [
+          "confirmed_higher_lows",
+          "demand_volume_improving"
+        ],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "7040",
       "base_date": "2025-12-28",
       "evaluation_end": "2026-01-25",
       "base_close": 85.45163,
@@ -38273,9 +38421,9 @@
       "symbol": "7200",
       "base_date": "2025-09-03",
       "evaluation_end": "2025-10-02",
-      "base_close": 127.739433,
-      "maximum_high_gain_pct": 10.015282,
-      "maximum_close_gain_pct": 9.785933,
+      "base_close": 127.739418,
+      "maximum_high_gain_pct": 10.015295,
+      "maximum_close_gain_pct": 9.785947,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -38386,9 +38534,9 @@
       "symbol": "7200",
       "base_date": "2026-01-15",
       "evaluation_end": "2026-02-12",
-      "base_close": 164.90892,
-      "maximum_high_gain_pct": 10.299409,
-      "maximum_close_gain_pct": 8.982046,
+      "base_close": 164.908936,
+      "maximum_high_gain_pct": 10.299399,
+      "maximum_close_gain_pct": 8.982036,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -38423,9 +38571,9 @@
       "symbol": "7200",
       "base_date": "2026-04-01",
       "evaluation_end": "2026-04-29",
-      "base_close": 156.219116,
-      "maximum_high_gain_pct": 14.358334,
-      "maximum_close_gain_pct": 13.913609,
+      "base_close": 156.219101,
+      "maximum_high_gain_pct": 14.358346,
+      "maximum_close_gain_pct": 13.913621,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -42101,6 +42249,41 @@
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
     },
     {
+      "symbol": "8160",
+      "base_date": "2026-11-17",
+      "evaluation_end": "2026-12-15",
+      "base_close": 6.2,
+      "maximum_high_gain_pct": 11.451614,
+      "maximum_close_gain_pct": 10.483873,
+      "classification_at_base": "Early Watch",
+      "detected_in_previous_5_observed_bars": true,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.6557,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
       "symbol": "8170",
       "base_date": "2025-12-25",
       "evaluation_end": "2026-01-22",
@@ -42402,7 +42585,6 @@
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "price_not_confirmed",
-        "trend_not_confirmed",
         "upside_below_10pct_or_no_target",
         "reward_risk_below_minimum_or_missing"
       ],
@@ -45634,11 +45816,11 @@
     },
     {
       "symbol": "8313",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 92.150002,
-      "maximum_high_gain_pct": 10.580575,
-      "maximum_close_gain_pct": 8.084641,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 92.449997,
+      "maximum_high_gain_pct": 10.221747,
+      "maximum_close_gain_pct": 7.733912,
       "classification_at_base": "Early Watch",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
@@ -45661,7 +45843,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.138179,
+        "up_down_volume_ratio10": 2.099931,
         "evidence": [
           "demand_volume_improving"
         ],
@@ -45671,12 +45853,12 @@
     },
     {
       "symbol": "8313",
-      "base_date": "2025-09-07",
-      "evaluation_end": "2025-10-06",
-      "base_close": 93.599998,
-      "maximum_high_gain_pct": 14.529913,
-      "maximum_close_gain_pct": 10.042737,
-      "classification_at_base": "Early Watch",
+      "base_date": "2025-09-08",
+      "evaluation_end": "2025-10-07",
+      "base_close": 94.800003,
+      "maximum_high_gain_pct": 13.080162,
+      "maximum_close_gain_pct": 9.388179,
+      "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": true,
       "not_entry_reasons": [
         "insufficient_entry_indicators",
@@ -45698,7 +45880,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.297051,
+        "up_down_volume_ratio10": 1.238759,
         "evidence": [
           "confirmed_higher_lows"
         ],
@@ -46670,11 +46852,11 @@
     },
     {
       "symbol": "1810",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 28.46196,
-      "maximum_high_gain_pct": 13.230767,
-      "maximum_close_gain_pct": 11.92307,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 28.00219,
+      "maximum_high_gain_pct": 15.089912,
+      "maximum_close_gain_pct": 13.760744,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -46695,7 +46877,7 @@
         "reward_risk_below_minimum_or_missing"
       ],
       "patterns_at_base": {
-        "confirmed_higher_lows": true,
+        "confirmed_higher_lows": false,
         "volatility_contraction": false,
         "momentum_improving": false,
         "demand_volume_improving": true,
@@ -46705,9 +46887,8 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.928228,
+        "up_down_volume_ratio10": 1.477237,
         "evidence": [
-          "confirmed_higher_lows",
           "demand_volume_improving"
         ],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
@@ -46759,9 +46940,9 @@
       "symbol": "1830",
       "base_date": "2026-02-26",
       "evaluation_end": "2026-04-02",
-      "base_close": 79.841827,
-      "maximum_high_gain_pct": 10.590385,
-      "maximum_close_gain_pct": 8.277541,
+      "base_close": 79.84182,
+      "maximum_high_gain_pct": 10.590386,
+      "maximum_close_gain_pct": 8.277542,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -46799,8 +46980,8 @@
       "base_date": "2026-03-02",
       "evaluation_end": "2026-04-06",
       "base_close": 4.270284,
-      "maximum_high_gain_pct": 12.299472,
-      "maximum_close_gain_pct": 11.408212,
+      "maximum_high_gain_pct": 12.299467,
+      "maximum_close_gain_pct": 11.408201,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -47045,52 +47226,6 @@
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
     },
     {
-      "symbol": "2010",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 53.875996,
-      "maximum_high_gain_pct": 12.875923,
-      "maximum_close_gain_pct": 9.777368,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": true,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": true,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 2.595722,
-        "evidence": [
-          "confirmed_higher_lows",
-          "demand_volume_improving"
-        ],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
       "symbol": "2030",
       "base_date": "2026-02-23",
       "evaluation_end": "2026-03-30",
@@ -47176,11 +47311,11 @@
     },
     {
       "symbol": "2060",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 9.8,
-      "maximum_high_gain_pct": 13.571428,
-      "maximum_close_gain_pct": 12.551015,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 9.65,
+      "maximum_high_gain_pct": 15.336793,
+      "maximum_close_gain_pct": 14.30052,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -47211,7 +47346,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 2.111685,
+        "up_down_volume_ratio10": 1.957168,
         "evidence": [
           "confirmed_higher_lows",
           "demand_volume_improving"
@@ -47561,6 +47696,49 @@
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
     },
     {
+      "symbol": "2180",
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 32.560001,
+      "maximum_high_gain_pct": 11.547906,
+      "maximum_close_gain_pct": 9.950853,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": false,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [
+        "no_early_pattern_or_trend_confirmation",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.621195,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
       "symbol": "2190",
       "base_date": "2025-09-07",
       "evaluation_end": "2025-10-06",
@@ -47693,9 +47871,9 @@
       "symbol": "2222",
       "base_date": "2026-02-26",
       "evaluation_end": "2026-04-02",
-      "base_close": 23.726418,
-      "maximum_high_gain_pct": 12.549066,
-      "maximum_close_gain_pct": 11.981043,
+      "base_close": 23.726421,
+      "maximum_high_gain_pct": 12.54904,
+      "maximum_close_gain_pct": 11.981033,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -47941,49 +48119,6 @@
     },
     {
       "symbol": "2310",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 17.861103,
-      "maximum_high_gain_pct": 15.317764,
-      "maximum_close_gain_pct": 12.384581,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 1.289021,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "2310",
       "base_date": "2026-02-08",
       "evaluation_end": "2026-03-09",
       "base_close": 14.47,
@@ -48028,8 +48163,8 @@
       "base_date": "2025-09-07",
       "evaluation_end": "2025-10-06",
       "base_close": 52.708157,
-      "maximum_high_gain_pct": 11.315556,
-      "maximum_close_gain_pct": 9.843617,
+      "maximum_high_gain_pct": 11.315549,
+      "maximum_close_gain_pct": 9.843609,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -48068,54 +48203,11 @@
     },
     {
       "symbol": "2330",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 31.700001,
-      "maximum_high_gain_pct": 16.71924,
-      "maximum_close_gain_pct": 15.962137,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.915421,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "2350",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 4.89,
-      "maximum_high_gain_pct": 12.065443,
-      "maximum_close_gain_pct": 9.406954,
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 31.9,
+      "maximum_high_gain_pct": 15.987462,
+      "maximum_close_gain_pct": 15.235106,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -48146,7 +48238,7 @@
         "accumulation_candidate": false,
         "early_reversal_candidate": false,
         "retest_level": null,
-        "up_down_volume_ratio10": 1.338026,
+        "up_down_volume_ratio10": 1.363489,
         "evidence": [
           "demand_volume_improving"
         ],
@@ -48332,9 +48424,9 @@
       "symbol": "3050",
       "base_date": "2025-09-03",
       "evaluation_end": "2025-10-02",
-      "base_close": 24.846655,
-      "maximum_high_gain_pct": 10.062896,
-      "maximum_close_gain_pct": 8.333334,
+      "base_close": 24.846657,
+      "maximum_high_gain_pct": 10.06288,
+      "maximum_close_gain_pct": 8.333318,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -48415,6 +48507,47 @@
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
     },
     {
+      "symbol": "4002",
+      "base_date": "2025-09-21",
+      "evaluation_end": "2025-10-20",
+      "base_close": 68.520142,
+      "maximum_high_gain_pct": 10.995126,
+      "maximum_close_gain_pct": 9.951284,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": false,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [
+        "no_early_pattern_or_trend_confirmation",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.811406,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
       "symbol": "4005",
       "base_date": "2026-02-25",
       "evaluation_end": "2026-04-01",
@@ -48455,9 +48588,9 @@
       "symbol": "4007",
       "base_date": "2025-09-14",
       "evaluation_end": "2025-10-13",
-      "base_close": 30.867176,
-      "maximum_high_gain_pct": 10.094054,
-      "maximum_close_gain_pct": 9.592487,
+      "base_close": 30.867174,
+      "maximum_high_gain_pct": 10.094049,
+      "maximum_close_gain_pct": 9.592469,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -48530,6 +48663,49 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.617204,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
+      "symbol": "4011",
+      "base_date": "2025-08-10",
+      "evaluation_end": "2025-09-07",
+      "base_close": 12.1,
+      "maximum_high_gain_pct": 12.396694,
+      "maximum_close_gain_pct": 11.570244,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": false,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [
+        "no_early_pattern_or_trend_confirmation",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.658908,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -48875,54 +49051,11 @@
     },
     {
       "symbol": "4084",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 24.237995,
-      "maximum_high_gain_pct": 11.248071,
-      "maximum_close_gain_pct": 9.70724,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.770451,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "4084",
       "base_date": "2025-11-09",
       "evaluation_end": "2025-12-07",
-      "base_close": 25.47184,
-      "maximum_high_gain_pct": 10.30393,
-      "maximum_close_gain_pct": 9.562637,
+      "base_close": 25.471838,
+      "maximum_high_gain_pct": 10.303945,
+      "maximum_close_gain_pct": 9.562653,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -49433,6 +49566,49 @@
       "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
     },
     {
+      "symbol": "4210",
+      "base_date": "2025-08-11",
+      "evaluation_end": "2025-09-08",
+      "base_close": 170.300003,
+      "maximum_high_gain_pct": 10.393421,
+      "maximum_close_gain_pct": 6.752789,
+      "classification_at_base": "Wait",
+      "detected_in_previous_5_observed_bars": false,
+      "not_entry_reasons": [
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "missing_detection_reasons": [
+        "no_early_pattern_or_trend_confirmation",
+        "insufficient_entry_indicators",
+        "price_not_confirmed",
+        "volume_not_confirmed",
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target",
+        "reward_risk_below_minimum_or_missing"
+      ],
+      "patterns_at_base": {
+        "confirmed_higher_lows": false,
+        "volatility_contraction": false,
+        "momentum_improving": false,
+        "demand_volume_improving": false,
+        "false_upside_breakout": false,
+        "failed_downside_breakdown": false,
+        "breakout_retest_holds": false,
+        "accumulation_candidate": false,
+        "early_reversal_candidate": false,
+        "retest_level": null,
+        "up_down_volume_ratio10": 0.574523,
+        "evidence": [],
+        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
+      },
+      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
+    },
+    {
       "symbol": "4240",
       "base_date": "2026-02-04",
       "evaluation_end": "2026-03-05",
@@ -49649,9 +49825,9 @@
       "symbol": "4263",
       "base_date": "2026-03-02",
       "evaluation_end": "2026-04-06",
-      "base_close": 145.051483,
-      "maximum_high_gain_pct": 11.426949,
-      "maximum_close_gain_pct": 11.160062,
+      "base_close": 145.051468,
+      "maximum_high_gain_pct": 11.426971,
+      "maximum_close_gain_pct": 11.160084,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -50053,51 +50229,6 @@
     },
     {
       "symbol": "6001",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 41.52,
-      "maximum_high_gain_pct": 15.028896,
-      "maximum_close_gain_pct": 13.198457,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": true,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.621746,
-        "evidence": [
-          "confirmed_higher_lows"
-        ],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "6001",
       "base_date": "2026-03-01",
       "evaluation_end": "2026-04-05",
       "base_close": 28.5,
@@ -50130,49 +50261,6 @@
         "early_reversal_candidate": false,
         "retest_level": null,
         "up_down_volume_ratio10": 0.361176,
-        "evidence": [],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "6010",
-      "base_date": "2025-09-14",
-      "evaluation_end": "2025-10-13",
-      "base_close": 20.5,
-      "maximum_high_gain_pct": 10.731711,
-      "maximum_close_gain_pct": 10.536585,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": false,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 0.977645,
         "evidence": [],
         "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
       },
@@ -50275,14 +50363,16 @@
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed"
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target"
       ],
       "missing_detection_reasons": [
         "no_early_pattern_or_trend_confirmation",
         "insufficient_entry_indicators",
         "price_not_confirmed",
         "volume_not_confirmed",
-        "trend_not_confirmed"
+        "trend_not_confirmed",
+        "upside_below_10pct_or_no_target"
       ],
       "patterns_at_base": {
         "confirmed_higher_lows": false,
@@ -50426,52 +50516,6 @@
     },
     {
       "symbol": "7040",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 96.44809,
-      "maximum_high_gain_pct": 17.301745,
-      "maximum_close_gain_pct": 14.624095,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "upside_below_10pct_or_no_target",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": true,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": true,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 1.793279,
-        "evidence": [
-          "confirmed_higher_lows",
-          "demand_volume_improving"
-        ],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "7040",
       "base_date": "2026-10-13",
       "evaluation_end": "2026-11-10",
       "base_close": 72.0,
@@ -50556,9 +50600,9 @@
       "symbol": "7203",
       "base_date": "2025-08-26",
       "evaluation_end": "2025-09-24",
-      "base_close": 833.543213,
-      "maximum_high_gain_pct": 14.757967,
-      "maximum_close_gain_pct": 11.216055,
+      "base_close": 833.543152,
+      "maximum_high_gain_pct": 14.757976,
+      "maximum_close_gain_pct": 11.216063,
       "classification_at_base": "Wait",
       "detected_in_previous_5_observed_bars": false,
       "not_entry_reasons": [
@@ -51138,49 +51182,6 @@
     },
     {
       "symbol": "8180",
-      "base_date": "2025-08-07",
-      "evaluation_end": "2025-09-04",
-      "base_close": 13.22,
-      "maximum_high_gain_pct": 13.464446,
-      "maximum_close_gain_pct": 8.320722,
-      "classification_at_base": "Wait",
-      "detected_in_previous_5_observed_bars": false,
-      "not_entry_reasons": [
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "missing_detection_reasons": [
-        "no_early_pattern_or_trend_confirmation",
-        "insufficient_entry_indicators",
-        "price_not_confirmed",
-        "volume_not_confirmed",
-        "trend_not_confirmed",
-        "reward_risk_below_minimum_or_missing"
-      ],
-      "patterns_at_base": {
-        "confirmed_higher_lows": false,
-        "volatility_contraction": false,
-        "momentum_improving": false,
-        "demand_volume_improving": true,
-        "false_upside_breakout": false,
-        "failed_downside_breakdown": false,
-        "breakout_retest_holds": false,
-        "accumulation_candidate": false,
-        "early_reversal_candidate": false,
-        "retest_level": null,
-        "up_down_volume_ratio10": 1.708978,
-        "evidence": [
-          "demand_volume_improving"
-        ],
-        "note": "Observed patterns; Early Watch until all original Entry gates and data-quality gates pass."
-      },
-      "note": "Retrospective high excursion, not a realizable strategy return; 20 calendar sessions, deduplicated per stock."
-    },
-    {
-      "symbol": "8180",
       "base_date": "2026-03-01",
       "evaluation_end": "2026-04-05",
       "base_close": 9.05,
@@ -51532,8 +51533,8 @@
     }
   ],
   "note": "Retrospective research, not forward performance. Early Watch counts as detected, not as an Entry or profitable trade.",
-  "run_id": "49740924320",
-  "run_url": "https://github.com/saqerkhalel-gif/tasi-radar-3/actions/runs/49740924320",
-  "run_utc": "2026-12-16T07:08:26.774873+00:00",
-  "expected_session": "2026-12-15"
+  "run_id": "49919072609",
+  "run_url": "https://github.com/saqerkhalel-gif/tasi-radar-3/actions/runs/49919072609",
+  "run_utc": "2026-12-16T22:18:47.706518+00:00",
+  "expected_session": "2026-12-16"
 }
