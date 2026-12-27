@@ -8,7 +8,7 @@
   "independently_validated_historical": 0,
   "historical_backtest_eligible": 0,
   "signal_eligible": 0,
-  "published_raw_bar_valid": 251,
+  "published_raw_bar_valid": 252,
   "independent_current_bar_matched": 0,
   "execution_bar_verifiable": 0,
   "quarantined": 7
@@ -21,16 +21,16 @@ Whole historical independent coverage remains0. Published latest validity, causa
   "execution_feed": {
     "provider": "Yahoo Finance",
     "status": "RAW_DOWNLOAD_COMPLETED",
-    "fetched_utc": "2026-12-27T17:01:31.841002+00:00",
+    "fetched_utc": "2026-12-27T19:16:47.176451+00:00",
     "basis": "published raw OHLCV, no auto adjustment/repair",
-    "stock_raw_fetch_success": 253
+    "stock_raw_fetch_success": 254
   },
   "independent_probes": [
     {
       "source": "Saudi Exchange historical reports",
       "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/reports-publications/historical-reports",
       "http_status": 403,
-      "response_sha256": "a020e309ca632a66f0fdf4324fa778084410dea8cb19c8f602e135229df39b58",
+      "response_sha256": "2711eac04f09b07ddd61771ad6aff3d31b97dfe668b013728c2a2de659f043cf",
       "status": "access_denied",
       "stock_ohlcv_coverage_count": 0,
       "access_wall_bypassed": false
@@ -39,7 +39,7 @@ Whole historical independent coverage remains0. Published latest validity, causa
       "source": "Saudi Exchange market watch",
       "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/ourmarkets/main-market-watch",
       "http_status": 403,
-      "response_sha256": "9b779688cc2f9b4e8ce61b80f0f45cfecdee57d08123551f4847f35637494997",
+      "response_sha256": "a67c5658f60adf970860bedcfe386fe91eb3bffc12d254e7e38bcdb45992624b",
       "status": "access_denied",
       "stock_ohlcv_coverage_count": 0,
       "access_wall_bypassed": false
@@ -48,7 +48,7 @@ Whole historical independent coverage remains0. Published latest validity, causa
       "source": "Mubasher public stock page",
       "url": "https://www.mubasher.info/markets/TDWL/stocks/7200/",
       "http_status": 200,
-      "response_sha256": "78667d71b86f69bd2b6b54951d89973c5d95f7e533f1b8a5cec0dd7db20981e8",
+      "response_sha256": "452a8851ed4879fdb58a5c4bbd37b9e59f6097e1f21bd627c426d0d35f3a55b6",
       "status": "no_complete_dated_OHLCV_feed_verified",
       "stock_ohlcv_coverage_count": 0,
       "access_wall_bypassed": false
@@ -57,7 +57,7 @@ Whole historical independent coverage remains0. Published latest validity, causa
       "source": "Stooq TASI CSV",
       "url": "https://stooq.com/q/d/l/?s=%5Etasi&i=d&d1=20250501&d2=20261022",
       "http_status": 200,
-      "response_sha256": "4e6ee923c3a74cda187af070d14dc4c2817e6327619bc8d9590f959019dbfa66",
+      "response_sha256": "a8d8632031cd0876677f4da8c1dd4168007e27a8851965f2d2bfcf379ca17f9c",
       "status": "no_validated_machine_readable_index_history",
       "reason": "",
       "observed_overlap_sessions": 0,
@@ -75,17 +75,17 @@ Market-wide zero-volume dates:
 [
   {
     "date": "2025-09-25",
-    "observed": 247,
-    "zero_volume": 247
+    "observed": 246,
+    "zero_volume": 246
   },
   {
     "date": "2026-05-04",
-    "observed": 252,
-    "zero_volume": 252
+    "observed": 251,
+    "zero_volume": 251
   },
   {
     "date": "2026-08-16",
-    "observed": 253,
-    "zero_volume": 252
+    "observed": 252,
+    "zero_volume": 251
   }
 ]
