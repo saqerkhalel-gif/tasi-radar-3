@@ -1,11 +1,11 @@
 # معالجة عائق البيانات
 
-تشغيل التدقيق 52141643618، جلسة المصدر 2026-12-24.
+تشغيل التدقيق 52158310275، جلسة المصدر 2026-12-27.
 
 {
-  "fetched": 252,
+  "fetched": 254,
   "internal_window_eligible": 0,
-  "latest_raw_valid": 250,
+  "latest_raw_valid": 252,
   "full126_independent_match": 0,
   "latest_independent_match": 0,
   "released_for_signals": 0,
