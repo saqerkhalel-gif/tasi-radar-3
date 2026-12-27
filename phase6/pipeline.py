@@ -9,7 +9,7 @@ from radar import session_calendar
 from phase3.experiment import SectorProxy
 from phase4.engines import generate as generate4
 from phase5.hypotheses import generate as generate5,CORE
-from phase6.ledger import Ledger,sha,derived,write_exclusive
+from phase6.ledger import Ledger,sha,derived,write_exclusive,write_exclusive_bytes
 from phase6.quality import acquire,inspect,FIELDS
 from phase6.calendar import prospective_source,close_utc
 from phase6.engine import project,prediction,advance
@@ -188,14 +188,22 @@ def run(snapshot,identity,output='output/phase6',offline=False,raw_override=None
         checked=Ledger(staged/'ledger')
         for event in checked.events:
             if event['kind']=='SOURCE_SEALED' and 'source-complete:'+event['payload']['source_run_id'] not in checked.ids:raise ValueError('INCOMPLETE_SOURCE_TRANSACTION')
-        for path in sorted(staged.rglob('*')):
-            if not path.is_file() or path.name.startswith('.'):continue
-            rel=path.relative_to(staged);destination=target/rel
-            if rel.parts[0] in ('ledger','history') and path.suffix=='.json':write_exclusive(destination,json.loads(path.read_text()))
-            else:
-                destination.parent.mkdir(parents=True,exist_ok=True)
-                with tempfile.NamedTemporaryFile(dir=destination.parent,delete=False) as stream:stream.write(path.read_bytes());temporary=stream.name
-                os.replace(temporary,destination)
+        # Preflight every durable file before installing any current projection.
+        # History may contain noncanonical JSON, CSV, and Markdown: preserve bytes.
+        from phase6.publish import guard
+        guard(target,staged)
+        files=[path for path in sorted(staged.rglob('*')) if path.is_file() and not path.name.startswith('.')]
+        immutable=[path for path in files if path.relative_to(staged).parts[0] in ('ledger','history')]
+        for path in immutable:
+            write_exclusive_bytes(target/path.relative_to(staged),path.read_bytes())
+        # Projections last, so an immutable conflict cannot expose a new manifest
+        # against the old ledger. Git publication remains the atomic boundary.
+        for path in files:
+            if path in immutable:continue
+            destination=target/path.relative_to(staged)
+            destination.parent.mkdir(parents=True,exist_ok=True)
+            with tempfile.NamedTemporaryFile(dir=destination.parent,delete=False) as stream:stream.write(path.read_bytes());temporary=stream.name
+            os.replace(temporary,destination)
         return result
 
 if __name__=='__main__':
