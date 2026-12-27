@@ -1,0 +1,60 @@
+name: TASI Early Watch Research
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Completed daily scanner run ID, never a forged or partial source
+        required: true
+        default: '51659213255'
+      source_attempt:
+        description: Exact source attempt
+        required: true
+        default: '1'
+  workflow_run:
+    workflows: ['TASI Radar 3.0']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tasi-early-watch-research
+  cancel-in-progress: false
+jobs:
+  study:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SOURCE_RUN_ID: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.source_run_id }}
+      SOURCE_RUN_ATTEMPT: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.run_attempt || inputs.source_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q early_watch/tests phase6/tests/test_transaction_archive.py
+      - name: Authenticate daily scanner snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m phase6.source --run-id "$SOURCE_RUN_ID"
+      - uses: actions/download-artifact@v4
+        with:
+          name: tasi-radar-results-${{ env.SOURCE_RUN_ID }}-${{ env.SOURCE_RUN_ATTEMPT }}
+          path: daily_snapshot
+          run-id: ${{ env.SOURCE_RUN_ID }}
+          github-token: ${{ github.token }}
+      - name: Rank research watches and measure historical outcomes without orders
+        run: python -m early_watch.rank --snapshot daily_snapshot --source-info source_run.json --output early_watch_output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tasi-early-watch-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            early_watch_output/
+            source_run.json
+          retention-days: 90
+          if-no-files-found: error

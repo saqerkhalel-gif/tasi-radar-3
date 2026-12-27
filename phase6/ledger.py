@@ -13,7 +13,11 @@ def sha(value):return hashlib.sha256(canonical(value)).hexdigest()
 
 def write_exclusive(path,value):
     """Publish a fully-written inode atomically. Existing unequal bytes are forbidden."""
-    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True);content=canonical(value)+b'\n'
+    return write_exclusive_bytes(path,canonical(value)+b'\n')
+
+def write_exclusive_bytes(path,content):
+    """Install bytes exactly; never normalize previously sealed artifacts."""
+    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     if path.exists():
         if path.read_bytes()!=content:raise ValueError('IMMUTABLE_PATH_CHANGED: '+str(path))
         return False
