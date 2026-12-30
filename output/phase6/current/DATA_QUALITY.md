@@ -3,7 +3,7 @@
 {
   "configured_universe": 254,
   "fetched": 254,
-  "latest_valid": 234,
+  "latest_valid": 240,
   "historical_vendor_window_eligible": 0,
   "independently_validated_historical": 0,
   "historical_backtest_eligible": 0,
@@ -11,7 +11,7 @@
   "published_raw_bar_valid": 0,
   "independent_current_bar_matched": 0,
   "execution_bar_verifiable": 0,
-  "quarantined": 236
+  "quarantined": 242
 }
 
 Whole historical independent coverage remains0. Published latest validity, causal historical screening, point-in-time decision vintage, signal eligibility and independently executable raw bars are separate denominators. Look-ahead adjusted history is not replayed as new evidence. Current raw bars and candidate source windows are content-addressed objects; past predictions are never rescaled on revisions.
@@ -21,16 +21,16 @@ Whole historical independent coverage remains0. Published latest validity, causa
   "execution_feed": {
     "provider": "Yahoo Finance",
     "status": "RAW_DOWNLOAD_COMPLETED",
-    "fetched_utc": "2026-12-29T21:42:02.424085+00:00",
+    "fetched_utc": "2026-12-30T23:41:26.673328+00:00",
     "basis": "published raw OHLCV, no auto adjustment/repair",
-    "stock_raw_fetch_success": 253
+    "stock_raw_fetch_success": 254
   },
   "independent_probes": [
     {
       "source": "Saudi Exchange historical reports",
       "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/reports-publications/historical-reports",
       "http_status": 403,
-      "response_sha256": "30357ab46ef50cfcd897e3714873df21bbecb06030b2faeb1a0eb485e7d8f891",
+      "response_sha256": "ff2ca0b18e7b5ab1549964bc1cfbd669e47a1c3c884967a414f1da4126b89534",
       "status": "access_denied",
       "stock_ohlcv_coverage_count": 0,
       "access_wall_bypassed": false
@@ -39,7 +39,7 @@ Whole historical independent coverage remains0. Published latest validity, causa
       "source": "Saudi Exchange market watch",
       "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/ourmarkets/main-market-watch",
       "http_status": 403,
-      "response_sha256": "fb1112c1fd04a68a464576a1bed4a1085e16faac520f60b392b28cae52b86bbf",
+      "response_sha256": "25c45bcf2e6ff3b0e5a19c932dddffd9c90666b4e33fad56a43897747e3b5353",
       "status": "access_denied",
       "stock_ohlcv_coverage_count": 0,
       "access_wall_bypassed": false
@@ -48,7 +48,7 @@ Whole historical independent coverage remains0. Published latest validity, causa
       "source": "Mubasher public stock page",
       "url": "https://www.mubasher.info/markets/TDWL/stocks/7200/",
       "http_status": 403,
-      "response_sha256": "d22964a94fc6a8459e323ddbde259808976b63a4115122d1315e2330d7c8fa1b",
+      "response_sha256": "62ba2416a59835007f21ab51f87e83076df5024e56875c38c81ebf6c59deef51",
       "status": "access_denied",
       "stock_ohlcv_coverage_count": 0,
       "access_wall_bypassed": false
@@ -57,7 +57,7 @@ Whole historical independent coverage remains0. Published latest validity, causa
       "source": "Stooq TASI CSV",
       "url": "https://stooq.com/q/d/l/?s=%5Etasi&i=d&d1=20250501&d2=20261022",
       "http_status": 200,
-      "response_sha256": "6fa2bbe6f1ee0d50edf3c0fdf220128d2193df1f1a2e0f65966aef104f1dee38",
+      "response_sha256": "3a425c70989ab30e4b6e891bc32a3a694cbc0606df596a96043f93bea3946069",
       "status": "no_validated_machine_readable_index_history",
       "reason": "",
       "observed_overlap_sessions": 0,
